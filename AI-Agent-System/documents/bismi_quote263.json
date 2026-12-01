@@ -1,10 +1,17 @@
 {
   "type": "quotation",
-  "badge": ["ADDITIONAL", "QUOTATION"],
+  "badge": [
+    "ADDITIONAL",
+    "QUOTATION"
+  ],
   "number": "QUT/DCTS/263/2026",
   "date": "01-12-2026",
   "ref": "15 days from date of quotation",
-  "meta_labels": ["QUOTATION NO", "DATE", "VALIDITY"],
+  "meta_labels": [
+    "QUOTATION NO",
+    "DATE",
+    "VALIDITY"
+  ],
   "currency": "QAR",
   "filename": "Quotation_QUT-DCTS-263-2026_Bismi_AdditionalEvaporator_and_50mmPanelRoom",
   "company": {
@@ -17,27 +24,37 @@
     "title": "TO",
     "name": "Bismi Group International W.L.L.",
     "fields": [
-      "C.R. 178652  |  Doha, State of Qatar",
-      {"label": "Kind attention", "value": "Mr. Nizar Pulikkalakath Abdulkareem — Manager"},
-      {"label": "Subject", "value": "ADDITIONAL WORKS — one (1) additional evaporator to the chiller room, and one (1) new room in 50 mm sandwich panel"},
-      {"label": "Item 1 — chiller room", "value": "9.50 m (L) x 5.00 m (W) x 3.00 m (H) — 142.50 cbm, existing room"},
-      {"label": "Item 2 — new room", "value": "3.00 m (L) x 5.00 m (W) x 3.00 m (H) — 45.00 cbm, in 50 mm sandwich panel"},
-      {"label": "Work completion", "value": "7 to 10 working days from receipt of the payment, subject to site readiness"},
-      {"label": "Payment", "value": "100% in advance with the confirmed order"}
+      "C.R. 178652  |  Doha, State of Qatar  |  Attn: Mr. Nizar Pulikkalakath Abdulkareem, Manager",
+      {
+        "label": "Subject",
+        "value": "ADDITIONAL WORKS — evaporator to the chiller room, and a new 50 mm panel room"
+      },
+      {
+        "label": "Rooms",
+        "value": "Item 1: existing chiller room 9.50 x 5.00 x 3.00 m  |  Item 2: new room 3.00 x 5.00 x 3.00 m"
+      },
+      {
+        "label": "Work completion",
+        "value": "7 to 10 working days from receipt of the payment, subject to site readiness"
+      },
+      {
+        "label": "Payment",
+        "value": "100% in advance with the confirmed order"
+      }
     ]
   },
   "lines": [
     {
-      "description": "ITEM 1 — ADDITIONAL EVAPORATOR TO THE CHILLER ROOM, 9.50 x 5.00 x 3.00 m\nSupply and installation of one (1) additional evaporator / unit cooler selected for the duty of the room, complete with:\n• REFRIGERATION COMPONENTS — thermostatic expansion valve sized and set, filter drier, moisture-indicating sight glass, liquid line solenoid valve, service valves, brazing fittings, pipe clamps and supports.\n• COPPER PIPING — new copper liquid and suction lines in refrigeration-grade tube, brazed throughout under a dry nitrogen purge, the suction line fully insulated in Armaflex with vapour-sealed joints, with sleeves and sealing at the panel penetrations, and an insulated condensate drain line run with trap and fall to the discharge point.\n• CONTROL PANEL BOX — new control panel housing a digital temperature controller with display, main isolator, contactor, overload protection, control fuses, indicator lamps and the room temperature sensor, wired, labelled and set to your operating temperature.\n• COMPLETE ELECTRICAL WIRING — power and control wiring from the control panel to the evaporator, its fans and defrost, the door heater and the internal light, in cable of the correct rating with conduit, glands, earthing and identification.\n• COLD ROOM DOOR — one (1) hinged cold room door, clear opening 900 x 1900 mm, with heated frame, magnetic gasket, hinges, handle with lock and internal safety release.\n• Nitrogen pressure testing, evacuation to a deep vacuum, refrigerant charging, testing, commissioning and handover.",
+      "description": "ITEM 1 — ADDITIONAL EVAPORATOR TO THE CHILLER ROOM, 9.50 x 5.00 x 3.00 m (142.50 cbm)\nSupply and installation of one (1) additional evaporator / unit cooler selected for the duty of the room, complete with: REFRIGERATION COMPONENTS — expansion valve sized and set, filter drier, sight glass, solenoid valve, service valves, fittings, clamps and supports. COPPER PIPING — new liquid and suction lines brazed under a dry nitrogen purge, suction line fully Armaflex insulated and vapour sealed, with an insulated condensate drain run with trap and fall. CONTROL PANEL BOX — digital controller with display, isolator, contactor, overload, fuses, indicator lamps and room sensor, wired, labelled and set. COMPLETE ELECTRICAL WIRING — power and control wiring from the panel to the evaporator, its fans and defrost, the door heater and the internal light, with conduit, glands and earthing. COLD ROOM DOOR — one (1) hinged door, clear opening 900 x 1900 mm, with heated frame, gasket, hinges, handle with lock and internal safety release. Nitrogen pressure testing, evacuation, refrigerant charging, testing, commissioning and handover.",
       "unit": "Lot",
       "qty": 1,
-      "rate": 7000.00
+      "rate": 7000.0
     },
     {
-      "description": "ITEM 2 — SUPPLY AND INSTALLATION OF 50 mm SANDWICH PANEL ROOM, 3.00 x 5.00 x 3.00 m\nSupply and installation of 50 mm insulated sandwich panel to the walls and ceiling of the room — WALLS 48.00 SQM AND CEILING 15.00 SQM, 63.00 SQM IN ALL — erected, plumbed, aligned and sealed, with all aluminium coving, corner angles, silicone sealant, PU foam, rivets, fasteners and accessories.\n• DOOR — one (1) aluminium door, clear opening 900 x 1900 mm, complete with frame, hinges, handle, lock and all hardware, hung, adjusted and sealed.\n• Setting out, cutting, fitting and sealing of the panel around any existing column, beam, service or opening within the room outline.",
+      "description": "ITEM 2 — SUPPLY AND INSTALLATION OF 50 mm SANDWICH PANEL ROOM, 3.00 x 5.00 x 3.00 m (45.00 cbm)\nSupply and installation of 50 mm insulated sandwich panel to the walls and ceiling — WALLS 48.00 SQM AND CEILING 15.00 SQM, 63.00 SQM IN ALL — erected, plumbed, aligned and sealed, with all aluminium coving, corner angles, silicone sealant, PU foam, rivets, fasteners and accessories, and the cutting and sealing of panel around any existing column, beam or service within the room outline. DOOR — one (1) aluminium door, clear opening 900 x 1900 mm, with frame, hinges, handle, lock and all hardware, hung, adjusted and sealed.",
       "unit": "Lot",
       "qty": 1,
-      "rate": 5000.00
+      "rate": 5000.0
     }
   ],
   "grand_total_label": "TOTAL",
@@ -49,5 +66,6 @@
     "WHAT WE NEED FROM YOU. Access to the chiller room and to the position of the new room for the duration of the work; power and water available at site; the room emptied of stored product before we cut into the panel or run the pipework; and the make, model and nameplate details of the existing condensing unit if you hold them, which will save us a visit.",
     "WARRANTY: twelve (12) months from the date of handover on the sandwich panel, both doors, our workmanship and the new pipework and wiring, and twelve (12) months from the date of commissioning on the evaporator, the electrical components and the controls. Excludes your existing condensing unit and any other existing plant, which we do not supply and do not warrant, and excludes damage from misuse, power surge, improper voltage, water ingress, unauthorised modification, operation outside the design condition or the absence of routine maintenance.",
     "PAYMENT: 100% in advance with your confirmed order. Payment may be made in cash, or by cheque or bank transfer; cheques to be crossed \"A/C PAYEE ONLY\" and drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L. — with NO word between Equipment and Services — as you have correctly done on every cheque to date, for which our thanks. Prices are quoted in Qatari Riyals and are valid for fifteen (15) days from the date of this quotation. We thank you for your continued confidence in us."
-  ]
+  ],
+  "notes_new_page": true
 }

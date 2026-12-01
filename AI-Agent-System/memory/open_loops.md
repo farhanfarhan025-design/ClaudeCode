@@ -3498,6 +3498,25 @@ Two items, **12,000 total, 100% in advance**, 7 to 10 working days.
 | **Item 1 — 7,000** | Additional evaporator to the existing chiller room **9.50 x 5.00 x 3.00 m (142.50 cbm)**: expansion valve, drier, sight glass, solenoid, copper piping in Armaflex, insulated drain, control panel box with controller and display, complete wiring, **one 900 x 1900 cold room hinged door**, nitrogen test, evacuation, charging, commissioning |
 | **Item 2 — 5,000** | **63.00 sqm of 50 mm panel** (walls 48.00 + ceiling 15.00) to a new 3.00 x 5.00 x 3.00 m room, with coving, angles, sealing and fixings, and **one 900 x 1900 aluminium door** |
 
+**REISSUED 01-12-2026 ON THE TWO-PAGE LAYOUT FARHAN ASKED FOR: PRICING ON PAGE 1, CONDITIONS
+OVERLEAF.** Setting `notes_new_page` alone was not enough — it gave **three** pages, because the
+two line descriptions left only **72 pt** between the foot of the table and the footer band, and
+the sub-total, total and amount-in-words block needs more than that. The money block was being
+pushed to page 2 and the notes to page 3.
+
+**FIXED BY MAKING ROOM, NOT BY CUTTING SCOPE.** The party block went from seven fields to five —
+the attention line folded into the address, the subject shortened, and the two room sizes put on
+one line — and the descriptions were rewritten from bullet lists into running prose with the
+redundant phrases removed (*in refrigeration-grade tube*, *sleeved and sealed at the panel
+penetrations*, *in cable of the correct rating*, *to a deep vacuum*). **Every item of scope
+survives: components, piping, drain, control panel, wiring, both doors, testing, charging,
+commissioning, and the 63.00 sqm take-off.** Only words went.
+
+**THE RULE FOR NEXT TIME, BECAUSE THIS WILL RECUR.** `notes_new_page` puts the NOTES on a new
+page; it does not reserve room for the money block. **A priced page only works when the table
+foot leaves roughly 110 pt of clearance above the footer.** Bullet lists in a description cost a
+line each and are the first thing to collapse into prose when a page is tight.
+
 **NOTE 3 IS THE ONE THAT MATTERS AND IT COULD STOP THE JOB.** An additional evaporator only holds
 a room if **the existing condensing unit has spare duty for the added load**. 142.50 cbm is not a
 small room. The note commits TNDK to attending site **before ordering the evaporator**, reading
