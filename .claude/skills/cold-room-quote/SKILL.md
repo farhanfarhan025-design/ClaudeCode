@@ -193,6 +193,14 @@ existing floor". A section of "Not included" rows reads to the client as
 something missing from the offer. A quote where only some rooms are floored
 keeps the section and describes what is floored.
 
+**Something the house tables have no line for** — a steel base frame under a
+portable room, a ventilation set, a ramp — goes in as an extra row rather than
+on top of a row that already means something else. Any `*_rows` key written as
+`"+Label"` adds a row at the foot of that section's table. Retitle the section
+through `text` when the addition changes what the section is about, and expect
+the page to need help: the master's own photograph is the thing with slack, so
+pair the new rows with a `resize`.
+
 **Reference numbers** run `QUT/DCTS/SQNNN/YYYY`. The last issued was
 `QUT/DCTS/SQ072/2026`. Check the register before assuming the next number —
 do not reuse one.

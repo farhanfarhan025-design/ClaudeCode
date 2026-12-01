@@ -181,6 +181,20 @@ def set_row(table, label, value):
     raise LookupError(f"row {label!r} not found")
 
 
+def add_row(table, label, value):
+    """Append a row the master does not carry, keeping the last row's styling.
+
+    Some jobs sell something the house tables have no line for — a steel base
+    frame under a portable room, a ventilation set, a ramp. Rather than
+    overwrite a row that means something else, the spec writes `"+Label"` and
+    the row is added at the foot of that section's table.
+    """
+    cells = row_cells(clone_row(table))
+    set_cell(cells[0], label)
+    set_cell(cells[-1], value)
+    return cells
+
+
 def clone_row(table, template_row_idx=-1):
     src = table.rows[template_row_idx]._tr
     new = copy.deepcopy(src)
@@ -401,6 +415,9 @@ def apply_row_overrides(doc, spec):
             continue
         t = find_table(doc, lookup)
         for label, value in rows.items():
+            if label.startswith("+"):
+                add_row(t, label[1:].strip(), value)
+                continue
             try:
                 set_row(t, label, value)
             except LookupError:
