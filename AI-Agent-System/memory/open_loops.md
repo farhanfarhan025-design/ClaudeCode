@@ -3487,6 +3487,55 @@ out and before the PCC cover, and after the RCC pour — each on one working day
 30% advance of 28,500 was raised on 03-11 and is outstanding. Their LPO's delivery date of
 17-11-2026 is this week and the programme has not started.
 
+### OL-164 — Bismi additional works quoted at 12,000, and one technical condition could sink item 1
+**Owner:** Farhan · **Raised:** 2026-12-01 · **Value:** QAR 12,000 · **AWAITING THEIR ORDER**
+
+**QUT/DCTS/263/2026** — Bismi Group International, attn. **Mr. Nizar Pulikkalakath Abdulkareem**.
+Two items, **12,000 total, 100% in advance**, 7 to 10 working days.
+
+| | |
+|---|---|
+| **Item 1 — 7,000** | Additional evaporator to the existing chiller room **9.50 x 5.00 x 3.00 m (142.50 cbm)**: expansion valve, drier, sight glass, solenoid, copper piping in Armaflex, insulated drain, control panel box with controller and display, complete wiring, **one 900 x 1900 cold room hinged door**, nitrogen test, evacuation, charging, commissioning |
+| **Item 2 — 5,000** | **63.00 sqm of 50 mm panel** (walls 48.00 + ceiling 15.00) to a new 3.00 x 5.00 x 3.00 m room, with coving, angles, sealing and fixings, and **one 900 x 1900 aluminium door** |
+
+**NOTE 3 IS THE ONE THAT MATTERS AND IT COULD STOP THE JOB.** An additional evaporator only holds
+a room if **the existing condensing unit has spare duty for the added load**. 142.50 cbm is not a
+small room. The note commits TNDK to attending site **before ordering the evaporator**, reading
+the nameplate of the existing condensing unit, checking its duty against the room and against the
+load already on it, and **confirming in writing that the addition is within capacity** — and says
+plainly that if it is not, a larger or additional condensing unit is required, is **not** in this
+price, and would be quoted separately. **Install an evaporator onto a unit with no spare duty and
+the room never pulls down; the client blames the installer, not the arithmetic.**
+
+**NOTE 1 KEEPS THE TWO ACCOUNTS APART, WHICH ON THIS CLIENT IS WORTH REAL MONEY.** Bismi owe
+20,000 on CON/TNDK/SQ118/2026. Without note 1, additional works on the same site invite the
+argument that they are part of the 110,000. **The note says in terms that nothing here varies
+that contract, its scope, its value or its stages, and that the two accounts run separately.**
+
+**NOTE 2 STOPS CHERRY-PICKING.** The 7,000/5,000 split is shown so Mr. Nizar can see how the
+price is built, but the note records that the two are quoted **as one lot** and that a single
+item alone would be re-quoted. **Without it, a client takes the panel room at 5,000 and leaves
+the evaporator.**
+
+**THE PRICE IS FARHAN'S, THE SPLIT IS MINE, AND THE TOTAL IS TIGHT.** 12,000 was given. On a
+cost build-up, 63 sqm of 50 mm panel supplied and installed plus an aluminium door runs close to
+item 2's whole 5,000 on its own, which leaves item 1 carrying an evaporator, a cold room hinged
+door, piping, wiring, a control panel and gas on 7,000. **It is defensible on a repeat client
+with a live job on site and no mobilisation to pay for twice — but there is very little room in
+it, and none at all if the condensing unit turns out to need changing.**
+
+**100% IN ADVANCE WAS READ FROM "100% PAYMENT".** Farhan said 100% without saying when. Both his
+recent quotations — Sarus and PLG — were 100% advance, so that is what the document says.
+**If he meant 100% on completion, one word changes it.**
+
+**NO INSULATED FLOOR IN ITEM 2, AND IT IS SAID IN WRITING (note 4).** The room is erected on the
+existing floor. **That is the fourth client this month to be told the floor is excluded** —
+Oscar Prime twice, Q Fish five times, and now Bismi.
+
+**THE CHEQUE PRAISE IN NOTE 7 IS DELIBERATE.** Bismi have crossed every cheque correctly —
+00000221, 00000255, 00000257 — and the note thanks them for it by name. **Gozl ignored the same
+request three times; Bismi should be told they get it right.**
+
 ### OL-163 — Frozza installation quotation: 19 units counted off the drawing, and the price is mine
 **Owner:** Farhan · **Raised:** 2026-11-27 · **Value:** QAR 17,000 · **FIRST SUBCONTRACT QUOTATION**
 
