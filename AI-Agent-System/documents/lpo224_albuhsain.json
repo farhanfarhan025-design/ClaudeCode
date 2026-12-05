@@ -1,0 +1,42 @@
+{
+  "type": "lpo",
+  "number": "LPO-224/2026",
+  "date": "05-12-2026",
+  "ref": "SAL-QTN-2026-01987 dated 24-11-2026",
+  "currency": "QAR",
+  "filename": "LPO-224-2026_AlBuhsain_JMB_50mmPIRPanel_158sqm",
+  "notes_new_page": true,
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "VENDOR INFORMATION",
+    "name": "Al Buhsain Steel Industries W.L.L. (JMB)",
+    "fields": [
+      "Gate 14, Street No. 13, New Industrial Area, Doha, State of Qatar  |  Tel: 4460 1101 / 4460 1301",
+      {"label": "Attention", "value": "Mr. Mihassar VK — Sales Responsible  |  Mob: 7122 4431"},
+      {"label": "Material", "value": "1000 JMBCS cold store panel with protective film — 50 mm, polyisocyanurate PIR 40–42 kg/m³"},
+      {"label": "Facings", "value": "Outside 0.3 mm and inside 0.3 mm pre-painted galvanised steel, RAL 9003 PE — BOTH FACES, AS QUOTED"},
+      {"label": "Total area", "value": "158.00 sqm — see the cut list below, which is the order"},
+      {"label": "Terms", "value": "50% in advance, 50% before shipment  |  EXW Factory, Doha — WE COLLECT"}
+    ]
+  },
+  "lines": [
+    {"description": "1000 JMBCS COLD STORE PANEL WITH PROTECTIVE FILM — 50 mm, PIR 40–42 kg/m³, outside and inside 0.3 mm pre-painted galvanised steel RAL 9003 PE\nCut length 5.00 m x 1.00 m width — TEN (10) PIECES = 50.00 sqm", "unit": "Sqm", "qty": 50.00, "rate": 62.00},
+    {"description": "1000 JMBCS COLD STORE PANEL WITH PROTECTIVE FILM — same specification as above\nCut length 3.00 m x 1.00 m width — THIRTY-SIX (36) PIECES = 108.00 sqm", "unit": "Sqm", "qty": 108.00, "rate": 62.00}
+  ],
+  "discount": 6.00,
+  "grand_total_label": "TOTAL ORDER VALUE",
+  "notes": [
+    "Placed against your quotation SAL-QTN-2026-01987 dated 24-11-2026: 158.00 sqm in all at QAR 62.00 per sqm, QAR 9,796.00, less the QAR 6.00 adjustment shown on your quotation, NET QAR 9,790.00. Your arithmetic has been checked line by line against your quotation and it reconciles. Please acknowledge this order in writing.",
+    "YOUR QUOTATION'S VALIDITY HAS EXPIRED AND WE ASK YOU TO CONFIRM THE PRICE BEFORE WE RELEASE THE ADVANCE. Your term 5 gives a validity of THREE (3) WORKING DAYS from 24-11-2026, which ran out on or about 27-11-2026. This order is placed at the rates on that quotation and on the understanding that they still stand. PLEASE CONFIRM IN WRITING, WITH YOUR ACKNOWLEDGEMENT, THAT THE RATE OF QAR 62.00 PER SQM AND THE NET TOTAL OF QAR 9,790.00 ARE HELD. No advance will be released until that confirmation is received, and we will not accept a price revised after production has started.",
+    "THE CUT LIST IS THE ORDER, AND YOUR TERM 4 MAKES THAT OUR RESPONSIBILITY. We confirm the specification as: 50 mm JMBCS cold store panel, polyisocyanurate PIR core at 40–42 kg/m³, protective film on both faces, OUTSIDE 0.3 mm AND INSIDE 0.3 mm PRE-PAINTED GALVANISED STEEL IN RAL 9003 PE, cut 5.00 m x 1.00 m x 10 pieces and 3.00 m x 1.00 m x 36 pieces, 158.00 sqm in all. Produce exactly that. Should anything in your production differ in thickness, core density, facing gauge, colour, finish, cut length or piece count, STOP AND TELL US BEFORE CUTTING — a panel cut to the wrong length is scrap, and a facing gauge or colour changed without notice will be rejected at inspection.",
+    "PRE-DELIVERY INSPECTION AT YOUR FACTORY, AS YOUR TERM 7 REQUIRES. We shall attend and inspect before collection and we will check, item by item: the piece count and cut lengths against the list above; the facing gauge and the RAL colour against this order; the core thickness and density; that the protective film is intact and unbroken; and that no panel is dented, creased, delaminated or damaged at the edges. GOODS NOT INSPECTED ARE NOT ACCEPTED. Please give us at least two (2) working days' written notice of the inspection date.",
+    "THE ONE-WEEK LOADING WINDOW RUNS FROM YOUR WRITTEN NOTICE, NOT FROM THE DAY THE GOODS ARE READY. Your term 8 applies a penalty of 1% of the value per week where loading is delayed beyond one week after the goods are ready. We accept that in principle and will collect promptly, but WE CANNOT COLLECT GOODS WE HAVE NOT BEEN TOLD ARE READY. This order is placed on the basis that the week runs from the date of your written notice to us that the goods are complete and available for inspection and collection, and that no penalty arises before that notice is given.",
+    "DELIVERY IS EX-WORKS AND WE COLLECT. No delivery, transport, loading, handling or mobilisation charge of any kind is ordered and none will be accepted on your invoice. Your delivery date of 30-11-2026 has passed; your term 6 gives 6 to 12 working days from the advance payment date, and we shall take that period as running from the date our advance is received by you. Please confirm a collection date with your acknowledgement.",
+    "PAYMENT: 50% in advance and 50% before shipment, as your term 2 provides. The advance will be released on receipt of your written acknowledgement confirming the price under note 2 and the specification under note 3, and not before. PLEASE RAISE YOUR INVOICE IN THE NAME SHOWN ABOVE — The New Doha Kitchen Equipment Services W.L.L., C.R. 199351 — quoting LPO-224/2026. An invoice in any other name, or one carrying any of our earlier order numbers, will be returned for correction."
+  ]
+}
