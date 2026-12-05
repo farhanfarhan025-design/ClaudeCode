@@ -3487,6 +3487,55 @@ out and before the PCC cover, and after the RCC pour — each on one working day
 30% advance of 28,500 was raised on 03-11 and is outstanding. Their LPO's delivery date of
 17-11-2026 is this week and the programme has not started.
 
+### OL-169 — JMB 50 mm panel ordered at 9,790, and 158 sqm does not match any job on the book
+**Owner:** Farhan · **Raised:** 2026-12-05 · **Value:** QAR 9,790 · **TWO THINGS TO SETTLE BEFORE THE ADVANCE**
+
+**LPO-224/2026** — Al Buhsain Steel (JMB) against **SAL-QTN-2026-01987** of 24-11-2026. 50 mm
+JMBCS cold store panel, PIR 40–42 kg/m³, protective film, **0.3 mm pre-painted galvanised both
+faces in RAL 9003 PE**. Cut **5.00 m x 10 pcs (50.00 sqm)** and **3.00 m x 36 pcs (108.00 sqm)**,
+**158.00 sqm** at 62.00 = 9,796.00 less their 6.00 adjustment = **9,790.00**. 50/50, EXW, we
+collect. Arithmetic checked line by line and it reconciles. No client named on the document.
+
+**1 — THEIR VALIDITY EXPIRED EIGHT WORKING DAYS AGO.** Term 5 gives **three working days** from
+24-11-2026, so the offer lapsed on or about **27-11**. Note 2 of the LPO places the order at
+those rates, demands written confirmation that **62.00/sqm and the 9,790.00 net still hold**,
+and says **no advance is released until it comes** and no price revised after production starts
+will be accepted. **This is the second JMB quotation to lapse before TNDK ordered against it**
+(LPO-221's did too) — their three-day validity is too short for the way this office works, and
+it is worth asking them for seven.
+
+**2 — 158 SQM DOES NOT MATCH ANY 50 mm REQUIREMENT ON THE BOOK, AND THIS IS THE ONE TO ANSWER.**
+The only live 50 mm job is **QUT/DCTS/263/2026 item 2 for Bismi** — a 3.00 x 5.00 x 3.00 m room,
+**walls 48.00 + ceiling 15.00 = 63.00 sqm**. The cut list does not fit it either:
+
+| | This order | Bismi's room needs |
+|---|---|---|
+| 3.00 m pieces | **36** (36.00 m of wall run) | about 16 (16.00 m perimeter) |
+| 5.00 m pieces | **10** | about 3 for the ceiling |
+| **Total** | **158.00 sqm** | **63.00 sqm** |
+
+**95 sqm more than the only job that could use it, which is 5,890 at the quoted rate.** Either
+this is for a job not in these records, or it covers several, or the quantity is wrong. **Tell me
+which and the order book gets the row it is missing.** A panel order with no job against it is
+also a margin that cannot be stated.
+
+**THE FACING IS 0.3 mm AGAIN, BUT THIS TIME IT CONTRADICTS NOTHING.** Every previous 0.30 mm
+argument (OL-131, OL-134, OL-137) arose because **0.50 mm had been sold to the client**. The
+Bismi quotation says only *"50 mm insulated sandwich panel"* with no gauge stated, so there is no
+inconsistency to chase here. **It is thin and it dents on handling, but on a 50 mm non-freezer
+room it is TNDK's own commercial choice, not a mis-supply.** Worth knowing all the same.
+
+**THE PENALTY WEEK IS RESET IN NOTE 5.** Their term 8 charges **1% of value per week** where
+loading is late — 97.90 a week here. The LPO accepts it in principle but fixes the week as
+running **from their written notice that goods are ready**, not from the day they happen to be
+ready. **TNDK cannot collect goods it has not been told about.**
+
+**NOTE 4 TURNS THEIR TERM 7 INTO A CHECKLIST.** Pre-delivery inspection at their factory, with
+piece count, cut lengths, facing gauge, RAL, core thickness and density, film intact and no
+dents or delamination all checked item by item, two working days' notice required, and **goods
+not inspected are not accepted.** On a vendor whose gauge has been wrong on four previous
+orders, that inspection is the control that matters.
+
 ### OL-168 — Q Fish's two outstanding stages consolidated into one invoice of 30,000
 **Owner:** Farhan · **Raised:** 2026-12-05 · **Value:** QAR 30,000 · **INV-321 SUPERSEDED**
 
