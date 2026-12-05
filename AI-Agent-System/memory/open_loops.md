@@ -3487,6 +3487,41 @@ out and before the PCC cover, and after the RCC pour — each on one working day
 30% advance of 28,500 was raised on 03-11 and is outstanding. Their LPO's delivery date of
 17-11-2026 is this week and the programme has not started.
 
+### OL-168 — Q Fish's two outstanding stages consolidated into one invoice of 30,000
+**Owner:** Farhan · **Raised:** 2026-12-05 · **Value:** QAR 30,000 · **INV-321 SUPERSEDED**
+
+Farhan confirmed the final payment has not been received either, so **the whole balance is
+30,000**. Rather than send two invoices, **INV-327/2026 is reissued as a CONSOLIDATED FINAL
+INVOICE covering both remaining 10% stages** — item 1 the third instalment, item 2 the final —
+**and expressly replacing INV-321/2026 of 22-11-2026.**
+
+**THE RISK THIS REMOVES IS THE ONE I FLAGGED WHEN THE PACKS WENT OUT:** two invoices on one
+contract invite the client to settle the newer and treat the older as superseded. **Now there is
+only one number to pay.**
+
+**AND THE RISK IT CREATES IS DOUBLE COUNTING, WHICH IS HANDLED THE SAME WAY AS GOZL'S INV-322.**
+Three defences, all on the document: the **meta strip** reads *"replaces INV-321/2026"*; the
+**Stage field** says the two stages are consolidated and that INV-321 is **not to be paid
+separately**; and **note 1, headed PLEASE READ THIS NOTE FIRST**, asks them to cancel or
+cross-reference INV-321 in their books and states in terms that **the total payable is QAR
+30,000.00 and not QAR 45,000.00.** The payment note adds: quote INV-327, *not* INV-321.
+
+**THE SAME DISCIPLINE IS NOW OWED IN TNDK'S OWN BOOKS.** The invoice series carries 321 **and**
+327 against the same two stages. **Count one or the other, never both** — recorded against the
+numbering table and the order book row. This is the second time this has arisen (Gozl INV-322
+was the first) and it will arise every time a consolidated invoice is issued.
+
+**INV-321 WAS NEVER RECOMMENDED FOR SENDING (OL-153), WHICH MAKES THIS CLEAN.** It was prepared
+and held because the panel milestone had not been reached. If it never reached the client, this
+supersession is invisible to them and the file simply shows one invoice replacing a withdrawn
+one. **If it did go out, note 1 handles it.**
+
+**The merged Q Fish pack has been rebuilt** so pages 5–6 carry the 30,000 invoice, and the
+superseded 15,000 PDF is deleted so only one INV-327 exists.
+
+**Receivables unchanged at 377,790** — Q Fish's 30,000 was already counted as outstanding; only
+the number of invoices carrying it has changed.
+
 ### OL-166 — Bismi clear stage 3 in cash; only the handover balance is left
 **Owner:** Farhan · **Raised:** 2026-12-05 · **Value:** QAR 10,000 received · **THE EPOXY NOW FOLLOWS**
 

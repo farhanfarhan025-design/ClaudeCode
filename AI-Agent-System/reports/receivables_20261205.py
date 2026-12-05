@@ -10,8 +10,8 @@ ROWS = [
     ("Consolidated Contractors (CCC)", "Cold rooms — CCC Labor Camp", 253500, 76050, 76050, 101400,
      "INV-293 for the second 30%. Work complete; the third 30% and the 10% retention have never been invoiced."),
     ("M/s. Q Fish Trading", "Freezer room enlargement, 1,512 cbm", 150000, 120000, 30000, 0,
-     "Complete and handed over 05-12 (HO/TNDK/004). Both remaining stages now invoiced \u2014 INV-321 for 15,000 "
-     "and the final INV-327 for 15,000. Nothing further will be invoiced."),
+     "Complete and handed over 05-12 (HO/TNDK/004). INV-327 is a consolidated final invoice of 30,000 "
+     "covering both remaining stages and replacing INV-321. Nothing further will be invoiced."),
     ("Al Mairqab Industrial Investment (Aalaf)", "Chiller room, civil works, SS shelving", 95000, 28500, 0, 66500,
      "30% advance paid 12-11 by crossed cheque (RCT-313). Their LPO delivery date of 17-11 has passed."),
     ("Oscar Prime Trading (2nd job)", "Five cold rooms", 170000, 119000, 0, 51000,
