@@ -3487,6 +3487,64 @@ out and before the PCC cover, and after the RCC pour — each on one working day
 30% advance of 28,500 was raised on 03-11 and is outstanding. Their LPO's delivery date of
 17-11-2026 is this week and the programme has not started.
 
+### OL-167 — Q Fish and Day to Day both hand over, and two "do not send" invoices become live
+**Owner:** Farhan · **Raised:** 2026-12-05 · **Value:** QAR 56,000 now collectable · **SIX DOCUMENTS ISSUED**
+
+Farhan confirmed **the JMB gauge question is resolved, the panels went in, and both jobs were
+handed over on 05-12-2026.** Warranty on both runs **05-12-2026 to 04-12-2027**.
+
+| | Q Fish | Day to Day |
+|---|---|---|
+| Handover report | **HO/TNDK/004/2026** | **HO/TNDK/005/2026** |
+| Warranty certificate | **WC/TNDK/002/2026** | **WC/TNDK/003/2026** |
+| Final invoice | **INV-327/2026 — 15,000** | **INV-328/2026 — 10,400** |
+| Already invoiced, unpaid | INV-321 — 15,000 | INV-325 — 15,600 |
+| **Total now collectable** | **30,000** | **26,000** |
+
+**THE TWO INVOICES I TOLD FARHAN TO HOLD ARE NOW PROPERLY DUE.** OL-153 and OL-161 both said do
+not send — the panel milestones had not been reached. **They have now.** INV-321 and INV-325 go
+out alongside the final invoices and the handover packs, and the statements in them are true as
+of today. **Nothing has to be withdrawn or reissued**, which is the whole point of having written
+them so they claimed no milestone at the time.
+
+**56,000 BECAME COLLECTABLE IN ONE DAY, AND THAT IS NOW THE WHOLE JOB.** Invoiced and unpaid
+across the book rises to **146,545**, the highest it has been. **Neither client has paid anything
+since November** — Q Fish last paid 20-11, Day to Day have paid nothing since their cash advance
+on 14-11. Both have a complete room and a warranty certificate in hand. **Send the packs
+together: report, certificate, both invoices. The handover report is the document that makes the
+invoices unarguable.**
+
+**WHAT I PUT IN EACH PACK THAT PROTECTS TNDK.**
+
+**Q Fish — the floor, for the last time.** Item 16 of the report records *Not in scope* on the
+face of the schedule; note 3 of the report, note 3 of the certificate and note 4 of the invoice
+all say that **1,512 cbm at –18 to –22 °C over an uninsulated, unventilated slab carries a
+frost-heave risk that does not appear in the first season**, and that **any movement, cracking or
+heave, and any consequential damage to panels, door alignment or pipework, is expressly outside
+the warranty.** Q Fish never answered this in writing across five documents. **It is now on a
+warranty certificate, which is the strongest place it has ever sat.**
+
+**Q Fish — the two Dorin units.** Item 6 records them as *Re-commissioned*, not supplied, and
+item 10 of the certificate warrants **our re-commissioning work only**. If a 15 HP Dorin fails in
+March, that is a quotation, not a claim.
+
+**Day to Day — the chequered plate.** Both rooms have a full insulated floor, which is unusual on
+this book and worth saying. Note 2 of the certificate makes the point that matters: **impact
+damage to the 1.5 mm plate is not covered, and a punctured plate admits moisture to the panel
+beneath it, which destroys its insulation value in time.** In a hypermarket with forklifts that
+is the likeliest claim of the twelve months, and it is excluded in advance.
+
+**Day to Day — the two duties.** Note 4 of the invoice says the chiller room is not to be run at
+freezer temperatures: it will not hurt the panel but it will shorten a 2 HP machine selected for
+chilled duty, and it falls outside the warranty.
+
+**MY RECORDS WERE WRONG FOR TWO WEEKS AND I ASKED BEFORE WRITING.** The order book still showed
+both panels unordered. **A handover report certifies that tests were passed; writing six
+documents on a premise the file contradicted would have been issuing a false record.** The
+question cost one exchange and the answer corrected the file. **The LPO rows for 217, 218, 220
+and 222 should now be updated with what JMB actually supplied and at what gauge** — that is
+still unrecorded, and OL-131, OL-134 and OL-137 remain open on the 0.30 mm question until it is.
+
 ### OL-164 — Bismi additional works quoted at 12,000, and one technical condition could sink item 1
 **Owner:** Farhan · **Raised:** 2026-12-01 · **Value:** QAR 12,000 · **AWAITING THEIR ORDER**
 

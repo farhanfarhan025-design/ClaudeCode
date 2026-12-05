@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Receivables from customers, as at 26-11-2026. HBK-BWTC-BEIL JV excluded at Farhan's instruction."""
+"""Receivables from customers, as at 05-12-2026. HBK-BWTC-BEIL JV excluded at Farhan's instruction."""
 import io
 
 SP = "/tmp/claude-0/-home-user-ClaudeCode/f198eb8f-5169-5011-a0a8-bd4d87e7e71f/scratchpad"
@@ -9,22 +9,22 @@ q = lambda n: "{:,.2f}".format(n)
 ROWS = [
     ("Consolidated Contractors (CCC)", "Cold rooms — CCC Labor Camp", 253500, 76050, 76050, 101400,
      "INV-293 for the second 30%. Work complete; the third 30% and the 10% retention have never been invoiced."),
-    ("M/s. Q Fish Trading", "Freezer room enlargement, 1,512 cbm", 150000, 120000, 15000, 15000,
-     "80% collected. INV-321 raised for the third stage of 15,000, leaving a 15,000 final. The panel has still "
-     "not been ordered, let alone installed, so nothing on site yet answers either stage."),
+    ("M/s. Q Fish Trading", "Freezer room enlargement, 1,512 cbm", 150000, 120000, 30000, 0,
+     "Complete and handed over 05-12 (HO/TNDK/004). Both remaining stages now invoiced \u2014 INV-321 for 15,000 "
+     "and the final INV-327 for 15,000. Nothing further will be invoiced."),
     ("Al Mairqab Industrial Investment (Aalaf)", "Chiller room, civil works, SS shelving", 95000, 28500, 0, 66500,
      "30% advance paid 12-11 by crossed cheque (RCT-313). Their LPO delivery date of 17-11 has passed."),
     ("Oscar Prime Trading (2nd job)", "Five cold rooms", 170000, 119000, 0, 51000,
      "The 119,000 advice read “Pending Approval” and has never been confirmed on a statement. A further "
      "25,000 was instructed on 19-11-2026, also “Pending Approval” — not taken to received until the credit shows."),
-    ("Bismi Group International", "Freezer room, preparation room, epoxy", 110000, 90000, 0, 20000,
-     "Stage 2 completed 24-11 (RCT-324), 2,000 on account of stage 3. The panel gate is passed, so the machine "
-     "now goes to site. 9,000 before the epoxy and 11,000 at handover."),
+    ("Bismi Group International", "Freezer room, preparation room, epoxy", 110000, 100000, 0, 10000,
+     "Stage 3 completed 05-12 (RCT-326), 1,000 on account of stage 4. All three work gates passed; the epoxy "
+     "now follows. Only the 10,000 handover balance remains."),
     ("One A Design, Build and Trading", "Chiller + freezer — Capital Grille, ABESQ", 73500, 67125, 6375, 0,
      "INV-275 settled in full on 19-10-2026 (advice produced 19-11). Only 6,375 of INV-300 remains."),
-    ("M/s. Day to Day Hypermarket", "Chiller room + freezer room", 52000, 26000, 15600, 10400,
-     "Advance paid in cash 14-11. INV-325 raised for the 30% panel stage, but LPO-218 for that panel is still "
-     "held on the JMB gauge question, so the milestone has not been reached. 20% at handover."),
+    ("M/s. Day to Day Hypermarket", "Chiller room + freezer room", 52000, 26000, 26000, 0,
+     "Complete and handed over 05-12 (HO/TNDK/005). Both remaining stages now invoiced \u2014 INV-325 for 15,600 "
+     "and the final INV-328 for 10,400. Advance was paid in cash; nothing has been paid since."),
     ("Home-Made by Earth", "Chiller + freezer rooms", 46900, 44555, 0, 2345,
      "INV-290 settled by cheque 00000008 dated 27-10-2026 (RCT-315). LPO words still read 45,300 against figures of 46,900 (OL-084) \u2014 the gap is 1,600 against a 2,345 retention."),
     ("Oscar Prime Trading (3rd job)", "Chiller room 4.00 x 3.90 x 2.70 m", 31370, 24700, 6670, 0,
@@ -108,7 +108,7 @@ HTML = u"""<!DOCTYPE html>
   <div class="ttl">AMOUNTS RECEIVABLE FROM CUSTOMERS</div>
 </div>
 <div class="rule"></div>
-<div class="asat"><b>As at 26 November 2026.</b> Figures in Qatari Riyals.
+<div class="asat"><b>As at 5 December 2026.</b> Figures in Qatari Riyals.
 <b>Al Zahrawi Medical, Everbloom, Oscar Prime's first contract and Gozl Veterinary are settled and closed off this list.</b> <b>Gozl paid the final 11,960 on 23-11-2026, closing a 59,800 contract approved only on 29-10-2026.</b> <b>Oscar Prime's 10,750 was paid on 01-09-2026 and One A's INV-275 on 19-10-2026 — both advices were produced only on 19-11, having been carried as unpaid until then.</b> <b>HBK-BWTC-BEIL JV (Mesaieed) is excluded at your instruction</b> &mdash; that contract carries a further
 QAR 400,000.00 receivable, of which 340,000.00 has never been invoiced.</div>
 
@@ -155,7 +155,7 @@ outstanding, with their own delivery date of 17-11 already past.
 
 <div class="foot">
 The New Doha Kitchen Equipment Services W.L.L.&nbsp; |&nbsp; P.O. Box 80247, Doha, State of Qatar&nbsp; |&nbsp; C.R. 199351&nbsp; |&nbsp; Tel: 7706 0676<br/>
-<i>Internal receivables report &mdash; prepared 26 November 2026 from the order book.</i>
+<i>Internal receivables report &mdash; prepared 5 December 2026 from the order book.</i>
 </div>
 </body></html>"""
 
