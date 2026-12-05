@@ -3487,6 +3487,36 @@ out and before the PCC cover, and after the RCC pour — each on one working day
 30% advance of 28,500 was raised on 03-11 and is outstanding. Their LPO's delivery date of
 17-11-2026 is this week and the programme has not started.
 
+### OL-166 — Bismi clear stage 3 in cash; only the handover balance is left
+**Owner:** Farhan · **Raised:** 2026-12-05 · **Value:** QAR 10,000 received · **THE EPOXY NOW FOLLOWS**
+
+**RCT-326/2026** — **10,000 in cash on 05-12-2026**, applied as **9,000 completing stage 3** (10%
+on installation of the machine, before the epoxy) and **1,000 on account of stage 4**. Received
+to date **100,000 of 110,000**; balance **10,000**, being the 11,000 handover stage less the
+1,000 on account. The receipt states that split on its face.
+
+**ALL THREE WORK GATES ARE NOW PASSED AND THE EPOXY IS THE NEXT OBLIGATION — TNDK'S, NOT THEIRS.**
+Note 3 commits in writing to confirming the date and asks for the area cleared and free of
+traffic while the floor is laid **and while it cures**. An epoxy floor walked on before it cures
+is a floor laid twice, at TNDK's cost.
+
+**SIXTH LARGE CASH RECEIPT, AND STILL NOT ONE DEPOSIT SLIP.**
+
+| | QAR |
+|---|---|
+| Bismi — 18-10, 17-11, 24-11, **05-12** | **64,975** |
+| Day to Day — 14-11 | 26,000 |
+| Panda Cakes — 05-11 | 5,800 |
+| **Total cash, no deposit reference** | **96,775** |
+
+**Bismi alone are now 64,975 of it.** Six signed receipts in clients' hands and nothing on TNDK's
+side showing any of it reached a bank. **At 96,775 this has stopped being an administrative
+untidiness.**
+
+**91% COLLECTED ON A 110,000 CONTRACT, EVERY STAGE PAID AS IT FELL DUE.** With Gozl closed and
+Panda Cakes at 95%, Bismi are the best-paying live account on the book — and the only client who
+has crossed every cheque correctly without being asked twice.
+
 ### OL-167 — Q Fish and Day to Day both hand over, and two "do not send" invoices become live
 **Owner:** Farhan · **Raised:** 2026-12-05 · **Value:** QAR 56,000 now collectable · **SIX DOCUMENTS ISSUED**
 
