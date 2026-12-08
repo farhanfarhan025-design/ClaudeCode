@@ -1,0 +1,47 @@
+{
+  "type": "quotation",
+  "badge": ["PANEL ROOM", "QUOTATION"],
+  "number": "QUT/DCTS/264/2026",
+  "date": "08-12-2026",
+  "ref": "15 days from date of quotation",
+  "meta_labels": ["QUOTATION NO", "DATE", "VALIDITY"],
+  "currency": "QAR",
+  "filename": "Quotation_QUT-DCTS-264-2026_DayToDay_50mmPanelRoom_3300x4500x2400",
+  "notes_new_page": true,
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "TO",
+    "name": "M/s. Day to Day Hypermarket",
+    "fields": [
+      "Doha, State of Qatar",
+      {"label": "Subject", "value": "Supply and installation of a 50 mm insulated sandwich panel room, with door and two sliding glass windows"},
+      {"label": "Room size", "value": "3.30 m (L) x 4.50 m (W) x 2.40 m (H) — 14.85 sqm floor area, 35.64 cbm"},
+      {"label": "Panel take-off", "value": "Walls 37.44 sqm + ceiling 14.85 sqm = 52.29 SQM of 50 mm panel"},
+      {"label": "Work completion", "value": "4 to 6 working days from receipt of the payment, subject to site readiness"},
+      {"label": "Payment", "value": "100% in advance with the confirmed order"}
+    ]
+  },
+  "lines": [
+    {
+      "description": "SUPPLY AND INSTALLATION OF A 50 mm INSULATED SANDWICH PANEL ROOM, 3.30 x 4.50 x 2.40 m\n• PANEL — supply and installation of 50 mm insulated sandwich panel to the walls and ceiling: WALLS 37.44 SQM AND CEILING 14.85 SQM, 52.29 SQM IN ALL, set out, erected, plumbed, aligned and sealed, with all aluminium coving, corner angles, silicone sealant, PU foam, rivets, fasteners and accessories, including the cutting, fitting and sealing of panel around any existing column, beam or service within the room outline.\n• DOOR — one (1) ALUMINIUM FRAMED DOOR, clear opening 900 x 1900 mm, complete with frame, hinges, handle, lock and all hardware, hung, adjusted and sealed into the panel.\n• WINDOWS — two (2) SLIDING GLASS WINDOWS in aluminium frames, supplied and installed into the panel, with the opening formed, trimmed and sealed, the frames packed and fixed true, and the sliding leaves adjusted to run free and close square.\n• All labour, supervision, tools, lifting, consumables, transportation to and from site, and clearing away of our packaging and offcuts on completion.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 9650.00
+    }
+  ],
+  "grand_total_label": "TOTAL (LUMP SUM)",
+  "notes": [
+    "THE SIZE OF THE TWO WINDOWS IS NOT YET FIXED, AND WE NEED IT IN WRITING BEFORE WE FABRICATE. Your enquiry gives the quantity but not the dimensions. The price above allows for two (2) sliding glass windows of ordinary service size in aluminium frames. KINDLY CONFIRM THE WIDTH, HEIGHT AND POSITION OF EACH WINDOW IN WRITING with your order. A panel cut for a window cannot be un-cut, and a window materially larger than ordinary service size, or one requiring toughened or laminated glass, will be re-quoted before anything is ordered or cut.",
+    "THIS IS A PANEL ENCLOSURE, NOT A REFRIGERATED ROOM. No refrigeration, cooling, condensing unit, evaporator, control panel or temperature control of any kind is included, and none is implied by the use of insulated panel. The 50 mm panel is supplied as a hygienic, insulated partition and ceiling. Should you want this room cooled, we shall be pleased to quote the refrigeration separately — the room as built can take it.",
+    "NO INSULATED FLOOR IS INCLUDED. The room is erected on your existing floor, which is to be level, sound and finished before we begin. Panel can only be set out square and plumb on a flat base, and we erect to the floor as we find it. We shall be pleased to quote an insulated floor separately if you want one.",
+    "WHAT IS NOT INCLUDED, AND WE LIST IT SO THERE IS NO DOUBT LATER. Refrigeration of any kind; the insulated floor; ELECTRICAL WORK OF ANY KIND, including lighting inside the room, switches, sockets, wiring and the supply to them; drainage; fire detection, sprinkler alteration or ductwork; civil and builder's work, plinths, screeds and floor levelling; shelving, racking or fittings inside the room; painting or finishes beyond the panel's own factory finish; permits and approvals; and the removal of your own existing fittings from the area before we start.",
+    "WHAT WE NEED FROM YOU BEFORE WE START. A clear, level and finished floor with the area emptied; the agreed window sizes and positions in writing; confirmation of the door swing and handing; and reasonable access for the full 4 to 6 working days. The completion period runs from receipt of the payment AND from the date a ready area is available to us, not from the date of the order alone. Work is priced for normal working hours; night or holiday working, if required by the store programme, will be quoted separately.",
+    "WARRANTY: twelve (12) months from the date of completion on the sandwich panel, the aluminium door, the two sliding glass windows and our workmanship, including the coving, sealing and finishing. Excludes glass breakage after handover, damage from misuse or impact including trolley, pallet and forklift damage, water ingress, unauthorised modification, and ordinary wear to handles, locks and sliding gear.",
+    "PAYMENT: 100% in advance with your confirmed order. Payment may be made in cash, or by cheque or bank transfer; cheques to be crossed \"A/C PAYEE ONLY\" and drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L. — with NO word between Equipment and Services. Where payment is made in cash, kindly obtain our numbered receipt at the time. Prices are quoted in Qatari Riyals, are for the complete scope described above as one lump sum, and are valid for fifteen (15) days from the date of this quotation. We thank you for the enquiry and for your continued confidence in us."
+  ]
+}

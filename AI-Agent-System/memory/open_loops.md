@@ -3487,6 +3487,44 @@ out and before the PCC cover, and after the RCC pour — each on one working day
 30% advance of 28,500 was raised on 03-11 and is outstanding. Their LPO's delivery date of
 17-11-2026 is this week and the programme has not started.
 
+### OL-170 — Day to Day quoted a second room, while 26,000 on the first is still unpaid
+**Owner:** Farhan · **Raised:** 2026-12-08 · **Value:** QAR 9,650 · **ASK FOR THE 26,000 WITH IT**
+
+**QUT/DCTS/264/2026** — M/s. Day to Day Hypermarket. **50 mm insulated sandwich panel room,
+3.30 x 4.50 x 2.40 m.** Panel take-off **walls 37.44 + ceiling 14.85 = 52.29 sqm**; one aluminium
+framed door 900 x 1900; **two sliding glass windows**. **9,650 lump sum, 100% in advance**, 4 to
+6 working days. Pricing on page 1, conditions overleaf.
+
+**THE COMMERCIAL POINT COMES BEFORE THE TECHNICAL ONE. THEY OWE 26,000 ON A FINISHED JOB.**
+Day to Day were handed over on 05-12 and **have paid nothing since their cash advance on
+14-11-2026** — INV-325 of 15,600 and INV-328 of 10,400 are both outstanding. **This quotation is
+the moment to ask for that money**, and it should travel with a short covering note, not alone.
+A client who is buying again is a client who can pay; the request will never be easier to make
+than this week. **100% in advance on the new room is therefore right and should not be softened**
+— it is also the only term that makes sense while 26,000 is owed on the last one.
+
+**THE WINDOW SIZES WERE NOT GIVEN AND NOTE 1 REFUSES TO GUESS.** The enquiry gives the quantity
+and nothing else. The note allows for two sliding glass windows of **ordinary service size**,
+asks for **width, height and position of each in writing with the order**, and says plainly that
+**a panel cut for a window cannot be un-cut** and that anything materially larger, or needing
+toughened or laminated glass, is re-quoted before cutting. **Glass is the one item here that can
+swallow the margin on a 9,650 job.**
+
+**NOTE 2 PREVENTS THE MOST LIKELY MISUNDERSTANDING ON THIS DOCUMENT.** Insulated panel on a
+hypermarket job invites the assumption that it is a cold room. **It is not refrigerated** — no
+condensing unit, no evaporator, no control panel, no temperature control — and the note says so
+in terms, while offering to quote the refrigeration separately. **Without it, a client takes
+delivery of a panel box and asks where the cooling is.**
+
+**NO FLOOR AND NO ELECTRICAL, BOTH NAMED.** Note 3 excludes the insulated floor and requires a
+level, sound, finished base. Note 4 lists everything else out by name, **electrical work of any
+kind included — lighting inside the room, switches, sockets, wiring and the supply to them.**
+On a room with no refrigeration, lighting is exactly what a client assumes is in the price.
+
+**THE PRICE IS FARHAN'S; THE TERMS ARE MY READING.** He gave 9,650 and said nothing about
+payment. 100% advance follows Sarus, PLG and Bismi-additional. **If he meant staged or on
+completion, one word changes it.**
+
 ### OL-169 — JMB 50 mm panel ordered at 9,790, and 158 sqm does not match any job on the book
 **Owner:** Farhan · **Raised:** 2026-12-05 · **Value:** QAR 9,790 · **TWO THINGS TO SETTLE BEFORE THE ADVANCE**
 
