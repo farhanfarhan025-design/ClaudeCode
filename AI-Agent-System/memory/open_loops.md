@@ -3487,6 +3487,46 @@ out and before the PCC cover, and after the RCC pour — each on one working day
 30% advance of 28,500 was raised on 03-11 and is outstanding. Their LPO's delivery date of
 17-11-2026 is this week and the programme has not started.
 
+### OL-171 — Al Wukair freezer service quoted at 1,700, and the ice is the symptom not the job
+**Owner:** Farhan · **Raised:** 2026-12-08 · **Value:** QAR 1,700 · **NEW CLIENT, NAME UNCONFIRMED**
+
+**QUT/DCTS/265/2026** — Al Wukair Free Zone. Service of the cold storage **freezer room**:
+de-icing, complete check of room and plant, water service, leak check and gas charging, run-up
+and handover. **1,700 lump sum, one (1) day, 100% in advance.** Pricing on page 1, conditions
+overleaf.
+
+**NOTE 1 IS THE WHOLE VALUE OF THIS DOCUMENT AND IT IS DELIBERATELY THE FIRST THING THEY READ.**
+*"Ice has a cause, and removing it is not the same as curing it."* Heavy ice in a freezer is a
+**symptom** — a worn or distorted door gasket, a door not closing square, a failed door frame
+heater, a failed defrost heater or termination, a blocked or frozen drain, or a breach in the
+panel's vapour seal. **This quotation clears the ice and finds the cause; it does not cure it.**
+The note says the finding will be reported in writing and the repair quoted, and warns plainly
+that **if the cause is not put right the ice returns, usually within weeks.**
+
+**WITHOUT THAT NOTE THIS IS A TRAP.** A client pays 1,700, the ice comes back in a month, and
+TNDK is blamed for a job it did exactly as quoted. **The warranty clause closes the loop: it
+expressly excludes the return of ice where the underlying cause was reported and not repaired.**
+
+**GAS CHARGING ON A ROOM THAT HAS ICED IS THE SECOND TRAP.** A freezer that needs topping up has
+usually lost its charge somewhere. Note 2 says a leak must be repaired **before** charging, that
+the repair is not included, and that **the gas follows the repair, not the other way round**.
+Note 3 limits the charge to one standard circuit. Note 4 keeps the compressor out: whether it
+still pumps cannot be known until the system is charged and run.
+
+**NOTE 7 PROTECTS THE PRODUCT AND THE PROGRAMME.** The room must be **emptied before work
+starts** — a freezer cannot be de-iced, washed and dried with goods in it — and TNDK does not
+accept responsibility for product left in it. The one day runs from a ready room, not from the
+order.
+
+**THE CLIENT'S NAME IS NOT CONFIRMED AND I HAVE WRITTEN WHAT FARHAN SAID.** *"Free zone
+Alwukair"* is an address as much as a name. **Before this goes out, give me the registered
+trading name and a person to address it to** — the quotation becomes an invoice later, and an
+invoice in the wrong name is returned for correction. Nothing else on the document needs to
+change.
+
+**NO HISTORY ON THIS CLIENT, SO 100% IN ADVANCE IS RIGHT**, and on a 1,700 one-day job it is
+also the only term worth administering.
+
 ### OL-170 — Day to Day quoted a second room, while 26,000 on the first is still unpaid
 **Owner:** Farhan · **Raised:** 2026-12-08 · **Value:** QAR 9,650 · **ASK FOR THE 26,000 WITH IT**
 
