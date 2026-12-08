@@ -1,0 +1,149 @@
+{
+  "type": "handover_report",
+  "number": "HO/TNDK/005/2026",
+  "date": "05-12-2026",
+  "ref": "QUT/DCTS/SQ145/2026 — INV-305, INV-325 and INV-328/2026",
+  "currency": "QAR",
+  "filename": "HandoverReport_HO-TNDK-005-2026_DayToDay_Chiller_and_FreezerRooms",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "HANDOVER TO",
+    "name": "M/s. Day to Day Hypermarket",
+    "fields": [
+      "Doha, State of Qatar",
+      {
+        "label": "Installation",
+        "value": "One (1) chiller room and one (1) freezer room, each 3.00 x 3.00 x 2.40 m internal (21.60 cbm each)"
+      },
+      {
+        "label": "Design conditions",
+        "value": "Chiller room 0 °C to +8 °C  |  Freezer room –18 °C to –22 °C"
+      },
+      {
+        "label": "Date of handover",
+        "value": "05 December 2026"
+      },
+      {
+        "label": "Warranty runs from",
+        "value": "05 December 2026 — twelve (12) months, see note 4"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "PANELS, BOTH ROOMS — 100 mm PUF sandwich panel to walls, ceiling and floor, 46.80 sqm to each room, erected, plumbed, aligned, coved and sealed, with all aluminium coving, corner angles, silicone sealing and fasteners",
+      "unit": "Rooms",
+      "qty": 2,
+      "result": "Complete"
+    },
+    {
+      "description": "INSULATED FLOORS, BOTH ROOMS — 100 mm PUF floor panel with 18 mm marine plywood and 1.5 mm MS chequered plate finish, 9.00 sqm to each room, levelled, jointed, sealed and coved to the wall panels",
+      "unit": "Rooms",
+      "qty": 2,
+      "result": "Complete"
+    },
+    {
+      "description": "COLD ROOM DOORS — two (2) hinged doors, clear opening 900 x 1900 mm, each with heated frame, magnetic gasket, hinges, handle with lock and internal safety release — one to the chiller room and one to the freezer room",
+      "unit": "Nos.",
+      "qty": 2,
+      "result": "Complete"
+    },
+    {
+      "description": "DOOR OPERATION — both doors close square on the gasket all round, frame heaters proved warm, handles, locks and internal safety releases operated from both sides, keys handed over",
+      "unit": "Check",
+      "qty": 2,
+      "result": "Checked"
+    },
+    {
+      "description": "CHILLER ROOM REFRIGERATION — one (1) 2 HP air-cooled condensing unit with its matching evaporating unit on R404A, set on anti-vibration mounts with clear airflow to the condenser",
+      "unit": "Set",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "FREEZER ROOM REFRIGERATION — one (1) 2.5 HP air-cooled condensing unit with its matching evaporating unit on R404A, and in addition the solenoid valve, electric defrost and the insulated drain line with heating tape",
+      "unit": "Set",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "PIPEWORK, BOTH ROOMS — copper suction and liquid lines brazed under a dry nitrogen purge, suction lines fully Armaflex insulated with vapour-sealed joints, clamped and supported, with sleeves and sealing at the panel penetrations",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "CIRCUIT ACCESSORIES, BOTH ROOMS — thermostatic expansion valves sized and set, filter driers, moisture-indicating sight glasses and service valves, with the solenoid valve to the freezer circuit",
+      "unit": "Sets",
+      "qty": 2,
+      "result": "Complete"
+    },
+    {
+      "description": "CONDENSATE DRAINS — insulated drain lines from both evaporators with traps and continuous fall to the discharge point, tested to run free, the freezer drain heated and proved not to freeze at the design condition",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "CONTROL PANELS — digital temperature controller with display, main isolator, contactors, overload protection, control fuses, all safeties and indicator lamps to each room, wired, labelled and set to its design condition",
+      "unit": "Nos.",
+      "qty": 2,
+      "result": "Complete"
+    },
+    {
+      "description": "LIGHTING, HEATERS AND ELECTRICAL WORKS — internal vapour-proof LED lighting with door switch and door frame heater to each room, and the complete power and control wiring from the control panels onward, earthed, glanded and identified",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "PRESSURE TEST AND EVACUATION — both refrigeration circuits pressure tested separately with dry nitrogen and each held under a standing pressure test, then each evacuated to a deep vacuum with a vacuum hold test",
+      "unit": "Tests",
+      "qty": 2,
+      "result": "Passed"
+    },
+    {
+      "description": "REFRIGERANT CHARGING — both circuits charged with R404A to the manufacturers' nameplate charges, each charge weighed in, and superheat and sub-cooling measured and set on each system",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "PULL-DOWN TESTS — the chiller room run down and proved to hold 0 °C to +8 °C, and the freezer room run down and proved to hold –18 °C to –22 °C, each through a full defrost sequence",
+      "unit": "Tests",
+      "qty": 2,
+      "result": "Passed"
+    },
+    {
+      "description": "SAFETY CONTROLS — high and low pressure cut-outs, compressor overloads, and controller set points and differentials proved and recorded on both systems",
+      "unit": "Tests",
+      "qty": 2,
+      "result": "Passed"
+    },
+    {
+      "description": "SITE CLEARANCE AND TRAINING — packaging, panel offcuts and debris removed and both rooms left clean; operation of the controllers, the defrost cycles, correct door use and the internal safety releases explained to your staff",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "HANDOVER OF THE INSTALLATION — both rooms handed over complete, running and holding their set points, with this report issued and our warranty running from the date above",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Handed over"
+    }
+  ],
+  "notes": [
+    "This report records the completion and handover of the chiller room and the freezer room described above, carried out against our approved quotation QUT/DCTS/SQ145/2026 of 30-10-2026, approved by you on 12-11-2026. Each item listed has been installed, tested or checked as stated, on both rooms.",
+    "READINGS. Suction and discharge pressures, superheat, sub-cooling, compressor running currents and the pull-down temperatures were measured on BOTH systems at commissioning and are held on our service record. A copy will be provided on request.",
+    "BOTH ROOMS HAVE A FULL INSULATED FLOOR, WHICH IS WORTH KNOWING. Each room is built on a 100 mm PUF floor panel with 18 mm marine plywood and a 1.5 mm MS chequered plate finish. The floor is therefore part of the insulated envelope and not an afterthought; please protect the chequered plate from forklift, pallet and trolley impact, as a punctured floor plate lets moisture into the panel beneath it.",
+    "WARRANTY. Twelve (12) months from 05 December 2026 on the cold room panels, both doors, both insulated floors and our workmanship, and twelve (12) months from the date of commissioning on both condensing units, both evaporating units, the electrical components and the controls. Full terms, exclusions and conditions are set out in our warranty certificate WC/TNDK/003/2026, which governs.",
+    "WHAT KEEPS THE ROOMS WORKING. Keep the condenser coils clean and clear of obstruction; do not block the evaporator airflow with stacked goods; keep the doors closed and the gaskets clean and undamaged; do not wash down the panels with a pressure hose; and let the defrost cycles complete rather than interrupting them. We recommend routine servicing twice a year on both systems and shall be pleased to quote you an annual maintenance contract.",
+    "ACCOUNT. Contract value QAR 52,000.00. Received QAR 26,000.00 with thanks, being the 50% advance paid in cash on 14-11-2026 under RCT-307/2026. Outstanding QAR 26,000.00 — QAR 15,600.00 under INV-325/2026, being the 30% panel stage, and QAR 10,400.00 under our final invoice INV-328/2026, which this handover releases. On settlement of both the contract stands at QAR 52,000.00 received in full and the account closes."
+  ]
+}

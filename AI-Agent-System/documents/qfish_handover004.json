@@ -1,0 +1,159 @@
+{
+  "type": "handover_report",
+  "number": "HO/TNDK/004/2026",
+  "date": "05-12-2026",
+  "ref": "QUT/DCTS/SQ144/2026 — INV-301, INV-310, INV-321 and INV-327/2026",
+  "currency": "QAR",
+  "filename": "HandoverReport_HO-TNDK-004-2026_QFish_FreezerRoomEnlargement",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "HANDOVER TO",
+    "name": "M/s. Q Fish Trading",
+    "fields": [
+      "C.R. 134683  |  P.O. Box 14569, Doha, State of Qatar",
+      {
+        "label": "Installation",
+        "value": "Enlargement of the freezer room — new panel enclosure, new refrigeration and re-commissioning of your existing plant"
+      },
+      {
+        "label": "Internal size",
+        "value": "18.00 m (L) x 14.00 m (W) x 6.00 m (H) — 1,512.00 cbm"
+      },
+      {
+        "label": "Design condition",
+        "value": "–18 °C to –22 °C"
+      },
+      {
+        "label": "Date of handover",
+        "value": "05 December 2026"
+      },
+      {
+        "label": "Warranty runs from",
+        "value": "05 December 2026 — twelve (12) months, see note 5"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "PANELS — 636.00 sqm of NEW 100 mm PUF sandwich panel: 384.00 sqm to all four walls and 252.00 sqm to the ceiling, erected, plumbed, aligned, coved and sealed, with all aluminium coving, corner angles, silicone sealing, PANEL SUPPORT STEEL, fasteners and accessories",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "SLIDING COLD ROOM DOOR — one (1) NEW sliding door, clear opening 2000 x 2500 mm, with heated frame, top track, rollers, bottom guides, gasket and internal safety release",
+      "unit": "No.",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "DOOR OPERATION — leaf runs free on the track, bottom guide set, gasket in contact all round, frame heater proved warm, internal safety release operated from inside, keys handed over",
+      "unit": "Check",
+      "qty": 1,
+      "result": "Checked"
+    },
+    {
+      "description": "NEW CONDENSING UNIT — BITZER (Germany) LH135/4JE-22Y-40P air-cooled condensing unit, 22 HP, set on anti-vibration mounts with clear airflow to the condenser",
+      "unit": "No.",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "NEW UNIT COOLER — GÜNTNER (Germany) GACC RX 050.2-2SN-JNA7E, mounted, levelled, secured and set with clearance for airflow and service",
+      "unit": "No.",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "YOUR TWO EXISTING DORIN 15 HP UNITS — re-connected and RE-COMMISSIONED: pressures, superheat and running currents measured and set, and the units run and proved on the enlarged room. THESE ARE YOUR OWN PLANT AND CARRY NO WARRANTY FROM US — see note 4",
+      "unit": "Nos.",
+      "qty": 2,
+      "result": "Re-commissioned"
+    },
+    {
+      "description": "PIPEWORK — copper suction and liquid lines brazed throughout under a dry nitrogen purge, suction lines fully Armaflex insulated with vapour-sealed joints, run on clamps and supports with sleeves and sealing at the panel penetrations",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "CIRCUIT ACCESSORIES — thermostatic expansion valves sized and set, filter driers, moisture-indicating sight glasses, solenoid valves and service valves fitted and proved",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "ELECTRIC DEFROST AND DRAINS — electric defrost proved through a full cycle, and the insulated and HEATED condensate drain lines run with traps and continuous fall, tested to run free and proved not to freeze at the design condition",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "CONTROL PANEL — digital temperature controller with display, main isolator, contactors, overload protection, control fuses, all safeties and indicator lamps, wired, labelled and set to the design condition",
+      "unit": "No.",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "LIGHTING, HEATERS AND ELECTRICAL WORKS — internal vapour-proof LED lighting, door frame heater, and the complete power and control wiring from the control panel onward, earthed, glanded and identified",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "PRESSURE TEST AND EVACUATION — all refrigeration circuits pressure tested with dry nitrogen and held under a standing pressure test, then evacuated to a deep vacuum with a vacuum hold test to draw off moisture and non-condensables",
+      "unit": "Tests",
+      "qty": 1,
+      "result": "Passed"
+    },
+    {
+      "description": "REFRIGERANT CHARGING — all circuits charged to the manufacturers' nameplate charges, each charge weighed in, and superheat and sub-cooling measured and set",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "PULL-DOWN TEST — room run down from ambient and proved to reach and hold the design condition of –18 °C to –22 °C through a full defrost sequence",
+      "unit": "Test",
+      "qty": 1,
+      "result": "Passed"
+    },
+    {
+      "description": "SAFETY CONTROLS — high and low pressure cut-outs, compressor overloads, and controller set points and differentials proved and recorded on every system serving the room",
+      "unit": "Tests",
+      "qty": 1,
+      "result": "Passed"
+    },
+    {
+      "description": "NO INSULATED FLOOR AND NO UNDER-FLOOR VENTILATION — neither is included in this contract and neither has been installed. The room stands on your existing slab. SEE NOTE 3",
+      "unit": "—",
+      "qty": 1,
+      "result": "Not in scope"
+    },
+    {
+      "description": "SITE CLEARANCE AND TRAINING — packaging, panel offcuts and debris removed and the area left clean; operation of the controller, the defrost cycle, correct door use, the internal safety release and the duty of the existing units explained to your staff",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "HANDOVER OF THE INSTALLATION — room handed over complete, running and holding its set point, with this report issued and our warranty running from the date above",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Handed over"
+    }
+  ],
+  "notes": [
+    "This report records the completion and handover of the freezer room enlargement described above, carried out against our quotation QUT/DCTS/SQ144/2026 as approved and company-stamped by you on 06-11-2026. Each item listed has been installed, tested, re-commissioned or checked as stated.",
+    "READINGS. Suction and discharge pressures, superheat, sub-cooling, compressor running currents and the room pull-down temperature were measured at commissioning on the new plant AND on your two existing Dorin units, and are held on our service record. A copy will be provided on request.",
+    "THE FLOOR REMAINS OUTSIDE THIS CONTRACT, AND WE RECORD IT HERE FOR THE LAST TIME. No floor panel, insulated floor build-up, under-floor ventilation or under-floor heating is included, and the room stands on your existing slab. On a room of 1,512 cbm held at –18 °C to –22 °C, frost heave beneath an uninsulated and unventilated slab is a real and well-documented risk over time, and it does not appear in the first season. We have raised this in writing at every stage of this contract and we remain ready to survey the slab and quote an insulated floor or an under-floor ventilation system. Any movement, cracking or heave of the slab is outside our warranty.",
+    "YOUR TWO EXISTING DORIN 15 HP UNITS CARRY NO WARRANTY FROM US. They are your own equipment, re-used and re-commissioned under this contract. We warrant our re-commissioning work — the connections, the settings and the testing we carried out — but not the condensing units themselves, their capacity, their performance or their continued operation.",
+    "WARRANTY. Twelve (12) months from 05 December 2026 on the cold room panels, the new sliding door and our workmanship, and twelve (12) months from the date of commissioning on the new BITZER condensing unit, the new Güntner unit cooler, the electrical components and the controls. Full terms, exclusions and conditions are set out in our warranty certificate WC/TNDK/002/2026, which governs. We recommend routine servicing twice a year and shall be pleased to quote you an annual maintenance contract.",
+    "ACCOUNT. Contract value QAR 150,000.00. Received QAR 120,000.00 with thanks across eight transfers. Outstanding QAR 30,000.00 — QAR 15,000.00 under INV-321/2026 and QAR 15,000.00 under our final invoice INV-327/2026, which this handover releases. On settlement the contract stands at QAR 150,000.00 received in full and the account closes."
+  ]
+}
