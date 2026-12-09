@@ -1,0 +1,46 @@
+{
+  "type": "receipt",
+  "number": "RCT-329/2026",
+  "date": "09-12-2026",
+  "ref": "INV-325/2026 and INV-328/2026",
+  "meta_labels": ["RECEIPT NO", "DATE", "AGAINST INVOICES"],
+  "currency": "QAR",
+  "filename": "Receipt_RCT-329-2026_DayToDay_FinalBalance_ContractSettledInFull",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "RECEIVED FROM",
+    "name": "M/s. Day to Day Hypermarket",
+    "fields": [
+      "Doha, State of Qatar",
+      {"label": "Project", "value": "One (1) chiller room and one (1) freezer room, each 3.00 x 3.00 x 2.40 m — handed over 05-12-2026"},
+      {"label": "Our quotation", "value": "QUT/DCTS/SQ145/2026 — approved 12-11-2026"},
+      {"label": "Contract Value", "value": "QAR 52,000.00"},
+      {"label": "Status", "value": "FINAL BALANCE RECEIVED — THIS CONTRACT IS SETTLED IN FULL"},
+      {"label": "Balance After This Receipt", "value": "NIL — the account between us is closed"}
+    ]
+  },
+  "lines": [
+    {"description": "Payment received in cash against INV-325/2026 dated 26-11-2026 — the second instalment, being 30% on the panel stage", "unit": "Job", "qty": 1, "rate": 15600.00},
+    {"description": "Payment received in cash against INV-328/2026 dated 05-12-2026 — the third and final instalment, being 20% at handover of the chiller room and the freezer room", "unit": "Job", "qty": 1, "rate": 10400.00}
+  ],
+  "grand_total_label": "TOTAL RECEIVED",
+  "instrument": {
+    "type": "cash",
+    "payment_mode": "Cash",
+    "received_on": "09-12-2026",
+    "against": "INV-325/2026 (QAR 15,600.00) and INV-328/2026 (QAR 10,400.00) — both settled in full"
+  },
+  "notes": [
+    "THIS CONTRACT IS NOW SETTLED IN FULL AND THE ACCOUNT IS CLOSED. Contract value QAR 52,000.00, payable 50% advance, 30% on the panel stage and 20% at handover. Received: QAR 26,000.00 in cash on 14-11-2026, being the 50% advance against INV-305/2026 and receipted under RCT-307/2026; and QAR 26,000.00 in cash by this receipt, settling INV-325/2026 of QAR 15,600.00 and INV-328/2026 of QAR 10,400.00 in full. TOTAL RECEIVED QAR 52,000.00. NOTHING FURTHER IS DUE and no further invoice will follow on this contract.",
+    "Received with thanks, in cash. Both invoices are discharged by this one receipt and neither remains outstanding; kindly mark INV-325/2026 and INV-328/2026 as paid in your records against this receipt number.",
+    "WHAT YOU HOLD, AND IT COSTS YOU NOTHING FURTHER. Handover report HO/TNDK/005/2026 of 05-12-2026 records every item installed, tested and checked on both rooms — the chiller room proved to hold 0 °C to +8 °C and the freezer room –18 °C to –22 °C, each through a full defrost sequence. Warranty certificate WC/TNDK/003/2026 gives TWELVE (12) MONTHS to 04 DECEMBER 2027 on the panels, both insulated floors, both doors, both machines, the controls and our workmanship.",
+    "THE ONE THING WE ASK YOU TO WATCH. Each room stands on a full insulated floor — 100 mm PUF panel, 18 mm marine plywood and a 1.5 mm chequered plate. That plate is all that lies between a forklift or pallet wheel and the insulation beneath it. Impact damage to it is not covered by the warranty, and a punctured plate lets moisture into the panel below, which destroys its insulation value in time. Please report any puncture at once. We recommend routine servicing twice a year on both systems and shall be pleased to quote you an annual maintenance contract.",
+    "WITH OUR THANKS FOR A CONTRACT COMPLETED AND SETTLED IN UNDER A MONTH. Your quotation was approved on 12-11-2026, both rooms were handed over on 05-12-2026 and the account is settled today. We are grateful for the order and for the straightforward way it has been dealt with throughout, and we look forward to our quotation QUT/DCTS/264/2026 for the panel room, which is with you.",
+    "This receipt is issued against INV-325/2026 and INV-328/2026 and is subject to the terms of our approved quotation QUT/DCTS/SQ145/2026."
+  ]
+}

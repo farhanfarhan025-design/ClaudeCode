@@ -3487,6 +3487,48 @@ out and before the PCC cover, and after the RCC pour — each on one working day
 30% advance of 28,500 was raised on 03-11 and is outstanding. Their LPO's delivery date of
 17-11-2026 is this week and the programme has not started.
 
+### OL-172 — Day to Day settle the whole balance in cash four days after handover
+**Owner:** Farhan · **Raised:** 2026-12-09 · **CONTRACT CLOSED AT 52,000** · **SEVENTH CASH RECEIPT**
+
+**RCT-329/2026** — **26,000 in cash on 09-12-2026**, discharging **INV-325/2026 (15,600)** and
+**INV-328/2026 (10,400)** together in one receipt. Contract 52,000; received 52,000; **account
+closed. Nothing further will be invoiced.**
+
+**TWENTY-SEVEN DAYS FROM APPROVAL TO SETTLEMENT.** Quotation approved **12-11-2026**, both rooms
+handed over **05-12**, account settled **09-12**. Two rooms built, tested, handed over and paid
+inside four weeks. **Only Gozl's 25 days beats it on this book.**
+
+**THIS CLOSES THE INVOICE I WAS WARNED ABOUT TWICE.** INV-325 was prepared on 26-11 and OL-161
+said do not send it — the panel milestone had not been reached and the JMB gauge question was
+still holding LPO-218. **It was written to claim no milestone precisely so it would survive the
+wait, and it did: it needed no withdrawal, no reissue, and it has now been paid in full
+alongside the final invoice.** That is the second time this term the discipline has paid off,
+Q Fish being the first.
+
+**SEVENTH LARGE CASH RECEIPT, AND THE RUNNING TOTAL IS NOW 122,775.**
+
+| | QAR |
+|---|---|
+| Bismi — 18-10, 17-11, 24-11, 05-12 | 64,975 |
+| **Day to Day — 14-11 and 09-12** | **52,000** |
+| Panda Cakes — 05-11 | 5,800 |
+| **Total cash received, no deposit reference against any of it** | **122,775** |
+
+**Day to Day paid their ENTIRE 52,000 contract in cash, in two payments.** Seven signed receipts
+are in clients' hands and **nothing on TNDK's side shows that any of this money reached a bank.**
+At 122,775 across three clients this is no longer an untidiness in the register; it is the single
+largest unverified figure on the book, and one statement download resolves all of it.
+
+**THE RECEIPT CARRIES A SOFT NUDGE, DELIBERATELY.** Note 5 thanks them for a contract completed
+and settled in under a month and says TNDK looks forward to **QUT/DCTS/264/2026**, the 50 mm
+panel room quoted to them yesterday at 9,650. **A client who has just paid 26,000 in cash and
+been thanked for it is the best-disposed they will ever be toward the next quotation.** OL-170
+said this quotation should travel with a request for the 26,000; the money arrived first, so the
+nudge replaces the chase.
+
+**Receivables: 351,790 across 9 customers.** Day to Day are off the list entirely. Invoiced and
+unpaid falls from 146,545 to **120,545**.
+
 ### OL-171 — Al Wukair freezer service quoted at 1,700, and the ice is the symptom not the job
 **Owner:** Farhan · **Raised:** 2026-12-08 · **Value:** QAR 1,700 · **NEW CLIENT, NAME UNCONFIRMED**
 

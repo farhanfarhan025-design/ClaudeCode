@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Receivables from customers, as at 05-12-2026. HBK-BWTC-BEIL JV excluded at Farhan's instruction."""
+"""Receivables from customers, as at 09-12-2026. HBK-BWTC-BEIL JV excluded at Farhan's instruction."""
 import io
 
 SP = "/tmp/claude-0/-home-user-ClaudeCode/f198eb8f-5169-5011-a0a8-bd4d87e7e71f/scratchpad"
@@ -22,9 +22,6 @@ ROWS = [
      "now follows. Only the 10,000 handover balance remains."),
     ("One A Design, Build and Trading", "Chiller + freezer — Capital Grille, ABESQ", 73500, 67125, 6375, 0,
      "INV-275 settled in full on 19-10-2026 (advice produced 19-11). Only 6,375 of INV-300 remains."),
-    ("M/s. Day to Day Hypermarket", "Chiller room + freezer room", 52000, 26000, 26000, 0,
-     "Complete and handed over 05-12 (HO/TNDK/005). Both remaining stages now invoiced \u2014 INV-325 for 15,600 "
-     "and the final INV-328 for 10,400. Advance was paid in cash; nothing has been paid since."),
     ("Home-Made by Earth", "Chiller + freezer rooms", 46900, 44555, 0, 2345,
      "INV-290 settled by cheque 00000008 dated 27-10-2026 (RCT-315). LPO words still read 45,300 against figures of 46,900 (OL-084) \u2014 the gap is 1,600 against a 2,345 retention."),
     ("Oscar Prime Trading (3rd job)", "Chiller room 4.00 x 3.90 x 2.70 m", 31370, 24700, 6670, 0,
@@ -108,8 +105,8 @@ HTML = u"""<!DOCTYPE html>
   <div class="ttl">AMOUNTS RECEIVABLE FROM CUSTOMERS</div>
 </div>
 <div class="rule"></div>
-<div class="asat"><b>As at 5 December 2026.</b> Figures in Qatari Riyals.
-<b>Al Zahrawi Medical, Everbloom, Oscar Prime's first contract and Gozl Veterinary are settled and closed off this list.</b> <b>Gozl paid the final 11,960 on 23-11-2026, closing a 59,800 contract approved only on 29-10-2026.</b> <b>Oscar Prime's 10,750 was paid on 01-09-2026 and One A's INV-275 on 19-10-2026 — both advices were produced only on 19-11, having been carried as unpaid until then.</b> <b>HBK-BWTC-BEIL JV (Mesaieed) is excluded at your instruction</b> &mdash; that contract carries a further
+<div class="asat"><b>As at 9 December 2026.</b> Figures in Qatari Riyals.
+<b>Al Zahrawi Medical, Everbloom, Oscar Prime's first contract, Gozl Veterinary and Day to Day Hypermarket are settled and closed off this list.</b> <b>Day to Day paid their whole 26,000 balance in cash on 09-12-2026, four days after handover, closing a 52,000 contract approved only on 12-11-2026.</b> <b>Gozl paid the final 11,960 on 23-11-2026, closing a 59,800 contract approved only on 29-10-2026.</b> <b>Oscar Prime's 10,750 was paid on 01-09-2026 and One A's INV-275 on 19-10-2026 — both advices were produced only on 19-11, having been carried as unpaid until then.</b> <b>HBK-BWTC-BEIL JV (Mesaieed) is excluded at your instruction</b> &mdash; that contract carries a further
 QAR 400,000.00 receivable, of which 340,000.00 has never been invoiced.</div>
 
 <div class="cards">
@@ -122,7 +119,7 @@ QAR 400,000.00 receivable, of which 340,000.00 has never been invoiced.</div>
 <table>
 <tr><th class="l">#</th><th class="l">Customer / project</th><th>Contract</th><th>Received</th><th>Invoiced,<br/>unpaid</th><th>Not yet<br/>invoiced</th><th>Total<br/>receivable</th></tr>
 __ROWS__
-<tr class="tot"><td></td><td>TOTAL &mdash; 10 customers, HBK excluded</td><td class="r">__CONTRACT__</td><td class="r">__RECD__</td><td class="r">__INV__</td><td class="r">__NOTINV__</td><td class="r">__OUT__</td></tr>
+<tr class="tot"><td></td><td>TOTAL &mdash; 9 customers, HBK excluded</td><td class="r">__CONTRACT__</td><td class="r">__RECD__</td><td class="r">__INV__</td><td class="r">__NOTINV__</td><td class="r">__OUT__</td></tr>
 </table>
 
 <h2>NOT INCLUDED IN THE TOTAL &mdash; no payment record on file</h2>
@@ -155,7 +152,7 @@ outstanding, with their own delivery date of 17-11 already past.
 
 <div class="foot">
 The New Doha Kitchen Equipment Services W.L.L.&nbsp; |&nbsp; P.O. Box 80247, Doha, State of Qatar&nbsp; |&nbsp; C.R. 199351&nbsp; |&nbsp; Tel: 7706 0676<br/>
-<i>Internal receivables report &mdash; prepared 5 December 2026 from the order book.</i>
+<i>Internal receivables report &mdash; prepared 9 December 2026 from the order book.</i>
 </div>
 </body></html>"""
 
