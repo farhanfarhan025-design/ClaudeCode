@@ -27,6 +27,11 @@ ROWS = [
     ("Oscar Prime Trading (3rd job)", "Chiller room 4.00 x 3.90 x 2.70 m", 31370, 24700, 6670, 0,
      "Contract 38,000 less a 6,630 credit for the sandwich panel they supplied to site. INV-318 for the "
      "final 6,670. No written order on file — the approval is verbal."),
+    ("M/s. Globalex for Trading (Mr. Jamsheer)", "Two (2) freezer rooms, 10.50 x 5.60 x 3.00 m each", 110000, 50000, 5000, 55000,
+     "WON 25-11 — the signed copy amends the price in manuscript from 115,000 to 110,000, and the signed terms "
+     "are 50/30/20, not the 75/20/5 on the long-form quotation. Advance is 55,000; 50,000 received 10-12 by "
+     "transfer 101226A8057 (processed), so 5,000 of the advance is still due on INV-331. LPO-225 is this job’s "
+     "panel and buys 0.30 mm facing against the 0.5 mm PPGI sold — see OL-175."),
     ("Private Office of H.H. The Father Amir", "Two (2) Rotorup axial fans 4T-S500S \u2014 supply only", 3300, 0, 3300, 0,
      "WON 08-12 on LPO PO55933 against quotation 258. Delivered to their Stores 10-12 under DN-254; "
      "INV-330 raised, 100% against delivery. Payment turns on their signed copy of the delivery note."),

@@ -3488,6 +3488,8 @@ out and before the PCC cover, and after the RCC pour — each on one working day
 17-11-2026 is this week and the programme has not started.
 
 ### OL-174 — 712 sqm of JMB panel now ordered against no job at all
+
+> **PARTLY CLOSED 10-12-2026.** LPO-225 is now identified: it is the **Globalex / Mr. Jamsheer** two-freezer-room contract under QUT/DCTS/SQ160/2026 (its 5.60 m x 21 pcs = 117.60 sqm is exactly the two ceilings at 58.80 each). **LPO-222 (259.50 sqm) and LPO-224 (158.00 sqm) remain unallocated.** The gauge defect on LPO-225 is now OL-175.
 **Owner:** Farhan · **Raised:** 2026-12-10 · **Value:** QAR 28,130 this order, 62,700 across three · **THE CONTROL GAP**
 
 **LPO-225/2026** — Al Buhsain Steel (JMB) against **SAL-QTN-2026-02121** of 10-12-2026. 100 mm
@@ -6217,3 +6219,52 @@ one-line amendment correcting the words before the balance of 14,070 is invoiced
 **Also on the same LPO:** the payment terms still print **75/20/5** although 70% was taken. The
 stage amounts TNDK will invoice (25% at delivery = 11,725, 5% at handover = 2,345) do not match
 the order's own schedule. Same amendment should carry both corrections.
+
+---
+
+### OL-175 — LPO-225 buys 0.30 mm panel facing against the 0.5 mm PPGI sold on a 110,000 contract
+**Owner:** Farhan · **Raised:** 2026-12-10 · **Value:** QAR 110,000 contract, 28,130 order · **THE LARGEST EXPOSURE THIS DEFECT HAS REACHED**
+
+Three findings came out of the Globalex approval, and this is the one that matters.
+
+**1. The contract value is 110,000, not 115,000.** The accepted copy of QUT/DCTS/SQ160/2026 is the
+**one-page short form**, stamped **GLOBALEX FOR TRADING, C.R. 238286**, signed and dated
+**25/11/2026**. On it the printed grand total **115,000 is struck through** and replaced in
+manuscript with **"One hundred and ten thousand only. 110000/="**, initialled. TNDK has accepted
+that amendment on INV-331. Nothing may be billed at 115,000 or at 2 x 57,500.
+
+**2. The signed terms are 50 / 30 / 20, not 75 / 20 / 5.** The 10-page version of SQ160 prints
+75/20/5. The short form that was actually signed prints **50% advance with the order / 30% on
+delivery of panels at site / 20% on completion and handover**. The signed document governs. So the
+advance is **55,000**, the transfer received was **50,000**, and **5,000 of the advance is still
+outstanding** — chased on INV-331 note 3 and RCT-332 note 3.
+
+**3. AND HERE IS THE DEFECT. LPO-225/2026, issued the same day, buys 0.30 mm facing.**
+
+SQ160 sells, in writing, **100 mm pre-insulated PUF sandwich panel with 0.5 mm PPGI on both faces**.
+LPO-225 orders JMBCS PIR panel with **0.30 mm pre-painted galvanised both faces, RAL 9003 PE**.
+That is **40% less steel on every face of two freezer rooms** on a signed 110,000 contract — the
+fifth consecutive JMB order at 0.30 mm (OL-131 on LPO-218, OL-134 on LPO-220, OL-137 on LPO-222,
+and still never confirmed in writing by the supplier or disclosed to a client).
+
+**Why it is worse here than on any of the earlier four.** These are **freezer** rooms at −18 °C to
+−22 °C, 176.40 cbm each, and the gauge is written into the quotation the client stamped and signed
+— it is a contract term, not a sales adjective. A client who measures the facing, or an inspector
+who does, is measuring against a document TNDK handed over. The exposure is the whole 110,000, plus
+the cost of stripping and refacing two rooms.
+
+**4. Quantity is also short.** SQ160 quotes **310.80 sqm** (155.40 per room: walls 96.60 + ceiling
+58.80). LPO-225 buys **294.60 sqm** — **16.20 sqm less**. That may be deliberate, if the two rooms
+share a party wall (one 5.60 x 3.00 wall = 16.80 sqm, close but not equal), or it may be a short
+order. It has not been stated either way.
+
+**What has to happen, in this order, before the advance is spent:**
+1. **Decide the gauge question for good.** Either get JMB to confirm **0.50 mm PPGI** in writing and
+   accept the price difference, or go to the client in writing before fabrication and get the
+   substitution accepted. Do not do what was done on Gozl (OL-120 / OL-151) and let it be
+   discovered after handover.
+2. **Confirm the 294.60 sqm** is the shared-wall reduction and not a short order.
+3. **Collect the remaining 5,000** so the programme runs from one date.
+
+**The pattern is now unmistakable: five orders, one gauge question, nobody has answered it, and the
+contract value behind it has gone from 6,530 to 110,000.**
