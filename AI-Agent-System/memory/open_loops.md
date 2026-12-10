@@ -3487,6 +3487,53 @@ out and before the PCC cover, and after the RCC pour — each on one working day
 30% advance of 28,500 was raised on 03-11 and is outstanding. Their LPO's delivery date of
 17-11-2026 is this week and the programme has not started.
 
+### OL-174 — 712 sqm of JMB panel now ordered against no job at all
+**Owner:** Farhan · **Raised:** 2026-12-10 · **Value:** QAR 28,130 this order, 62,700 across three · **THE CONTROL GAP**
+
+**LPO-225/2026** — Al Buhsain Steel (JMB) against **SAL-QTN-2026-02121** of 10-12-2026. 100 mm
+JMBCS cold store panel, PIR 40–42 kg/m³, protective film, **0.30 mm pre-painted galvanised both
+faces, RAL 9003 PE**. Cut **3.00 m x 59 pcs (177.00 sqm)** and **5.60 m x 21 pcs (117.60 sqm)**,
+**294.60 sqm** at 95.50 = 28,134.30 less 4.30 = **28,130.00**. **50% advance / 50% before
+shipment**, EXW, we collect, delivery 17-12-2026. Arithmetic reconciles. No client named.
+
+**THREE CONSECUTIVE JMB ORDERS NOW CARRY NO PROJECT AGAINST THEM, AND THAT IS THE REAL FINDING.**
+
+| Order | Date | Panel | Value | Job recorded |
+|---|---|---|---|---|
+| LPO-222/2026 | 18-11 | 259.50 sqm, 100 mm | 24,780 | **none** |
+| LPO-224/2026 | 05-12 | 158.00 sqm, 50 mm | 9,790 | **none** |
+| **LPO-225/2026** | **10-12** | **294.60 sqm, 100 mm** | **28,130** | **none** |
+| | | **712.10 sqm** | **62,700** | |
+
+**62,700 of panel bought with nothing in the order book to charge it to.** Until a job is named
+against each, **no margin on this book can be stated**, and panel delivered to a site nobody has
+recorded is panel nobody will miss if it goes astray. **Three lines in the order book fixes all
+of it.**
+
+**THE 0.30 mm FACING IS NOW ON ITS FIFTH ORDER AND HAS NEVER BEEN CONFIRMED IN WRITING.**
+SAL-QTN-2026-01788 of 05-11-2026 offered the same 100 mm panel at **0.50 mm both faces**. Every
+quotation since has been 0.30 mm. Note 2 asks for the last time, and differently: **confirm it
+once — that 0.30 mm is intended, that it carries the normal warranty over these spans including
+the 5.60 m pieces, and the rate for the identical schedule in 0.50 mm — and TNDK will stop
+asking on every order.** Farhan said on 05-12 that the gauge question was resolved and the
+panels went in. **It may be resolved on site; it is not resolved on paper, and the paper is what
+survives a dispute.** OL-131, OL-134 and OL-137 stay open until JMB answer in writing.
+
+**THE 5.60 m PIECES ARE WHY THE GAUGE QUESTION STILL MATTERS.** Twenty-one panels at 5.60 m is
+the longest span TNDK has bought from JMB. **A 0.30 mm facing over 5.60 m is thin**, and note 2
+asks specifically whether the warranty holds over that span.
+
+**ONE THING WENT THE RIGHT WAY: THE PAYMENT TERM IS BACK TO 50 / 50.** LPO-222 was placed against
+**100% in advance before production**, which JMB described as being for an urgent order. This
+quotation reverts to 50% advance and 50% before shipment. **Note 3 records the reversion and
+states that the balance is released against written notice of readiness and inspection** — so
+the one-off term does not quietly become the standing one.
+
+**THE VALIDITY IS LIVE THIS TIME.** Quoted today, three working days, order placed the same day.
+**LPO-224 was placed eight working days after its quotation lapsed** (OL-169) and still awaits
+confirmation that the price holds. This one does not have that problem — but it will if the
+acknowledgement is not chased by Monday.
+
 ### OL-173 — The Amiri Diwan order lands 37 days after quoting, and the delivery note is the invoice
 **Owner:** Farhan · **Raised:** 2026-12-10 · **Value:** QAR 3,300 · **A QUOTATION WRITTEN OFF HAS BEEN WON**
 
