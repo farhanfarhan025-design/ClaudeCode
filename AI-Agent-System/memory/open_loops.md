@@ -3487,6 +3487,51 @@ out and before the PCC cover, and after the RCC pour — each on one working day
 30% advance of 28,500 was raised on 03-11 and is outstanding. Their LPO's delivery date of
 17-11-2026 is this week and the programme has not started.
 
+### OL-173 — The Amiri Diwan order lands 37 days after quoting, and the delivery note is the invoice
+**Owner:** Farhan · **Raised:** 2026-12-10 · **Value:** QAR 3,300 · **A QUOTATION WRITTEN OFF HAS BEEN WON**
+
+**L.P.O. No. PO55933 of 08-12-2026** from **The Private Office of H.H. The Father Amir**, against
+**our quotation QUT/DCTS/258/2026** — their reference reads *DCTS/258/2026*. Two (2) Rotorup
+axial fans 4T-S500S at 1,650.00 = **3,300.00**, matching the quotation to the riyal.
+
+**THE ORDER BOOK HAD THIS DOWN AS "QUOTED, NOT WON".** It was quoted on **01-11-2026** and the
+order came **37 days later**. **A government or royal-household office does not refuse by
+silence, and this one did not.** The row is corrected to **Order — WON**. Worth remembering
+before any other quiet quotation is written off — Kalima's 2,350 of 03-11 is still sitting in
+the same column.
+
+**TWO DOCUMENTS ISSUED, AND THE ORDER THEY GO IN MATTERS.**
+
+| | |
+|---|---|
+| **DN-254/2026** | Delivery of both fans to **THE STORES**, as their order directs. **Two-party: their signature is required.** |
+| **INV-330/2026** | 3,300.00, **100% against delivery** |
+
+**THE DELIVERY NOTE IS NOT PAPERWORK HERE — IT IS THE PAYMENT.** The terms are 100% against
+delivery, and on a government stores account **nothing is paid without a signed receipt of
+goods**. DN-254 note 2 says so in terms and asks for one copy signed and returned. **Send the
+two together and get the signature at the counter; an unsigned delivery leaves 3,300 with
+nothing behind it.** This is also the first delivery note issued since DN-253 in October — the
+series had sat unused while two contracts completed without one (OL-149).
+
+**THEIR REFERENCES ARE ON BOTH DOCUMENTS BECAUSE THEIR SYSTEM NEEDS THEM.** Supplier code **836**,
+item code **11441**, L.P.O. **PO55933**, requesting department **Agricultural and Animal
+Production**. Note 1 of the invoice asks them to quote INV-330 **and** PO55933 together on the
+payment. **A large office pays on reference matching, not on goodwill.**
+
+**NOTE 3 IS THE TECHNICAL ONE WORTH KEEPING.** These are three-phase fans and **the direction of
+rotation must be proved on first run**. An axial fan running backwards moves very little air,
+and on a cold room condenser that does not present as a fan fault — it presents as a room that
+will not hold temperature. **Said in writing now, it is not TNDK's problem in February.**
+
+**SUPPLY ONLY, AND THE SCOPE IS RESTATED TWICE.** Removal of the old fans, mounting, frames,
+ducts, louvres, the electrical supply, isolator, cabling, connection, commissioning and making
+good are all excluded, on both documents. Note 5 of the invoice also records that **the model was
+specified by the client**, that TNDK has not surveyed the installation, and that the
+manufacturer's warranty passes with the goods.
+
+**Receivables: 355,090 across 10 customers** — Day to Day off, the Amiri Office on.
+
 ### OL-172 — Day to Day settle the whole balance in cash four days after handover
 **Owner:** Farhan · **Raised:** 2026-12-09 · **CONTRACT CLOSED AT 52,000** · **SEVENTH CASH RECEIPT**
 

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Receivables from customers, as at 09-12-2026. HBK-BWTC-BEIL JV excluded at Farhan's instruction."""
+"""Receivables from customers, as at 10-12-2026. HBK-BWTC-BEIL JV excluded at Farhan's instruction."""
 import io
 
 SP = "/tmp/claude-0/-home-user-ClaudeCode/f198eb8f-5169-5011-a0a8-bd4d87e7e71f/scratchpad"
@@ -27,6 +27,9 @@ ROWS = [
     ("Oscar Prime Trading (3rd job)", "Chiller room 4.00 x 3.90 x 2.70 m", 31370, 24700, 6670, 0,
      "Contract 38,000 less a 6,630 credit for the sandwich panel they supplied to site. INV-318 for the "
      "final 6,670. No written order on file — the approval is verbal."),
+    ("Private Office of H.H. The Father Amir", "Two (2) Rotorup axial fans 4T-S500S \u2014 supply only", 3300, 0, 3300, 0,
+     "WON 08-12 on LPO PO55933 against quotation 258. Delivered to their Stores 10-12 under DN-254; "
+     "INV-330 raised, 100% against delivery. Payment turns on their signed copy of the delivery note."),
     ("M/s. Panda Cakes", "Chiller room 4.35 x 2.00 x 2.40 m", 29000, 27550, 1450, 0,
      "Room complete and handed over. INV-319 for the final 5%. Every earlier stage was settled within two "
      "days of its invoice, so this should be the shortest collection on the page."),
@@ -105,7 +108,7 @@ HTML = u"""<!DOCTYPE html>
   <div class="ttl">AMOUNTS RECEIVABLE FROM CUSTOMERS</div>
 </div>
 <div class="rule"></div>
-<div class="asat"><b>As at 9 December 2026.</b> Figures in Qatari Riyals.
+<div class="asat"><b>As at 10 December 2026.</b> Figures in Qatari Riyals.
 <b>Al Zahrawi Medical, Everbloom, Oscar Prime's first contract, Gozl Veterinary and Day to Day Hypermarket are settled and closed off this list.</b> <b>Day to Day paid their whole 26,000 balance in cash on 09-12-2026, four days after handover, closing a 52,000 contract approved only on 12-11-2026.</b> <b>Gozl paid the final 11,960 on 23-11-2026, closing a 59,800 contract approved only on 29-10-2026.</b> <b>Oscar Prime's 10,750 was paid on 01-09-2026 and One A's INV-275 on 19-10-2026 — both advices were produced only on 19-11, having been carried as unpaid until then.</b> <b>HBK-BWTC-BEIL JV (Mesaieed) is excluded at your instruction</b> &mdash; that contract carries a further
 QAR 400,000.00 receivable, of which 340,000.00 has never been invoiced.</div>
 
@@ -119,7 +122,7 @@ QAR 400,000.00 receivable, of which 340,000.00 has never been invoiced.</div>
 <table>
 <tr><th class="l">#</th><th class="l">Customer / project</th><th>Contract</th><th>Received</th><th>Invoiced,<br/>unpaid</th><th>Not yet<br/>invoiced</th><th>Total<br/>receivable</th></tr>
 __ROWS__
-<tr class="tot"><td></td><td>TOTAL &mdash; 9 customers, HBK excluded</td><td class="r">__CONTRACT__</td><td class="r">__RECD__</td><td class="r">__INV__</td><td class="r">__NOTINV__</td><td class="r">__OUT__</td></tr>
+<tr class="tot"><td></td><td>TOTAL &mdash; 10 customers, HBK excluded</td><td class="r">__CONTRACT__</td><td class="r">__RECD__</td><td class="r">__INV__</td><td class="r">__NOTINV__</td><td class="r">__OUT__</td></tr>
 </table>
 
 <h2>NOT INCLUDED IN THE TOTAL &mdash; no payment record on file</h2>
@@ -152,7 +155,7 @@ outstanding, with their own delivery date of 17-11 already past.
 
 <div class="foot">
 The New Doha Kitchen Equipment Services W.L.L.&nbsp; |&nbsp; P.O. Box 80247, Doha, State of Qatar&nbsp; |&nbsp; C.R. 199351&nbsp; |&nbsp; Tel: 7706 0676<br/>
-<i>Internal receivables report &mdash; prepared 9 December 2026 from the order book.</i>
+<i>Internal receivables report &mdash; prepared 10 December 2026 from the order book.</i>
 </div>
 </body></html>"""
 

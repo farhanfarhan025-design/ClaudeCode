@@ -1,0 +1,67 @@
+{
+  "type": "invoice",
+  "number": "INV-330/2026",
+  "date": "10-12-2026",
+  "ref": "Your LPO PO55933 dated 08-12-2026 — our quotation QUT/DCTS/258/2026",
+  "currency": "QAR",
+  "filename": "Invoice_INV-330-2026_AmirOffice_RotorupAxialFans_3300",
+  "payee_name": "The New Doha Kitchen Equipment Services W.L.L.",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "BILL TO",
+    "name": "The Private Office of H.H. The Father Amir",
+    "fields": [
+      "P.O. Box 1122, Doha, State of Qatar  |  Tel: 4040 8000 / 4040 8037  |  Fax: 4444 1036",
+      {
+        "label": "Your order",
+        "value": "L.P.O. No. PO55933 dated 08-12-2026 — QAR 3,300.00"
+      },
+      {
+        "label": "Your references",
+        "value": "Supplier code 836  |  Item code 11441  |  Quotation reference DCTS/258/2026"
+      },
+      {
+        "label": "Requesting department",
+        "value": "Agricultural and Animal Production Department — axial fans for the outdoor unit of the cold room"
+      },
+      {
+        "label": "Delivered",
+        "value": "To your Stores on 10-12-2026 under our delivery note DN-254/2026"
+      },
+      {
+        "label": "Payment terms",
+        "value": "100% against delivery"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "ROTORUP AXIAL FAN — MODEL 4T-S500S\nPower supply: 380 V / 50 Hz / 3 Phase. Speed: 1,370 RPM.\nSupplied NEW, complete with its motor, impeller and mounting frame, in the original manufacturer's packing and bearing the manufacturer's data plate. For the outdoor unit of the cold room, Agricultural and Animal Production Department, as your order states.\nSUPPLY ONLY, delivered to your Stores. Removal of the existing fans, mounting and fixing, electrical connection, commissioning and the making good of any opening are NOT included — see notes 2 and 3.",
+      "unit": "Nos",
+      "qty": 2,
+      "rate": 1650.0
+    }
+  ],
+  "grand_total_label": "AMOUNT NOW DUE",
+  "bank": {
+    "Bank": "The Commercial Bank (P.S.Q.C.), Grand Hamad Branch – 4010",
+    "Account Name": "The New Doha Kitchen Equipment Services W.L.L.",
+    "Account Number": "4010-777739-001",
+    "IBAN": "QA06 CBQA 0000 0000 4010 7777 3900 1",
+    "SWIFT / BIC": "CBQAQAQA",
+    "Currency": "Qatari Riyal (QAR)"
+  },
+  "notes": [
+    "ISSUED AGAINST YOUR L.P.O. No. PO55933 DATED 08-12-2026, which is for QAR 3,300.00 — two (2) Rotorup axial fans, model 4T-S500S, at QAR 1,650.00 each. The order value and this invoice agree exactly. Kindly quote OUR INVOICE INV-330/2026 AND YOUR ORDER PO55933 together on the payment, and your item code 11441 where your system requires it.",
+    "SUPPLY ONLY, AS QUOTED AND AS ORDERED. This invoice covers the supply and delivery of the two (2) fans and nothing further. Removal and disposal of the existing fans, mounting and fixing, the supply or alteration of any frame, duct, louvre or builder's opening, the electrical supply, isolator, cabling and connection, commissioning and the making good of any opening are NOT included. We shall be pleased to quote any of that work separately should you want it.",
+    "THE FANS ARE THREE-PHASE AND THE DIRECTION OF ROTATION MUST BE PROVED ON FIRST RUN. They are to be connected by a competent electrician through a suitably rated isolator with overload protection, and if the impeller turns the wrong way the phases are to be reversed before the unit is run under load. An axial fan running backwards moves very little air, and on a cold room condenser that shows itself as a room that will not hold temperature rather than as an obvious fault.",
+    "DELIVERY AND PROOF OF IT. The fans were delivered new, in the manufacturer's original packing, to your Stores on 10-12-2026 under our delivery note DN-254/2026, a signed copy of which accompanies this invoice. Any shortage, damage in transit or discrepancy was to be noted on that delivery note at the time of delivery.",
+    "MODEL AS SPECIFIED BY YOURSELVES. The fans are supplied strictly against the make, model, electrical supply and speed you gave us — Rotorup 4T-S500S, 380 V / 50 Hz / 3 Phase, 1,370 RPM. We have not surveyed the existing installation and we do not warrant the suitability of this model for any particular duty, airflow or static pressure, nor the performance of the cold room after the fans are fitted. The manufacturer's warranty against manufacturing defect passes to you with the goods.",
+    "Payment due on presentation of this invoice, 100% against delivery as quoted and ordered. Payment may be made by cheque or bank transfer to the account shown above; cheques to be drawn strictly in favour of the account name given, which is THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., with no word between Equipment and Services. This invoice is issued against your L.P.O. No. PO55933 and our quotation QUT/DCTS/258/2026 and is subject to the terms of that quotation. We thank you for the order."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "type": "delivery_note",
+  "number": "DN-254/2026",
+  "date": "10-12-2026",
+  "ref": "Your LPO PO55933 dated 08-12-2026",
+  "currency": "QAR",
+  "filename": "DeliveryNote_DN-254-2026_AmirOffice_RotorupAxialFans",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "DELIVER TO",
+    "name": "The Private Office of H.H. The Father Amir",
+    "fields": [
+      "P.O. Box 1122, Doha, State of Qatar  |  Tel: 4040 8000 / 4040 8037  |  Fax: 4444 1036",
+      {
+        "label": "Delivered to",
+        "value": "THE STORES (المستودعات), as directed on your order"
+      },
+      {
+        "label": "Your order",
+        "value": "L.P.O. No. PO55933 dated 08-12-2026 — supplier code 836, item code 11441"
+      },
+      {
+        "label": "Requesting department",
+        "value": "Agricultural and Animal Production Department"
+      },
+      {
+        "label": "Our quotation",
+        "value": "QUT/DCTS/258/2026, your reference DCTS/258/2026"
+      },
+      {
+        "label": "Our invoice",
+        "value": "INV-330/2026 of even date"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "ROTORUP AXIAL FAN — MODEL 4T-S500S\nPower supply: 380 V / 50 Hz / 3 Phase. Speed: 1,370 RPM.\nSupplied NEW, complete with its motor, impeller and mounting frame, in the original manufacturer's packing and bearing the manufacturer's data plate. For the outdoor unit of the cold room, Agricultural and Animal Production Department, as your order states.\nSUPPLY ONLY, delivered to your Stores. Removal of the existing fans, mounting and fixing, electrical connection, commissioning and the making good of any opening are NOT included — see notes 2 and 3.",
+      "unit": "Nos",
+      "qty": 2
+    }
+  ],
+  "notes": [
+    "GOODS DELIVERED COMPLETE AND IN GOOD ORDER against your L.P.O. No. PO55933 dated 08-12-2026. Two (2) Rotorup axial fans, model 4T-S500S, 380 V / 50 Hz / 3 Phase, 1,370 RPM, delivered new in the manufacturer's original packing to your Stores.",
+    "KINDLY SIGN AND RETURN ONE COPY OF THIS DELIVERY NOTE. Our invoice INV-330/2026 is payable against delivery, and your signed copy of this note is the evidence of that delivery. Please satisfy yourselves on the make, model, electrical rating and quantity before signing, and record on this note anything found short or damaged at the time of delivery.",
+    "PLEASE EXAMINE THE GOODS ON RECEIPT. Any shortage, damage in transit or discrepancy against your order is to be noted on this delivery note at the time of delivery and reported to us within three (3) working days. We cannot take back or exchange goods reported later than that, nor goods removed from their original packing.",
+    "SUPPLY ONLY. Removal and disposal of the existing fans, mounting and fixing, the supply or alteration of any frame, duct, louvre or builder's opening, the electrical supply, isolator, cabling and connection, commissioning and proving the direction of rotation are NOT included in this delivery and are not part of our order.",
+    "THE FANS ARE THREE-PHASE AND THE DIRECTION OF ROTATION MUST BE PROVED ON FIRST RUN. They are to be connected by a competent electrician through a suitably rated isolator with overload protection. If the impeller turns the wrong way the phases are to be reversed before the unit is run under load — an axial fan running backwards moves very little air and the fault is easily missed."
+  ]
+}
