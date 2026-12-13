@@ -6289,9 +6289,13 @@ and gives **3.00 x 2.30 x 2.40 m**. Page 3 and the BOQ on page 8 call the same f
 The panel quantity of **32.34 sqm** printed on both documents was computed straight off
 3.00 x 2.30 x 2.40 with no wall thickness added — that is the EXTERNAL reading.
 
-Set out to the **internal** size the client has ordered, the shell is 3.20 x 2.50 externally:
-walls 27.36 sqm, ceiling 8.00 sqm, **about 35.4 sqm**, roughly **3 sqm more** than the 32.34
-quoted and ordered. At panel rates that is about **QAR 290**.
+Set out to the **internal** size the client has ordered, the shell is 3.20 x 2.50 externally.
+**Correction to the first figure recorded here:** 35.4 sqm was wrong. It measured the walls along
+the external perimeter (11.40 m), but panel is consumed along the **centreline**, 2 x (3.10 + 2.40)
+= **11.00 m**, giving walls of **26.40 sqm**. With a ceiling of 6.90 sqm the requirement is
+**33.30 sqm**; with a ceiling of 8.00 sqm it is **34.40 sqm**. So the gap against the 32.34 quoted
+is **1 to 2 sqm, about QAR 95 to 200**, not 3 sqm and QAR 290. Smaller than first stated, and the
+conclusion is unchanged: it is a lump sum, so it is ours.
 
 **The money is trivial. The exposure is not the money.** It is that a client holding a lump-sum
 order can point at *internal* in their own LPO and at 32.34 sqm in the same paragraph, and we have
@@ -6319,3 +6323,42 @@ invoice**, which is the document that matters for their records and ours.
 consecutive JMB orders have been placed at **0.30 mm** (OL-131, OL-134, OL-137, OL-175). This room
 is only ~35 sqm, so the cost of buying it right is negligible — **buy it at 0.50 mm and do not add
 a sixth order to that list.**
+
+---
+
+**UPDATE 13-12-2026 — the panel is ordered, and the ceiling question has to be answered by Monday.**
+
+**LPO-226/2026** placed on JMB against **SAL-QTN-2026-02138** of 13-12-2026: 33.30 sqm, 14 pieces,
+**3,180.00**. Their arithmetic reconciles exactly and their words agree with their figures.
+
+**1. THIS IS THE FIRST ORDER IN THE SERIES THAT REFUSES THE 0.30 mm FACING.** Their quotation again
+offered 0.30 mm both faces. SQ084 Rev. 5 sells the client **0.5 mm PPGI**, and that order is signed,
+so 0.30 mm would have been a breach of a document already in Nexom's hands. **LPO-226 therefore
+orders 0.50 mm**, and it does so on JMB's own clause 4 — *"JMB produces what is confirmed in your
+PO"* — which is the lever that was available on all five earlier orders and was never pulled. Note 2
+asks them to advise any extra in writing before production and says plainly: **do not produce at
+0.30 mm**. The quantity is 33 sqm, so whatever the difference is, it is not an obstacle.
+
+**If JMB confirms 0.50 mm on this order, that confirmation settles OL-131, OL-134, OL-137 and
+OL-175 as well.** It is worth getting in writing for that reason alone, on the smallest order in
+the series rather than on the 110,000 Globalex contract.
+
+**2. THE THREE CEILING PIECES MAY BE THE WRONG LENGTH, AND THEY ARE ORDERED ON HOLD.**
+
+JMB quoted ceiling panels of **2.30 m x 3 pieces = 6.90 sqm**, which is exactly the **internal**
+footprint of 3.00 x 2.30. That is right **only if the ceiling drops inside the wall line**. If the
+ceiling lands **on top of the walls** — which is what delivers the contracted **2.40 m internal
+height** — it has to cover the external footprint of 3.20 x 2.50 = **8.00 sqm**, and those pieces
+need to be **2.50 m**, not 2.30 m.
+
+**You cannot have both the 2.40 m internal height and the 6.90 sqm ceiling.** One or the other gives.
+
+LPO-226 note 4 states the eleven 2.40 m wall pieces as final, places the three ceiling pieces
+**subject to written reconfirmation within one working day**, and instructs JMB **not to cut them**
+until it comes. **A panel cut to the wrong length is scrap.** Decide the construction method with
+the fabricator and send JMB the confirmation — their stated delivery is 15-12-2026.
+
+**3. Their delivery date contradicts their own clause 6.** The head of the quotation says
+**15-12-2026**; clause 6 says **6 to 12 working days from the advance payment date**, which from
+13-12 is the last week of December. Note 3 of the LPO demands written confirmation of which applies
+before the advance is released.
