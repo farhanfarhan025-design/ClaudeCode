@@ -6268,3 +6268,54 @@ order. It has not been stated either way.
 
 **The pattern is now unmistakable: five orders, one gauge question, nobody has answered it, and the
 contract value behind it has gone from 6,530 to 110,000.**
+
+---
+
+### OL-176 — Nexom: the room is dimensioned twice over in our own quotation, and the C.R. is unverified
+**Owner:** Farhan · **Raised:** 2026-12-13 · **Value:** QAR 24,300 order, ~290 of panel at risk · **MINOR MONEY, REAL TEMPLATE DEFECT**
+
+**The order itself is clean, and that should be said first.** Nexom's L.P.O.
+**PROC-203/09.12.2026** reconciles exactly to **QUT/DCTS/SQ084/2026 Rev. 5**: same total of
+**24,300**, same date, our quotation referenced on the face of it, all six BOQ lines copied word for
+word, amount in words agreeing with the figures, stamped and signed by Amal Binu. No manuscript
+amendment, no rewritten payment schedule, no substituted terms. After Aalaf, Gozl and Globalex this
+is the first order this quarter that needed no reconciliation at all.
+
+**1. OUR OWN QUOTATION DIMENSIONS THE ROOM TWICE, AND THE TWO READINGS DISAGREE.**
+
+Page 2 of SQ084 Rev. 5 — the project-description table — heads the column **EXTERNAL DIMENSIONS**
+and gives **3.00 x 2.30 x 2.40 m**. Page 3 and the BOQ on page 8 call the same figures the
+**internal size**, with a volume of **16.56 cbm**, and Nexom's LPO has copied the word *internal*.
+The panel quantity of **32.34 sqm** printed on both documents was computed straight off
+3.00 x 2.30 x 2.40 with no wall thickness added — that is the EXTERNAL reading.
+
+Set out to the **internal** size the client has ordered, the shell is 3.20 x 2.50 externally:
+walls 27.36 sqm, ceiling 8.00 sqm, **about 35.4 sqm**, roughly **3 sqm more** than the 32.34
+quoted and ordered. At panel rates that is about **QAR 290**.
+
+**The money is trivial. The exposure is not the money.** It is that a client holding a lump-sum
+order can point at *internal* in their own LPO and at 32.34 sqm in the same paragraph, and we have
+no answer except to build to the larger figure at our cost. INV-333 note 3 therefore states plainly
+that the **internal** reading governs, that we build to it, that the price does not change, and
+that the site survey will confirm the setting-out in writing before fabrication. That closes it on
+this job.
+
+**It does not close it on the template.** The same project-description table is in every quotation
+that uses this layout. **Decide once whether that column is internal or external, make the panel
+calculation follow it, and fix the template** — otherwise the next job prices the wrong area, and
+on a larger room the gap is no longer 3 sqm.
+
+**2. Validity is stated twice and disagrees.** The header table of SQ084 Rev. 5 says
+**"15 Days from quote date"**; clause 6 of the payment terms on page 10 says **"valid for 30 days
+from the date of issue."** Moot here — the LPO came the same day — but it is the same
+two-places-one-fact defect as the dimensions, in the same template.
+
+**3. Nexom's C.R. number has been read off a rubber stamp, not a trade licence.** Their stamp
+appears to read **C.R. No. 186914**, but the signature crosses it. It is recorded in the order book
+with that warning and it is **not printed on INV-333**. **Get their trade licence before the final
+invoice**, which is the document that matters for their records and ours.
+
+**4. Watch the panel gauge on this one too.** SQ084 Rev. 5 sells **0.5 mm PPGI both faces**. Five
+consecutive JMB orders have been placed at **0.30 mm** (OL-131, OL-134, OL-137, OL-175). This room
+is only ~35 sqm, so the cost of buying it right is negligible — **buy it at 0.50 mm and do not add
+a sixth order to that list.**

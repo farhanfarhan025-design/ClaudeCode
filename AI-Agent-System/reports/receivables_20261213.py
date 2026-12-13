@@ -32,6 +32,10 @@ ROWS = [
      "are 50/30/20, not the 75/20/5 on the long-form quotation. Advance is 55,000; 50,000 received 10-12 by "
      "transfer 101226A8057 (processed), so 5,000 of the advance is still due on INV-331. LPO-225 is this job’s "
      "panel and buys 0.30 mm facing against the 0.5 mm PPGI sold — see OL-175."),
+    ("M/s. Nexom Trading and Contracting", "Chiller room 3.00 x 2.30 x 2.40 m internal", 24300, 0, 18225, 6075,
+     "WON 09-12 on L.P.O. PROC-203/09.12.2026 \u2014 the LPO reconciles exactly to SQ084 Rev. 5, no amendments. "
+     "INV-333 raised 13-12 for the 75% advance of 18,225. Nothing received yet; the programme does not start "
+     "until it is. Then 4,860 on delivery of materials and 1,215 at handover."),
     ("Private Office of H.H. The Father Amir", "Two (2) Rotorup axial fans 4T-S500S \u2014 supply only", 3300, 0, 3300, 0,
      "WON 08-12 on LPO PO55933 against quotation 258. Delivered to their Stores 10-12 under DN-254; "
      "INV-330 raised, 100% against delivery. Payment turns on their signed copy of the delivery note."),
