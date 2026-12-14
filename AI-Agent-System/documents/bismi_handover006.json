@@ -1,0 +1,101 @@
+{
+  "type": "handover_report",
+  "number": "HO/TNDK/006/2026",
+  "date": "14-12-2026",
+  "ref": "Contract CON/TNDK/SQ118/2026 Rev. 1",
+  "currency": "QAR",
+  "notes_new_page": true,
+  "filename": "HandoverReport_HO-TNDK-006-2026_Bismi_FreezerRoom_PrepRoom_EpoxyFloor",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "HANDOVER TO",
+    "name": "Bismi Group International W.L.L.",
+    "fields": [
+      "C.R. 178652  |  Doha, State of Qatar",
+      {
+        "label": "Attention",
+        "value": "Mr. Nizar Pulikkalakath Abdulkareem — Manager"
+      },
+      {
+        "label": "Project",
+        "value": "One (1) freezer room with epoxy floor coating and one (1) preparation room"
+      },
+      {
+        "label": "Contract",
+        "value": "CON/TNDK/SQ118/2026 Rev. 1 of 18-10-2026 — QAR 110,000.00"
+      },
+      {
+        "label": "Date of handover",
+        "value": "14-12-2026 — works complete, tested, commissioned and handed over"
+      },
+      {
+        "label": "Warranty",
+        "value": "Twelve (12) months, 14-12-2026 to 13-12-2027, under certificate WC/TNDK/004/2026"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "FREEZER ROOM — 10.00 (L) x 9.50 (W) x 5.00 (H) m, 475.00 cbm, –18 °C to –22 °C. 100 mm PUF sandwich panel to walls and ceiling, 290.00 sqm, with ceiling suspension steel; erected, plumbed, aligned, coved, sealed and vapour sealed with all aluminium coving, corner angles, silicone, fasteners and accessories",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "FREEZER ROOM DOOR — one (1) sliding door 2000 x 2500 mm with heated anti-condensation frame, gasket, track, rollers and guide. Hung, aligned, sealed and the heater proved",
+      "unit": "No.",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "REFRIGERATION — one (1) DORIN (Italy) AU2-H2201CS 22 HP air-cooled condensing unit with one (1) GUNAY (Turkey) GNE 350.6C2 unit cooler on R404A; copper piping, Armaflex insulation, electric defrost and insulated drain line with heating tape. Pressure tested, evacuated, charged and run",
+      "unit": "Set",
+      "qty": 1,
+      "result": "Commissioned"
+    },
+    {
+      "description": "CONTROLS AND ELECTRICAL — digital control panel with all safeties, internal vapour-proof LED lighting, door frame heater and complete electrical works from the panel onward. Wired, labelled, set and proved",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "EPOXY FLOOR COATING — food-grade epoxy to the freezer room floor, 95.00 sqm, including cleaning, grinding, priming, coving at the panel-to-floor junction and silicone sealing. Cured and inspected",
+      "unit": "Sqm",
+      "qty": 95.0,
+      "result": "Complete"
+    },
+    {
+      "description": "PREPARATION ROOM — 9.50 (L) x 5.00 (W) x 3.00 (H) m, 142.50 cbm, unrefrigerated. 50 mm PU sandwich panel to walls and ceiling, 134.50 sqm, with ceiling support steel; one (1) aluminium door 900 x 1900 mm with all hardware; all coving, angles, silicone, fasteners and accessories",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "TESTING AND PULL-DOWN — nitrogen pressure test, evacuation, refrigerant charging, defrost cycle proved, safeties and cut-outs checked, and the freezer room pulled down to and held at its design temperature in your presence",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Witnessed"
+    },
+    {
+      "description": "TRAINING AND SITE CLEARANCE — operation and defrost training given to your staff, set points recorded, the site cleared of our material, tools and packing, and the rooms left clean and ready for use",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Handed over"
+    }
+  ],
+  "notes": [
+    "THE WORKS UNDER CONTRACT CON/TNDK/SQ118/2026 REVISION 1 ARE COMPLETE AND WERE HANDED OVER TO YOU ON 14-12-2026. Everything in the schedule above has been installed, tested and commissioned, the freezer room has been pulled down to its design temperature and held there, the epoxy floor is laid and cured, and the preparation room is finished. Nothing in the contract scope remains outstanding on our side.",
+    "WHAT THIS REPORT IS. It is our own record of what was done, tested and left at site. It is issued without signature and is not a certificate of your acceptance. IF ANYTHING IN THE SCHEDULE ABOVE IS NOT AS YOU FOUND IT, TELL US IN WRITING WITHIN SEVEN (7) DAYS and we shall attend. If we hear nothing we shall take the works as accepted as described.",
+    "THE ACCOUNT. Contract value QAR 110,000.00, received to date QAR 100,000.00 under receipts RCT-285, RCT-308, RCT-324 and RCT-326. The final 10% handover stage of QAR 11,000.00 is invoiced at QAR 10,000.00 under INV-334/2026, the difference being the QAR 1,000.00 already taken on account within RCT-326/2026 of 05-12-2026. On payment of INV-334/2026 the contract is settled in full.",
+    "OPERATING THE ROOMS. Keep the freezer door closed except when loading and do not prop it open; the door heater must stay energised or the gasket will freeze to the frame. Do not stack product against the evaporator or block its air throw. Let the defrost cycle complete rather than interrupting it. Keep the drain line clear. Do not wash the epoxy floor with solvent or strong acid, and do not drag steel pallets or sharp edges across it. Report any ice build-up, unusual noise, or a room that will not hold temperature as soon as you see it, rather than waiting.",
+    "MAINTENANCE. A refrigeration system of this size needs servicing at least twice a year — condenser cleaning, gas and oil check, electrical tightening, defrost and safety testing, door and gasket adjustment. Absence of routine maintenance is excluded from the warranty. We shall be pleased to quote an annual maintenance contract if you would like one.",
+    "WARRANTY. Twelve (12) months from this date, 14-12-2026 to 13-12-2027, under our Warranty Certificate WC/TNDK/004/2026, which is issued with this report. Please keep it with your records; it is the document to quote if you need to call us.",
+    "SEPARATELY, THE ADDITIONAL WORKS ARE NOT PART OF THIS HANDOVER. Our quotation QUT/DCTS/263/2026 Rev. 1 of 14-12-2026 for the additional evaporator, the new 50 mm panel room, the sliding door and the checker plate is a separate order, invoiced separately under INV-335/2026. Nothing in that scope is included in this handover or in the warranty certificate that accompanies it; it will have its own handover and its own warranty when it is done."
+  ]
+}

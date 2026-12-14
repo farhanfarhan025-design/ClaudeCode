@@ -6404,3 +6404,44 @@ evaporator (note 4).
 
 **Not yet accepted.** This revision is issued, not signed. The 01-12 version was stamped by us and
 never returned by them, so nothing is lost by withdrawing it.
+
+---
+
+**UPDATE 14-12-2026 — the contract is handed over and the completion pack is issued.**
+
+Farhan confirmed the epoxy floor laid and the works handed over on **14-12-2026**. Four documents
+issued as one pack: **INV-334/2026** (10,000), **INV-335/2026** (18,750), **HO/TNDK/006/2026** and
+**WC/TNDK/004/2026**.
+
+**THE FINAL INVOICE IS 10,000, NOT 11,000, AND THAT IS THE THING MOST LIKELY TO GO WRONG.** The
+handover stage is 10% of 110,000 = 11,000. Of the 10,000 cash received on 05-12 under RCT-326,
+9,000 closed stage 3 and **1,000 was taken on account of stage 4**. INV-334 deducts it and note 2
+says in terms: *PLEASE DO NOT PAY QAR 11,000.00*. If Mr. Nizar pays 11,000 we owe him 1,000 back.
+
+**TWO ACCOUNTS NOW RUN SIDE BY SIDE FOR THE SAME CLIENT, AND THEY MUST NOT MERGE.** The 110,000
+contract closes at 10,000. The additional works open at 18,750 on a separate quotation with
+separate terms (100% in advance against 50/30/10/10). All four documents say so on their face, and
+each invoice names the other and tells him to pay them as two separate amounts. **In the books,
+count INV-334 against the contract and INV-335 against the additional works, never together.**
+
+**INV-335 IS RAISED AGAINST A QUOTATION THAT IS NOT YET SIGNED.** QUT/DCTS/263/2026 Rev. 1 went out
+the same day and has not come back. For a 100%-advance job the invoice is what collects the money,
+so raising it is right, but **the order is not confirmed until he returns the quotation or pays**.
+Note 8 asks him to return it signed with his payment. Until one or the other arrives, treat the
+18,750 as quoted rather than won, and **do not buy any material against it** — particularly not the
+made-to-order 2000 x 2500 sliding door.
+
+**The no-door question is still open** and is now stated on two documents: note 3 of the quotation
+and note 3 of INV-335. Get the answer in writing before anything is ordered.
+
+**One observation worth a check.** The "existing chiller room 9.50 x 5.00 x 3.00 m" in the
+additional works is dimensionally identical to the **preparation room** in the main contract — which
+was built **unrefrigerated**. If that is the same room, then the "existing condensing unit" the
+added evaporator is to run from may be the freezer room's **DORIN AU2-H2201CS**, a 22 HP machine
+selected for –18/–22 °C. Running a chiller evaporator from it is not a small question. The
+quotation already requires a nameplate check on site before the evaporator is ordered — **do that
+check before taking the advance, not after.**
+
+**Cash position unchanged and still unresolved.** Of the 100,000 received, **64,975 came in cash
+with no deposit slip on our side.** The handover does not change that; it is still four receipts in
+the client's hands and nothing proving the money reached a bank.

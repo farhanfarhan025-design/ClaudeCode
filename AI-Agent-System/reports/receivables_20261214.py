@@ -17,9 +17,14 @@ ROWS = [
     ("Oscar Prime Trading (2nd job)", "Five cold rooms", 170000, 119000, 0, 51000,
      "The 119,000 advice read “Pending Approval” and has never been confirmed on a statement. A further "
      "25,000 was instructed on 19-11-2026, also “Pending Approval” — not taken to received until the credit shows."),
-    ("Bismi Group International", "Freezer room, preparation room, epoxy", 110000, 100000, 0, 10000,
-     "Stage 3 completed 05-12 (RCT-326), 1,000 on account of stage 4. All three work gates passed; the epoxy "
-     "now follows. Only the 10,000 handover balance remains."),
+    ("Bismi Group International", "Freezer room, preparation room, epoxy \u2014 CONTRACT", 110000, 100000, 10000, 0,
+     "COMPLETE AND HANDED OVER 14-12 under HO/TNDK/006; warranty WC/TNDK/004 runs to 13-12-2027. "
+     "INV-334 raised for 10,000 \u2014 the 11,000 handover stage LESS the 1,000 taken on account in RCT-326. "
+     "Do not bill 11,000. On payment the contract is settled in full."),
+    ("Bismi Group International", "Additional works \u2014 SEPARATE ORDER, NOT THE CONTRACT", 18750, 0, 18750, 0,
+     "INV-335 for the 100% advance against QUT/DCTS/263/2026 Rev. 1. CAUTION: that revision went out 14-12 "
+     "and is NOT yet signed, so this is an advance request, not a confirmed order \u2014 treat as quoted, not won, "
+     "and buy no material against it. Never merge this with the 110,000 contract row above. See OL-177."),
     ("One A Design, Build and Trading", "Chiller + freezer — Capital Grille, ABESQ", 73500, 67125, 6375, 0,
      "INV-275 settled in full on 19-10-2026 (advice produced 19-11). Only 6,375 of INV-300 remains."),
     ("Home-Made by Earth", "Chiller + freezer rooms", 46900, 44555, 0, 2345,
