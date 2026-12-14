@@ -192,6 +192,7 @@ so `images` and `resize` are generally used together.
 | `schematic_height_in` | height of the section 6 refrigeration schematic; defaults to the house 1.79 in |
 | `banner_height_in` | height of the service banner under section 12; defaults to the house 3.48 in |
 | `house_pictures` | `false` keeps the master's own picture sizes instead of the house layout, and skips the page fit |
+| `new_page` | list of section headings, without their numbers, that start on a fresh page, e.g. `["FLOORING"]`. A section that has grown — shelving written into the accessories table, a steel frame into the flooring one — otherwise splits across two sheets and strands its second half in white space. Give the page something to fill with it: an enlarged section photograph, or a detail from the job's own drawing through `images` |
 | `warranty_new_page` | section 11 starts its own page by default, so the warranty table is never split across two sheets; `false` lets it follow the pricing page |
 | `payment_terms` | list of strings replacing the numbered terms under section 13, for a staged project paid against milestones; the list grows or shrinks to fit, and a line opening with a percentage is highlighted as a payment stage, matching the master |
 

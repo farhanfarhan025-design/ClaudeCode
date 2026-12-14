@@ -1566,6 +1566,34 @@ def _highlight(para, on):
             rPr.remove(existing)
 
 
+def sections_new_page(doc, spec):
+    """Start the named sections on a fresh page.
+
+    A section that has grown — shelving written into the accessories table, a
+    steel frame written into the flooring one — splits across two sheets and
+    leaves the second half marooned in white space. `new_page` lists the
+    headings that should open their own page instead, matched on the heading
+    text without its number, e.g. ["FLOORING"].
+    """
+    wanted = [w.upper() for w in (spec.get("new_page") or [])]
+    if not wanted:
+        return
+    for child in doc.element.body.iterchildren():
+        if child.tag != qn("w:p"):
+            continue
+        text = "".join(x.text or "" for x in child.iter(qn("w:t"))).strip().upper()
+        if not re.match(r"^\d+\.\s", text):
+            continue
+        if not any(w in text for w in wanted):
+            continue
+        pPr = child.find(qn("w:pPr"))
+        if pPr is None:
+            pPr = child.makeelement(qn("w:pPr"), {})
+            child.insert(0, pPr)
+        if pPr.find(qn("w:pageBreakBefore")) is None:
+            pPr.insert(0, pPr.makeelement(qn("w:pageBreakBefore"), {}))
+
+
 def warranty_new_page(doc, spec):
     """Start section 11 on a fresh page.
 
@@ -1785,6 +1813,7 @@ def generate(spec, output, scales=None):
     fill_delivery(doc, spec)
     set_payment_terms(doc, spec)
     warranty_new_page(doc, spec)
+    sections_new_page(doc, spec)
     apply_house_pictures(doc, spec, scales)
     # after the house sizes, so a door photo supplied with the quote keeps its
     # own proportions at the house height rather than being squashed to fit
