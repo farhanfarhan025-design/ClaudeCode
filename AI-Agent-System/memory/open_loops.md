@@ -6362,3 +6362,45 @@ the fabricator and send JMB the confirmation — their stated delivery is 15-12-
 **15-12-2026**; clause 6 says **6 to 12 working days from the advance payment date**, which from
 13-12 is the last week of December. Note 3 of the LPO demands written confirmation of which applies
 before the advance is released.
+
+---
+
+### OL-177 — The revised Bismi additional works leave the new room with no door
+**Owner:** Farhan · **Raised:** 2026-12-14 · **Value:** QAR 18,750 · **ONE THING TO CONFIRM BEFORE THEY SIGN**
+
+**QUT/DCTS/263/2026 Rev. 1** of 14-12-2026 replaces the 12,000 version of 01-12-2026 in full.
+
+| | QAR |
+|---|---|
+| Original quotation of 01-12-2026 | 12,000.00 |
+| ADD Item 3 — sliding cold room door 2000 x 2500 mm, main chiller room | 7,800.00 |
+| ADD Item 4 — checker plate, 5 nos at 380.00, main cold room walls | 1,900.00 |
+| LESS hinged cold room door 900 x 1900 mm, out of Item 1 | (1,850.00) |
+| LESS aluminium door 900 x 1900 mm, out of Item 2 | (1,100.00) |
+| **REVISED TOTAL** | **18,750.00** |
+
+Items 1 and 2 keep their original rates of 7,000.00 and 5,000.00. The two deductions are shown as
+labelled lines against the totals, in accounting parentheses, so Mr. Nizar can see exactly what has
+come out and at what value — which is what Farhan asked for.
+
+**THE ONE THING THAT NEEDS AN ANSWER: THE NEW ROOM HAS NO DOOR.**
+
+Both doors have been deducted and the single door added is fitted to the **main chiller room**
+(confirmed by Farhan, 14-12). So the new **3.00 x 5.00 x 3.00 m** room at Item 2 is now quoted as a
+panel enclosure with an open doorway and **no leaf, frame or hardware of any kind**.
+
+That may well be deliberate — a room opening into another room does not always need a door. But it
+is the kind of thing that is argued about at handover, so **note 3 states it on the face of the
+quotation**, asks Mr. Nizar to confirm it is intended, and offers to **put the door back at the
+same QAR 1,100.00 rather than reprice it** if he says otherwise. Get that confirmation in writing
+with the order.
+
+**Two smaller points carried on the face.** The sliding door is **made to order**, so its delivery
+runs separately from the 7 to 10 working days of site work (note 5), and **forming the opening
+means the working chiller room is open for part of a day** and must be emptied first. And the
+warning from the first version stands unchanged: **Item 1 only works if the existing condensing
+unit has duty to spare** for a 142.50 cbm room, which we check on site before ordering the
+evaporator (note 4).
+
+**Not yet accepted.** This revision is issued, not signed. The 01-12 version was stamped by us and
+never returned by them, so nothing is lost by withdrawing it.
