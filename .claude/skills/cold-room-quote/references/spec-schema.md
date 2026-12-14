@@ -136,6 +136,7 @@ pins 3 mm in its own spec, so it still reproduces its source document.
 | `replace` | list of `{after, before, path, height_in}` — swaps a master photograph for a supplied one, when the master's illustration contradicts what is quoted |
 | `remove` | list of `{after, before}` — deletes a master photograph outright, for when it contradicts the offer and there is nothing to swap in |
 | `panel_rows` | `{row label: value}` written verbatim into the section 1 table |
+| `accessory_rows` | `{row label: value}` written verbatim into the section 3 table — the one place to describe something that ships with the room but is not panel, door, floor or plant: shelving, racking, a ramp |
 | `flooring_rows` | `{row label: value}` written verbatim into the section 4 table |
 | `door_rows` | `{row label: value}` written verbatim into the section 2 table |
 | `control_rows` | `{row label: value}` written verbatim into the section 7 table |

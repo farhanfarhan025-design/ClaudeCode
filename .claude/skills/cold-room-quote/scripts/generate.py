@@ -404,6 +404,7 @@ def apply_row_overrides(doc, spec):
     answered in the client's terms to be marked compliant.
     """
     for key, lookup in (("panel_rows", "Panel Type"),
+                        ("accessory_rows", "Internal Coving"),
                         ("flooring_rows", "Insulated Floor Panel"),
                         ("door_rows", "Door Type"),
                         ("control_rows", "Controller"),
