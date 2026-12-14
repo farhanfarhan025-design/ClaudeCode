@@ -5,7 +5,7 @@
   "ref": "Twelve (12) months — 14-12-2026 to 13-12-2027",
   "currency": "QAR",
   "notes_new_page": true,
-  "filename": "WarrantyCertificate_WC-TNDK-004-2026_Bismi_FreezerRoom_PrepRoom_EpoxyFloor",
+  "filename": "WarrantyCertificate_WC-TNDK-004-2026_Bismi_ContractWorks_and_AdditionalWorks",
   "company": {
     "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
     "legal": "The New Doha Kitchen Equipment Services W.L.L.",
@@ -23,11 +23,11 @@
       },
       {
         "label": "Project",
-        "value": "One (1) freezer room with epoxy floor coating and one (1) preparation room"
+        "value": "Freezer room with epoxy floor and preparation room, AND the additional works — added evaporator, new 50 mm room, sliding door and checker plate"
       },
       {
-        "label": "Contract",
-        "value": "CON/TNDK/SQ118/2026 Rev. 1 of 18-10-2026 — QAR 110,000.00"
+        "label": "Covered here",
+        "value": "BOTH ORDERS: contract CON/TNDK/SQ118/2026 Rev. 1 and additional works QUT/DCTS/263/2026 Rev. 1"
       },
       {
         "label": "Handed over",
@@ -81,15 +81,40 @@
       "unit": "Sqm",
       "qty": 95.0,
       "result": "12 months"
+    },
+    {
+      "description": "── ADDITIONAL WORKS, UNDER QUT/DCTS/263/2026 Rev. 1 ──\nADDED EVAPORATOR to the chiller room — the unit cooler, expansion valve and refrigeration components, copper pipework, insulation, drain line, control panel box and controls supplied and installed by us, from the date of commissioning",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "ADDITIONAL WORKS — NEW 50 mm SANDWICH PANEL ROOM, 3.00 x 5.00 x 3.00 m, 63.00 sqm of panel to walls and ceiling, against manufacturing defect, delamination, foam void and coating failure, and our erection, coving and sealing of it",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "ADDITIONAL WORKS — SLIDING COLD ROOM DOOR 2000 x 2500 mm to the main chiller room, with its frame, heater, gasket, track, rollers, guide and hardware, and our forming and sealing of the opening",
+      "unit": "No.",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "ADDITIONAL WORKS — CHECKER PLATE WALL PROTECTION, five (5) sheets, against fixing failure, edge lifting and seal failure under normal use",
+      "unit": "Nos.",
+      "qty": 5,
+      "result": "12 months"
     }
   ],
   "notes": [
-    "WE WARRANT the items scheduled above for twelve (12) months from 14-12-2026 to 13-12-2027 inclusive, against defects in material, manufacture and our workmanship. Within that period we shall repair or replace any item found defective, free of charge for both parts and labour, on your written notice.",
+    "WE WARRANT the items scheduled above for twelve (12) months from 14-12-2026 to 13-12-2027 inclusive, against defects in material, manufacture and our workmanship. Within that period we shall repair or replace any item found defective, free of charge for both parts and labour, on your written notice. THIS CERTIFICATE COVERS BOTH ORDERS — the works under Contract CON/TNDK/SQ118/2026 Rev. 1 and the additional works under quotation QUT/DCTS/263/2026 Rev. 1 — both of which were completed and handed over on 14-12-2026 under our Handover Report HO/TNDK/006/2026.",
     "HOW TO MAKE A CLAIM. Telephone 7706 0676 or write to farhan@dctsqatar.com quoting THIS CERTIFICATE NUMBER, WC/TNDK/004/2026. Tell us what the fault is and when it began. We shall attend. Please do not allow anyone else to open, repair or modify the plant before we have seen it — doing so ends this warranty on the item concerned.",
-    "WHAT IS NOT COVERED. Damage from misuse, mishandling, overloading or operation outside the design condition; power surge, improper voltage, phase failure or power interruption; water ingress or flooding; unauthorised repair, modification or the addition of equipment by others; consumable items; refrigerant top-up after commissioning where no leak attributable to our work is found; physical damage to panels, doors or the epoxy floor caused by trolleys, pallets, forklifts or dropped goods; corrosion from cleaning agents not suitable for food-grade surfaces; and the absence of routine maintenance.",
-    "ROUTINE MAINTENANCE IS YOUR RESPONSIBILITY AND IT IS A CONDITION OF THIS WARRANTY. The system requires servicing at least twice a year — condenser cleaning, gas and oil check, electrical tightening, defrost and safety testing, and door and gasket adjustment. Keep a record of each service. We shall be pleased to quote an annual maintenance contract.",
-    "WHAT WE DID NOT SUPPLY, WE DO NOT WARRANT. This certificate covers only the works under Contract CON/TNDK/SQ118/2026 Rev. 1 as scheduled above. It does not cover your building, floor slab, drainage or electrical supply up to our panel, nor any existing plant or equipment of yours.",
-    "THE ADDITIONAL WORKS ARE NOT COVERED BY THIS CERTIFICATE. Our quotation QUT/DCTS/263/2026 Rev. 1 — the additional evaporator, the new 50 mm panel room, the sliding door and the checker plate, invoiced under INV-335/2026 — is a separate order. When it is complete it will be handed over separately and will carry its own warranty certificate running from its own handover date.",
-    "This certificate is issued on the completion and handover of the works on 14-12-2026 and is valid on presentation. Please keep it with your records."
+    "YOUR EXISTING CONDENSING UNIT IS NOT COVERED, AND THIS MATTERS FOR THE ADDED EVAPORATOR. The additional evaporator runs from a condensing unit that was already yours. We warrant the evaporator, its components, our pipework, wiring, controls and installation, and we have commissioned the system and proved the room holding temperature. WE DO NOT WARRANT THAT CONDENSING UNIT, its continued capacity to carry the added load, or any consequence of its failure or decline. It is your plant and its servicing is your responsibility.",
+    "THE NEW 50 mm ROOM WAS BUILT WITH NO DOOR, at your instruction and as quoted. There is therefore no door, frame or hardware on that room to warrant, and no claim can arise on one.",
+    "WHAT IS NOT COVERED. Damage from misuse, mishandling, overloading or operation outside the design condition; power surge, improper voltage, phase failure or power interruption; water ingress or flooding; unauthorised repair, modification or the addition of equipment by others; consumable items; refrigerant top-up after commissioning where no leak attributable to our work is found; physical damage to panels, doors, checker plate or the epoxy floor caused by trolleys, pallets, forklifts or dropped goods; corrosion from cleaning agents not suitable for food-grade surfaces; and the absence of routine maintenance.",
+    "ROUTINE MAINTENANCE IS YOUR RESPONSIBILITY AND IT IS A CONDITION OF THIS WARRANTY. The plant requires servicing at least twice a year — condenser cleaning, gas and oil check, electrical tightening, defrost and safety testing, and door and gasket adjustment. With two evaporators now running on the site, one of them carried by your own condensing unit, this is more important than it was. Keep a record of each service. We shall be pleased to quote an annual maintenance contract.",
+    "WHAT WE DID NOT SUPPLY, WE DO NOT WARRANT. This certificate covers only the works scheduled above. It does not cover your building, floor slab, drainage or electrical supply up to our panels, your existing condensing unit, or any other existing plant or equipment of yours.",
+    "This certificate is issued on the completion and handover of both orders on 14-12-2026 and is valid on presentation. Please keep it with your records."
   ]
 }

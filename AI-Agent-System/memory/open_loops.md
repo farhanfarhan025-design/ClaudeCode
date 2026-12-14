@@ -6445,3 +6445,35 @@ check before taking the advance, not after.**
 **Cash position unchanged and still unresolved.** Of the 100,000 received, **64,975 came in cash
 with no deposit slip on our side.** The handover does not change that; it is still four receipts in
 the client's hands and nothing proving the money reached a bank.
+
+---
+
+**UPDATE 14-12-2026, later the same day — the additional works are finished too, and the pack was reissued.**
+
+Farhan confirmed the additional works complete and handed over on **14-12-2026**, the same day as the
+contract works. The pack issued earlier that day treated them as pending, so **all four documents were
+reissued under the same numbers before anything reached the client**. The earlier rendering is
+superseded and must not be sent.
+
+**What changed.** INV-335 went from an ADVANCE invoice to a **FINAL invoice for work done**, with the
+programme and lead-time notes removed. **HO/TNDK/006** now carries twelve schedule items, the last four
+being the additional works, under a ruled heading that keeps the two orders visibly apart.
+**WC/TNDK/004** now covers **both orders** — the earlier version expressly excluded the additional
+works, which would have been wrong. INV-334 is unchanged in substance.
+
+**The two open questions are both answered, and both are recorded on the face of the documents.**
+The new 3.00 x 5.00 x 3.00 m room was **built with no door**, as quoted and instructed, with the
+aluminium door deducted at 1,100 — stated on the invoice, on the handover report and on the warranty
+certificate, so it cannot be raised later as something missing. The added evaporator is
+**commissioned and the room is pulled down and holding** on the client's existing condensing unit.
+
+**THE RISK THAT REMAINS IS THAT CONDENSING UNIT.** It holds today. It is the client's own plant, we
+did not supply it, and it is now carrying a 142.50 cbm room it was not bought for. All three documents
+say in terms that we warrant our evaporator, pipework, wiring, controls and workmanship but **not that
+unit, not its continued capacity to carry the added load, and not any consequence of its decline**. If
+that room ever stops holding, that unit is the first place to look, and the paperwork already says so.
+
+**Both accounts are now billed and nothing further will be raised on either.** Contract 110,000, of
+which 100,000 received and 10,000 on INV-334. Additional works 18,750 on INV-335, nothing received.
+**Total due from Bismi: 28,750.** Of the 100,000 already in, **64,975 arrived as cash with no deposit
+slip on our side** — unchanged by the handover and still the oldest thing outstanding on this client.

@@ -2,10 +2,10 @@
   "type": "handover_report",
   "number": "HO/TNDK/006/2026",
   "date": "14-12-2026",
-  "ref": "Contract CON/TNDK/SQ118/2026 Rev. 1",
+  "ref": "CON/TNDK/SQ118/2026 Rev. 1 and QUT/DCTS/263/2026 Rev. 1",
   "currency": "QAR",
   "notes_new_page": true,
-  "filename": "HandoverReport_HO-TNDK-006-2026_Bismi_FreezerRoom_PrepRoom_EpoxyFloor",
+  "filename": "HandoverReport_HO-TNDK-006-2026_Bismi_ContractWorks_and_AdditionalWorks",
   "company": {
     "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
     "legal": "The New Doha Kitchen Equipment Services W.L.L.",
@@ -23,11 +23,11 @@
       },
       {
         "label": "Project",
-        "value": "One (1) freezer room with epoxy floor coating and one (1) preparation room"
+        "value": "Freezer room with epoxy floor and preparation room, AND the additional works — added evaporator, new 50 mm room, sliding door and checker plate"
       },
       {
-        "label": "Contract",
-        "value": "CON/TNDK/SQ118/2026 Rev. 1 of 18-10-2026 — QAR 110,000.00"
+        "label": "Covered here",
+        "value": "BOTH ACCOUNTS: contract CON/TNDK/SQ118/2026 Rev. 1 (QAR 110,000.00) and additional works QUT/DCTS/263/2026 Rev. 1 (QAR 18,750.00)"
       },
       {
         "label": "Date of handover",
@@ -87,15 +87,41 @@
       "unit": "Lot",
       "qty": 1,
       "result": "Handed over"
+    },
+    {
+      "description": "── ADDITIONAL WORKS, UNDER QUT/DCTS/263/2026 Rev. 1 — A SEPARATE ORDER FROM THE CONTRACT ABOVE ──\nADDED EVAPORATOR to the chiller room 9.50 x 5.00 x 3.00 m (142.50 cbm) — one (1) additional evaporator / unit cooler with all refrigeration components, new copper lines brazed under dry nitrogen and Armaflex insulated, insulated drain with trap and fall, control panel box with digital controller and all safeties, and complete electrical wiring. CONNECTED TO YOUR EXISTING CONDENSING UNIT, pressure tested, evacuated, charged and run; THE ROOM HAS BEEN PULLED DOWN AND IS HOLDING ITS TEMPERATURE",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Commissioned"
+    },
+    {
+      "description": "ADDITIONAL WORKS — NEW 50 mm SANDWICH PANEL ROOM, 3.00 x 5.00 x 3.00 m (45.00 cbm), unrefrigerated. 50 mm insulated panel to walls and ceiling, walls 48.00 sqm and ceiling 15.00 sqm, 63.00 sqm in all, erected, aligned and sealed with all aluminium coving, corner angles, silicone, PU foam, rivets and fasteners.\nBUILT WITH NO DOOR, AT YOUR INSTRUCTION — the opening is left open; no leaf, frame or hardware was ordered or fitted. The aluminium door was deducted from the price at QAR 1,100.00",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete — no door"
+    },
+    {
+      "description": "ADDITIONAL WORKS — SLIDING COLD ROOM DOOR, 2000 x 2500 mm, to the MAIN CHILLER ROOM. Insulated leaf matching the room panel, heated anti-condensation frame, top-hung track, rollers and stays, bottom guide, handles to both faces, gasket and seals. The new opening was formed, trimmed and sealed in the existing room wall, and the door hung, aligned and the heater proved",
+      "unit": "No.",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "ADDITIONAL WORKS — CHECKER PLATE WALL PROTECTION to the main cold room, five (5) sheets fixed to the internal walls as impact protection, with stainless steel fasteners, dressed edges and food-grade silicone sealing to all joints and perimeters",
+      "unit": "Nos.",
+      "qty": 5,
+      "result": "Complete"
     }
   ],
   "notes": [
-    "THE WORKS UNDER CONTRACT CON/TNDK/SQ118/2026 REVISION 1 ARE COMPLETE AND WERE HANDED OVER TO YOU ON 14-12-2026. Everything in the schedule above has been installed, tested and commissioned, the freezer room has been pulled down to its design temperature and held there, the epoxy floor is laid and cured, and the preparation room is finished. Nothing in the contract scope remains outstanding on our side.",
+    "BOTH THE CONTRACT WORKS AND THE ADDITIONAL WORKS ARE COMPLETE AND WERE HANDED OVER TO YOU ON 14-12-2026. Everything in the schedule above has been installed, tested and commissioned. The freezer room has been pulled down to its design temperature and held there, the epoxy floor is laid and cured, the preparation room is finished, the added evaporator is commissioned and its room is holding temperature, the new 50 mm room is erected, the sliding door is hung and proved and the checker plate is fixed. NOTHING IN EITHER SCOPE REMAINS OUTSTANDING ON OUR SIDE.",
+    "TWO ORDERS, ONE HANDOVER, TWO ACCOUNTS. The first eight items are the works under Contract CON/TNDK/SQ118/2026 Rev. 1, value QAR 110,000.00. The last four are the additional works under quotation QUT/DCTS/263/2026 Rev. 1, value QAR 18,750.00, which is a separate order on separate terms. They were finished and handed over on the same day, but THEY ARE NOT ONE ACCOUNT and the two invoices enclosed must be paid as two separate amounts.",
+    "THE NEW 50 mm ROOM HAS NO DOOR, AND THAT IS AS INSTRUCTED. The aluminium door was deducted from the price at QAR 1,100.00 and the sliding door was fitted to the main chiller room instead. The new room therefore stands with an open doorway and no leaf, frame or hardware. We record it here so that it is not raised later as something missing. If you want a door there, we shall quote it separately.",
+    "THE ADDED EVAPORATOR RUNS ON YOUR OWN CONDENSING UNIT. We supplied and installed the evaporator, its components, pipework, wiring and controls, commissioned them and proved the room. The condensing unit it runs from is YOUR existing plant: we did not supply it and we do not warrant it, and its capacity to carry the added load over time is outside our warranty. Should the room ever fail to hold, that is the first thing to have checked.",
     "WHAT THIS REPORT IS. It is our own record of what was done, tested and left at site. It is issued without signature and is not a certificate of your acceptance. IF ANYTHING IN THE SCHEDULE ABOVE IS NOT AS YOU FOUND IT, TELL US IN WRITING WITHIN SEVEN (7) DAYS and we shall attend. If we hear nothing we shall take the works as accepted as described.",
-    "THE ACCOUNT. Contract value QAR 110,000.00, received to date QAR 100,000.00 under receipts RCT-285, RCT-308, RCT-324 and RCT-326. The final 10% handover stage of QAR 11,000.00 is invoiced at QAR 10,000.00 under INV-334/2026, the difference being the QAR 1,000.00 already taken on account within RCT-326/2026 of 05-12-2026. On payment of INV-334/2026 the contract is settled in full.",
-    "OPERATING THE ROOMS. Keep the freezer door closed except when loading and do not prop it open; the door heater must stay energised or the gasket will freeze to the frame. Do not stack product against the evaporator or block its air throw. Let the defrost cycle complete rather than interrupting it. Keep the drain line clear. Do not wash the epoxy floor with solvent or strong acid, and do not drag steel pallets or sharp edges across it. Report any ice build-up, unusual noise, or a room that will not hold temperature as soon as you see it, rather than waiting.",
-    "MAINTENANCE. A refrigeration system of this size needs servicing at least twice a year — condenser cleaning, gas and oil check, electrical tightening, defrost and safety testing, door and gasket adjustment. Absence of routine maintenance is excluded from the warranty. We shall be pleased to quote an annual maintenance contract if you would like one.",
-    "WARRANTY. Twelve (12) months from this date, 14-12-2026 to 13-12-2027, under our Warranty Certificate WC/TNDK/004/2026, which is issued with this report. Please keep it with your records; it is the document to quote if you need to call us.",
-    "SEPARATELY, THE ADDITIONAL WORKS ARE NOT PART OF THIS HANDOVER. Our quotation QUT/DCTS/263/2026 Rev. 1 of 14-12-2026 for the additional evaporator, the new 50 mm panel room, the sliding door and the checker plate is a separate order, invoiced separately under INV-335/2026. Nothing in that scope is included in this handover or in the warranty certificate that accompanies it; it will have its own handover and its own warranty when it is done."
+    "THE ACCOUNT. CONTRACT: value QAR 110,000.00, received to date QAR 100,000.00 under receipts RCT-285, RCT-308, RCT-324 and RCT-326; the final 10% handover stage of QAR 11,000.00 is invoiced at QAR 10,000.00 under INV-334/2026, the difference being the QAR 1,000.00 already taken on account within RCT-326/2026 of 05-12-2026. ADDITIONAL WORKS: value QAR 18,750.00, nothing received, invoiced in full under INV-335/2026. On payment of both the whole account is settled.",
+    "OPERATING THE ROOMS. Keep the freezer door closed except when loading and do not prop it open; the door heater must stay energised or the gasket will freeze to the frame. The same applies to the new sliding door. Do not stack product against any evaporator or block its air throw. Let the defrost cycle complete rather than interrupting it. Keep the drain lines clear. Do not wash the epoxy floor with solvent or strong acid, and do not drag steel pallets or sharp edges across it. Report any ice build-up, unusual noise, or a room that will not hold temperature as soon as you see it, rather than waiting.",
+    "MAINTENANCE. Refrigeration of this size needs servicing at least twice a year — condenser cleaning, gas and oil check, electrical tightening, defrost and safety testing, door and gasket adjustment. This now matters more than before, because two evaporators run on the site and one of them is carried by your own condensing unit. Absence of routine maintenance is excluded from the warranty. We shall be pleased to quote an annual maintenance contract.",
+    "WARRANTY. Twelve (12) months from this date, 14-12-2026 to 13-12-2027, under our Warranty Certificate WC/TNDK/004/2026, which is issued with this report and covers BOTH the contract works and the additional works, scheduled separately on its face. Please keep it with your records; it is the document to quote if you need to call us."
   ]
 }

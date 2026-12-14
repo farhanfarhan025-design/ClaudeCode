@@ -22,9 +22,9 @@ ROWS = [
      "INV-334 raised for 10,000 \u2014 the 11,000 handover stage LESS the 1,000 taken on account in RCT-326. "
      "Do not bill 11,000. On payment the contract is settled in full."),
     ("Bismi Group International", "Additional works \u2014 SEPARATE ORDER, NOT THE CONTRACT", 18750, 0, 18750, 0,
-     "INV-335 for the 100% advance against QUT/DCTS/263/2026 Rev. 1. CAUTION: that revision went out 14-12 "
-     "and is NOT yet signed, so this is an advance request, not a confirmed order \u2014 treat as quoted, not won, "
-     "and buy no material against it. Never merge this with the 110,000 contract row above. See OL-177."),
+     "COMPLETE AND HANDED OVER 14-12 alongside the contract works, under the same HO/TNDK/006; warranty "
+     "WC/TNDK/004 now covers both orders. INV-335 is a FINAL invoice for work done, not an advance. The "
+     "quotation was never returned signed \u2014 acceptance is by performance. Never merge with the contract row."),
     ("One A Design, Build and Trading", "Chiller + freezer — Capital Grille, ABESQ", 73500, 67125, 6375, 0,
      "INV-275 settled in full on 19-10-2026 (advice produced 19-11). Only 6,375 of INV-300 remains."),
     ("Home-Made by Earth", "Chiller + freezer rooms", 46900, 44555, 0, 2345,
