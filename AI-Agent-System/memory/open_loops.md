@@ -6477,3 +6477,42 @@ that room ever stops holding, that unit is the first place to look, and the pape
 which 100,000 received and 10,000 on INV-334. Additional works 18,750 on INV-335, nothing received.
 **Total due from Bismi: 28,750.** Of the 100,000 already in, **64,975 arrived as cash with no deposit
 slip on our side** — unchanged by the handover and still the oldest thing outstanding on this client.
+
+---
+
+**UPDATE 17-12-2026 — OL-174 and OL-175 both move, and not in the right direction.**
+
+**LPO-227/2026** placed on JMB against **SAL-QTN-2026-02175** of 16-12-2026: 68.13 sqm, 18 pieces,
+cut 4.15 m x 9 and 3.42 m x 9, **6,500.00**.
+
+**1. A THIRD ORDER WITH NO JOB AGAINST IT (OL-174).** The cut lengths 4.15 m and 3.42 m match no
+requirement anywhere in the order book. **LPO-222 (259.50 sqm, 24,780), LPO-224 (158.00 sqm, 9,790)
+and now LPO-227 (68.13 sqm, 6,500) = 485.63 sqm and 41,070 of panel bought against nothing
+recorded.** LPO-225 was identified as Globalex and LPO-226 as Nexom, so the problem is not that
+every order is untraceable — it is that these three have never been traced and nobody has asked.
+
+**2. THE GAUGE QUESTION HAS NOW BEEN ASKED IN WRITING FIVE TIMES AND ANSWERED NONE (OL-175).**
+LPO-226 of 13-12 ordered 0.50 mm on both faces, relying on JMB's own clause 4, and asked them to
+advise any extra in writing before production. **Four days later this quotation comes back at
+0.30 mm again, and no answer to LPO-226 has reached us.** Two things follow and both are on the
+face of LPO-227: 0.30 mm is accepted **on this order only**, with a written reservation that if we
+notify within one working day that 0.50 mm is required they must **hold production and requote**;
+and they are asked directly what they intend to do about **LPO-226, which is placed at 0.50 mm and
+which we expect them to produce at 0.50 mm.**
+
+**THAT SECOND POINT IS THE ONE TO CHASE.** LPO-226 is the Nexom panel, and SQ084 Rev. 5 sells Nexom
+0.5 mm PPGI under a signed order. If JMB has quietly put it into production at 0.30 mm because
+that is what their quotation said, we will find out at inspection, or worse, after it is installed.
+**Ask them now, before the 15-12 delivery date on that order passes.**
+
+**3. THEIR QUOTATION IS HEADED “DRAFT”.** This is new — none of the six earlier quotations carried
+it. LPO-227 states that **no advance will be released** until they confirm in writing that it is a
+firm offer at the stated rate, quantities and cut lengths, and re-issue it without the marking.
+Placing against a draft and paying against a draft are not the same thing.
+
+**4. One fils, worth recording because it is systematic.** Their printed sub-total of **6,506.41**
+is a penny short of their own two line extensions added together (3,566.93 + 2,939.49 = 6,506.42),
+and 6,506.41 less their 6.42 discount gives 6,499.99, not the 6,500.00 they print. The LPO takes
+the correct 6,506.42 so the net lands on their own grand total and their own amount in words. It
+is a truncation in their system rather than an error of substance, but on a large order the same
+truncation would be worth more than a fils.
