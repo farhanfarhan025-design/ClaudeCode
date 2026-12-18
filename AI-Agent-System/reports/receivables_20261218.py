@@ -17,14 +17,14 @@ ROWS = [
     ("Oscar Prime Trading (2nd job)", "Five cold rooms", 170000, 119000, 0, 51000,
      "The 119,000 advice read “Pending Approval” and has never been confirmed on a statement. A further "
      "25,000 was instructed on 19-11-2026, also “Pending Approval” — not taken to received until the credit shows."),
-    ("Bismi Group International", "Freezer room, preparation room, epoxy \u2014 CONTRACT", 110000, 100000, 10000, 0,
-     "COMPLETE AND HANDED OVER 14-12 under HO/TNDK/006; warranty WC/TNDK/004 runs to 13-12-2027. "
-     "INV-334 raised for 10,000 \u2014 the 11,000 handover stage LESS the 1,000 taken on account in RCT-326. "
-     "Do not bill 11,000. On payment the contract is settled in full."),
-    ("Bismi Group International", "Additional works \u2014 SEPARATE ORDER, NOT THE CONTRACT", 18750, 0, 18750, 0,
-     "COMPLETE AND HANDED OVER 14-12 alongside the contract works, under the same HO/TNDK/006; warranty "
-     "WC/TNDK/004 now covers both orders. INV-335 is a FINAL invoice for work done, not an advance. The "
-     "quotation was never returned signed \u2014 acceptance is by performance. Never merge with the contract row."),
+    ("Bismi Group International", "Freezer room, preparation room, epoxy \u2014 CONTRACT", 110000, 110000, 0, 0,
+     "SETTLED IN FULL 18-12 by RCT-336. Handed over 14-12 under HO/TNDK/006; warranty to 13-12-2027. "
+     "NOTE: the settling cheque 00000264 is POST-DATED to 20-12-2026 and had not been presented when "
+     "this was run \u2014 26,950 of 'received' across both Bismi rows is a cheque in hand, not cleared funds."),
+    ("Bismi Group International", "Additional works \u2014 SEPARATE ORDER, NOT THE CONTRACT", 16950, 16950, 0, 0,
+     "SETTLED IN FULL 18-12 by RCT-336. Invoiced 18,750 under INV-335 and settled at 16,950 after an "
+     "AGREED DEDUCTION of 1,800 \u2014 recorded as a price reduction, not a short payment, so the order "
+     "book is reduced to 16,950. Nothing further to invoice on either Bismi account."),
     ("One A Design, Build and Trading", "Chiller + freezer — Capital Grille, ABESQ", 73500, 67125, 6375, 0,
      "INV-275 settled in full on 19-10-2026 (advice produced 19-11). Only 6,375 of INV-300 remains."),
     ("Home-Made by Earth", "Chiller + freezer rooms", 46900, 44555, 0, 2345,

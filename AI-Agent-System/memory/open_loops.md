@@ -6516,3 +6516,41 @@ and 6,506.41 less their 6.42 discount gives 6,499.99, not the 6,500.00 they prin
 the correct 6,506.42 so the net lands on their own grand total and their own amount in words. It
 is a truncation in their system rather than an error of substance, but on a large order the same
 truncation would be worth more than a fils.
+
+---
+
+**UPDATE 18-12-2026 — Bismi is settled in full. Both accounts closed.**
+
+**RCT-336/2026** issued for **QAR 26,950.00**, QNB cheque **00000264**, crossed A/C Payee Only,
+drawn on a/c 0250057166001, payee name correct with no word between Equipment and Services, words
+agreeing with figures. The fourth cheque from this client drawn exactly as asked.
+
+| | QAR |
+|---|---|
+| INV-334/2026 — final balance on the contract | 10,000.00 |
+| INV-335/2026 — additional works as invoiced | 18,750.00 |
+| LESS agreed deduction on INV-335, confirmed by Farhan | (1,800.00) |
+| **RECEIVED** | **26,950.00** |
+
+Contract CON/TNDK/SQ118/2026 Rev. 1: **110,000 of 110,000 received.** Additional works: invoiced
+18,750, settled at **16,950** after the agreed reduction. **Nothing further is due on either and
+nothing further will be invoiced.**
+
+**TWO THINGS STILL TO WATCH, AND NEITHER IS THE CLIENT'S FAULT.**
+
+**THE CHEQUE IS POST-DATED TO 20-12-2026.** It was handed over on 18-12 and cannot be presented
+before the 20th. The receipt says so on its face and states that if it is not honoured the receipt
+stands withdrawn and the sums fall due again. **Diarise 20-12 and bank it.** Until it clears,
+26,950 of what the books now call received is a piece of paper in a drawer.
+
+**THE 1,800 IS RECORDED AS A PRICE REDUCTION, NOT A SHORT PAYMENT.** That wording matters. The
+receipt shows it as an agreed deduction on the face of the money block, so it reads the same way in
+Bismi's books as in ours and cannot resurface later as an unpaid balance or a disputed amount. The
+additional works are therefore a **16,950** job, not an 18,750 job, and the order book has been
+reduced accordingly.
+
+**And the thing that does not go away with the last receipt: of the 110,000 collected on the
+contract, 64,975 came in as CASH with no deposit slip on our side.** Four receipts are in the
+client's hands. On TNDK's side there is nothing showing that money reached a bank. The job is now
+closed, handed over and paid, which means this is the last moment it will be easy to reconstruct.
+**It is the oldest open item on this client and it is now the only one.**
