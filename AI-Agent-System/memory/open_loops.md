@@ -6605,3 +6605,52 @@ Cooling / TNDK payment statement running.
 
 **THE ONE THING TO DO FIRST: answer the model question.** Everything else on this order waits
 behind it.
+
+---
+
+**UPDATE 21-12-2026 — a second order the same day, and it pairs with the first.**
+
+**LPO-229/2026** placed on **Chilton Trading**, also new to these records, against their quotation
+211226 of 21-12-2026: **two (2) RIME hinged cold room doors 900 x 1900 LHS** and **two (2)
+evaporators RCE 340.4.7-50HZ-15Y, FREEZER duty**, gross 28,900.00 less 699.40, **28,200.60**.
+
+**PUT THE TWO ORDERS SIDE BY SIDE AND THE SHAPE IS HARD TO MISS.** In one day TNDK has bought
+**two condensing units** (LPO-228), **two freezer evaporators** and **two cold room doors**
+(LPO-229). That is two complete freezer rooms' worth of machine and door. **The only two freezer
+rooms in the order book are Globalex's**, under QUT/DCTS/SQ160/2026, signed 25-11-2026 for
+110,000, with 50,000 already received and LPO-225 already bought for its panel.
+
+**IF THAT IS WHAT THESE ARE FOR, ALL THREE MAJOR COMPONENTS DIFFER FROM WHAT THE CLIENT SIGNED.**
+
+| | SQ160 sells Globalex | Now being bought |
+|---|---|---|
+| Condensing unit | DORIN AU2-**H1001CS**, 10 HP | DORIN AU2-**H1003CC** (LPO-228) |
+| Unit cooler | **GUNAY GNE 345.8C** | **RCE 340.4.7-50HZ-15Y** (LPO-229) |
+| Door | **SLIDING, 2000 x 2500** | **HINGED, 900 x 1900** (LPO-229) |
+
+The condensing unit is a different model in the same range. The evaporator is a different make
+altogether. **And the door is not a variation at all — a 900 x 1900 hinged door is a different
+product from a 2000 x 2500 sliding door, it is less than a fifth of the clear area, and no client
+expecting to run pallets into a 176 cbm freezer room would accept one without being told.**
+
+**Farhan has now been asked twice and has answered neither time.** Nothing is assumed and neither
+LPO names any client or job. But this is the Gozl substitution (OL-120, OL-151) forming again, on a
+contract of **110,000** instead of Gozl's 59,800 — and the Gozl lesson, written in TNDK's own
+handover note, was that the change should have been put in writing **before** it was installed.
+
+**If these are for Globalex, write to Mr. Jamsheer before anything ships.** Three substitutions
+disclosed in advance is a conversation about equivalence. The same three found at handover, on a
+signed quotation listing each by model, is a dispute about a room he did not buy.
+
+**Smaller things on LPO-229, all demanded in writing before despatch:** door handing stated in
+words as seen from outside, and whether 900 x 1900 is the clear opening or the frame; whether the
+3-sided frame carries an anti-condensation heater, which a freezer door needs; the evaporator's
+duty at **46 °C**, its refrigerant, defrost type and heater rating, fan supply and fin spacing;
+delivery terms, which their quotation leaves entirely blank; and warranty, which it does not
+mention.
+
+**TOOLING FIX MADE THE SAME DAY.** LPO-229 is the first TNDK document with a non-zero fractional
+part, and the renderer printed **“Sixty Halalas”** — halalas are the Saudi subdivision; the Qatari
+Riyal divides into **dirhams**. Corrected in `render_doc.py`, with the reason recorded in the code.
+It would have gone out on an order whose own note 1 corrects the supplier's amount in words. **No
+document issued before this needs reissuing: every one ended in .00, so the subunit never printed.**

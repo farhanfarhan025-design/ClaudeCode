@@ -225,7 +225,12 @@ def amount_in_words(total, currency="QAR"):
     """'Nine Thousand Five Hundred Qatari Riyals Only (QAR 9,500.00)'"""
     # IDIF and other Saudi suppliers quote in riyals of their own; a document that says
     # "SAR Only" where it should say "Saudi Riyals Only" reads as a template error.
-    unit = {"QAR": ("Qatari Riyals", "Halalas"),
+    # The Qatari Riyal divides into 100 DIRHAMS, not halalas — halalas are the Saudi
+    # subdivision. Caught 21-12-2026 on LPO-229, the first TNDK document with a non-zero
+    # fractional part: it printed "Sixty Halalas" on an order whose own note 1 corrects
+    # the supplier's amount in words. Every earlier document ended in .00, so the
+    # subunit had never been printed.
+    unit = {"QAR": ("Qatari Riyals", "Dirhams"),
             "SAR": ("Saudi Riyals", "Halalas"),
             "AED": ("UAE Dirhams", "Fils"),
             "USD": ("US Dollars", "Cents")}.get(currency, (currency, "Cents"))
