@@ -6654,3 +6654,48 @@ part, and the renderer printed **“Sixty Halalas”** — halalas are the Saudi
 Riyal divides into **dirhams**. Corrected in `render_doc.py`, with the reason recorded in the code.
 It would have gone out on an order whose own note 1 corrects the supplier's amount in words. **No
 document issued before this needs reissuing: every one ended in .00, so the subunit never printed.**
+
+---
+
+### OL-179 — CCC has paid the second 30%, and the last 101,400 has still never been invoiced
+**Owner:** Farhan · **Raised:** 2026-12-21 · **Value:** QAR 101,400 · **THE WORKS ARE COMPLETE AND THE MONEY IS NOT ASKED FOR**
+
+**RCT-337/2026** issued for **76,050.00**, QNB cheque **00000919** dated 15-12-2026, stamped
+A/C PAYEE ONLY, payee name correct, words agreeing with figures, two signatures. It settles
+**INV-293/2026 of 29-10-2026** exactly, to the riyal.
+
+| | QAR |
+|---|---|
+| Contract, L.P.O. DIAR-L05531 MCR | 253,500.00 |
+| Received: 30% advance | 76,050.00 |
+| Received: 30% second instalment (this receipt) | 76,050.00 |
+| **Balance** | **101,400.00** |
+
+**THE CHEQUE IS NOT POST-DATED.** It is dated 15-12-2026, six days before it reached us, and it is
+valid six months from issue. **Bank it now** — unlike the Bismi cheque there is nothing to wait for.
+
+**AND NOW THE POINT.** The remaining **101,400** is the third 30% of **76,050** and the 10%
+retention of **25,350**. The cold rooms were **completed in 2026** — Farhan confirmed that on
+28-09-2026 — and **neither amount has ever been invoiced.** It has sat in the receivables report as
+*not invoiced* through every rebuild for months, while CCC have twice paid promptly on an invoice
+they were actually given.
+
+**That is the whole lesson of this receipt. CCC pay when they are invoiced.** They paid the advance,
+and they have now paid INV-293 in full by a correctly drawn cheque. There is no dispute, no
+withheld payment, no complaint on the works. The only reason 76,050 of completed work is unpaid is
+that **nobody has asked for it.**
+
+RCT-337 note 3 therefore does two things on the face of a document CCC will file: it states that
+the balance has not yet been invoiced and that the works are complete, and it asks them **what
+certification, measurement or documentation they require** so the submission goes in complete the
+first time instead of coming back. Get that answer and raise the third-instalment invoice against
+it.
+
+**The retention of 25,350 follows their final account procedure**, worth asking about in the same
+breath — retention released late is the commonest way a finished job stays open for a year.
+
+**One reconciliation point, recorded because it helps rather than worries.** The cheque is drawn on
+CCC's **Engineering, Procurement, Installation & Commissioning (EPIC) for NGL5 Plant** account
+(0013-211506-001), while our works are at the **CCC Labour Camp**. That tends to confirm the labour
+camp serves the NGL5 project. Note 5 of the receipt asks CCC to say now if their accounts want a
+different reference on the next invoice — better to learn that before submitting 76,050 than after.

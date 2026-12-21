@@ -1,0 +1,69 @@
+{
+  "type": "receipt",
+  "number": "RCT-337/2026",
+  "date": "21-12-2026",
+  "ref": "INV-293/2026 dated 29-10-2026",
+  "meta_labels": [
+    "RECEIPT NO",
+    "DATE",
+    "AGAINST INVOICE"
+  ],
+  "currency": "QAR",
+  "notes_new_page": true,
+  "filename": "Receipt_RCT-337-2026_CCC_SecondInstalment_76050",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "RECEIVED FROM",
+    "name": "Consolidated Contractors Group S.A.L. (Offshore) — CCC",
+    "fields": [
+      "Doha, State of Qatar",
+      {
+        "label": "Project",
+        "value": "Supply, installation, testing and commissioning of cold rooms — CCC Labour Camp"
+      },
+      {
+        "label": "Your order",
+        "value": "L.P.O. DIAR-L05531 MCR  |  Contract value QAR 253,500.00  |  Terms 30 / 30 / 30 / 10"
+      },
+      {
+        "label": "Stage",
+        "value": "SECOND INSTALMENT — 30%, settling our invoice INV-293/2026 of 29-10-2026 IN FULL"
+      },
+      {
+        "label": "Balance on the contract",
+        "value": "QAR 101,400.00 — the third 30% of 76,050.00 and the 10% retention of 25,350.00, neither yet invoiced"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "Second instalment — 30% of the contract value, received in full settlement of our invoice INV-293/2026 dated 29-10-2026, for the supply, installation, testing and commissioning of cold rooms at the CCC Labour Camp under your L.P.O. DIAR-L05531 MCR",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 76050.0
+    }
+  ],
+  "grand_total_label": "TOTAL RECEIVED",
+  "instrument": {
+    "type": "cheque",
+    "payment_mode": "Cheque QAR 76,050.00",
+    "cheque_no": "00000919",
+    "cheque_date": "15-12-2026 — valid six (6) months from the date of issue",
+    "bank": "Qatar National Bank (Q.P.S.C.), P.O. Box 1000, Doha, Qatar",
+    "drawer": "CONSOLIDATED CONTRACTORS GROUP SAL (OFFSHORE) (CCC) — Engineering, Procurement, Installation & Commissioning (EPIC) for NGL5 Plant, a/c 0013-211506-001",
+    "crossing": "Crossed A/C PAYEE ONLY"
+  },
+  "notes": [
+    "THE ACCOUNT ON THIS CONTRACT. Contract value QAR 253,500.00 under your L.P.O. DIAR-L05531 MCR, payable 30% advance, 30% second instalment, 30% third instalment and 10% on final account. RECEIVED TO DATE QAR 152,100.00 — the 30% advance of QAR 76,050.00, and the 30% second instalment of QAR 76,050.00 by this receipt. BALANCE QAR 101,400.00, being the third instalment of QAR 76,050.00 and the retention of QAR 25,350.00.",
+    "INV-293/2026 IS NOW SETTLED IN FULL and nothing further is due against that invoice.",
+    "THE REMAINING QAR 101,400.00 HAS NOT YET BEEN INVOICED TO YOU, AND THE WORKS ARE COMPLETE. The cold rooms were completed in 2026 and there is nothing outstanding on our side. We shall raise our invoice for the third instalment of QAR 76,050.00 separately and in short order, and the retention of QAR 25,350.00 thereafter in accordance with your final account procedure. KINDLY CONFIRM what certification, measurement or documentation you require from us for either, so that we submit them complete the first time rather than have them returned.",
+    "YOUR CHEQUE IS CORRECTLY DRAWN AND WE THANK YOU FOR IT. It is made payable to THE NEW DOHA KITCHEN EQUIPMENT SERVICES, which is the name on our bank account; it is stamped A/C PAYEE ONLY; and the amount in words agrees with the amount in figures. This receipt is issued subject to realisation of the cheque; should it not be honoured, this receipt stands withdrawn and the sum falls due again.",
+    "FOR YOUR RECORDS, the cheque is drawn on your Engineering, Procurement, Installation & Commissioning (EPIC) for NGL5 Plant account. Our works are at the CCC Labour Camp. We raise it only so that both sides allocate this payment to the same contract — L.P.O. DIAR-L05531 MCR — and if your accounts require any different reference on our next invoice, kindly tell us now and we shall use it.",
+    "Please quote INV-293/2026 and this receipt number on any correspondence about this payment. We thank you for your continued confidence in us."
+  ]
+}
