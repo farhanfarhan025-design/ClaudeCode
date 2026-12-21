@@ -1,0 +1,111 @@
+{
+  "type": "warranty",
+  "number": "WC/TNDK/002/2026",
+  "date": "05-12-2026",
+  "ref": "12 months — 05-12-2026 to 04-12-2027",
+  "currency": "QAR",
+  "filename": "WarrantyCertificate_WC-TNDK-002-2026_QFish_FreezerRoomEnlargement",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "ISSUED TO",
+    "name": "M/s. Q Fish Trading",
+    "fields": [
+      "C.R. 134683  |  P.O. Box 14569, Doha, State of Qatar",
+      {
+        "label": "Installation",
+        "value": "Freezer room enlargement to 18.00 x 14.00 x 6.00 m (1,512.00 cbm), –18 °C to –22 °C"
+      },
+      {
+        "label": "Our contract",
+        "value": "QUT/DCTS/SQ144/2026 — approved and company-stamped 06-11-2026"
+      },
+      {
+        "label": "Handed over",
+        "value": "05 December 2026 — handover report HO/TNDK/004/2026"
+      },
+      {
+        "label": "Warranty period",
+        "value": "TWELVE (12) MONTHS — 05 December 2026 to 04 December 2027, both dates inclusive"
+      },
+      {
+        "label": "To make a claim",
+        "value": "Tel 7706 0676  |  farhan@dctsqatar.com — quote this certificate number"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "COLD ROOM PANELS — 636.00 sqm of new 100 mm PUF sandwich panel to walls and ceiling, with the panel support steel, coving, corner angles, sealing and fixings",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "SLIDING COLD ROOM DOOR — clear opening 2000 x 2500 mm, with heated frame, track, rollers, bottom guides, gasket and internal safety release",
+      "unit": "No.",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "INSTALLATION WORKMANSHIP — erection, plumbing and alignment of the enclosure, all coving, sealing and finishing, and the mechanical and electrical installation carried out by us",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "CONDENSING UNIT — one (1) new BITZER (Germany) LH135/4JE-22Y-40P air-cooled condensing unit, 22 HP",
+      "unit": "No.",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "UNIT COOLER — one (1) new GÜNTNER (Germany) GACC RX 050.2-2SN-JNA7E, with its fans, heaters and tray",
+      "unit": "No.",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "REFRIGERATION PIPEWORK AND ACCESSORIES — new copper circuits with Armaflex insulation, brazed joints, supports, expansion valves, filter driers, sight glasses and solenoid valves",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "ELECTRIC DEFROST AND HEATED DRAIN LINES — the defrost installation and the heated, insulated condensate drains installed by us",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "CONTROL PANEL — digital temperature controller and display, isolator, contactors, overloads, fuses and safeties",
+      "unit": "No.",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "LIGHTING, HEATERS AND ELECTRICAL WORKS — internal vapour-proof LED lighting, door frame heater, and the complete power and control wiring from the control panel onward",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "RE-COMMISSIONING OF YOUR TWO EXISTING DORIN 15 HP UNITS — OUR RE-COMMISSIONING WORK ONLY: the connections, settings and testing we carried out. THE UNITS THEMSELVES ARE NOT WARRANTED — see note 2",
+      "unit": "Nos.",
+      "qty": 2,
+      "result": "Workmanship"
+    }
+  ],
+  "notes": [
+    "WHAT THIS CERTIFICATE PROMISES. The New Doha Kitchen Equipment Services W.L.L. warrants that the works and equipment listed above are free from defects in material and workmanship, and undertakes to repair or, at our option, replace any item that proves defective within the warranty period, at our cost, including labour, parts and attendance at your site. Items 1 to 3 and 6 to 9 are warranted for twelve (12) months from the date of HANDOVER, 05 December 2026. Items 4 and 5 are warranted for twelve (12) months from the date of COMMISSIONING. Both periods end on 04 December 2027.",
+    "YOUR TWO EXISTING DORIN 15 HP CONDENSING UNITS ARE NOT WARRANTED BY US. They are your own plant, re-used and re-commissioned under this contract. We stand behind our re-commissioning work — the connections, the settings and the testing — for twelve months. We do not and cannot warrant the units themselves: their age, condition, service history, capacity, performance or continued operation remain yours. If one fails, we shall attend, report and quote; the repair is not a warranty claim.",
+    "THE FLOOR IS NOT PART OF THIS CONTRACT AND IS NOT COVERED. No floor panel, insulated floor build-up, under-floor ventilation or under-floor heating was supplied, and the room stands on your existing slab. On 1,512 cbm at –18 °C to –22 °C, frost heave beneath an uninsulated and unventilated slab is a known long-term risk. ANY MOVEMENT, CRACKING, HEAVE OR CONSEQUENTIAL DAMAGE ARISING FROM THE SLAB IS EXPRESSLY OUTSIDE THIS WARRANTY, including damage to panels, door alignment or pipework caused by it. We remain ready to survey the slab and quote a remedy.",
+    "WHAT ELSE IS NOT COVERED. Damage from misuse, abuse or impact, including forklift, pallet and trolley damage to panels, door or drains; overloading of the room or blocking of the evaporator airflow; power surge, voltage outside the equipment's rated range, phase failure or interruption of supply; water ingress, flooding or washing down with a pressure hose; unauthorised modification, repair or interference by anyone other than ourselves or a person we authorise in writing; operation outside the design condition of –18 °C to –22 °C; the absence of routine maintenance; consumable and wear items including lamps, fuses and gaskets damaged by impact; refrigerant lost other than through a defect in our work; and corrosion from chemicals, cleaning agents or stored product.",
+    "CONDITIONS ON WHICH THIS WARRANTY IS GIVEN. The room is to be operated within its design condition; condenser coils kept clean and clear of obstruction; evaporator airflow not blocked by stacked goods; the sliding door kept in proper adjustment and not forced; the defrost cycle allowed to complete rather than interrupted; and routine servicing carried out at least twice in the year, by us or by a competent refrigeration contractor, with the records kept.",
+    "HOW TO MAKE A CLAIM. Telephone 7706 0676 or write to farhan@dctsqatar.com, quoting this certificate number WC/TNDK/002/2026 and describing the fault. On a freezer failure where the stored product is at risk we attend as a priority. Please report any fault promptly: damage caused by continuing to operate equipment after a fault is known is not covered. This certificate is issued in respect of our contract QUT/DCTS/SQ144/2026 and our handover report HO/TNDK/004/2026."
+  ]
+}

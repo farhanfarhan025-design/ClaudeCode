@@ -1,0 +1,77 @@
+{
+  "type": "receipt",
+  "number": "RCT-332/2026",
+  "date": "10-12-2026",
+  "ref": "INV-331/2026",
+  "meta_labels": [
+    "RECEIPT NO",
+    "DATE",
+    "AGAINST INVOICE"
+  ],
+  "currency": "QAR",
+  "filename": "Receipt_RCT-332-2026_Globalex_Jamsheer_PartAdvance_50000",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "RECEIVED FROM",
+    "name": "Globalex for Trading",
+    "fields": [
+      "C.R. 238286  |  Doha, State of Qatar",
+      {
+        "label": "Kind attention",
+        "value": "Mr. Jamsheer"
+      },
+      {
+        "label": "Project",
+        "value": "TWO (2) FREEZER ROOMS, each 10.50 x 5.60 x 3.00 m (176.40 cbm each), –18 °C to –22 °C"
+      },
+      {
+        "label": "Our quotation",
+        "value": "QUT/DCTS/SQ160/2026 of 23-11-2026 — accepted, stamped and signed by you on 25-11-2026"
+      },
+      {
+        "label": "Contract Value",
+        "value": "QAR 110,000.00 — as amended in manuscript on the accepted quotation from QAR 115,000.00"
+      },
+      {
+        "label": "Payment terms",
+        "value": "50% advance with the order / 30% on delivery of panels at site / 20% on completion and handover"
+      },
+      {
+        "label": "Status",
+        "value": "PART OF THE 50% ADVANCE — QAR 5,000.00 of this instalment remains"
+      },
+      {
+        "label": "Balance After This Receipt",
+        "value": "QAR 60,000.00 of the contract, of which QAR 5,000.00 falls due now"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "Part payment of the 50% advance received against INV-331/2026 dated 10-12-2026 — supply, fabrication, installation, testing and commissioning of two (2) freezer rooms, each 10.50 x 5.60 x 3.00 m at –18 °C to –22 °C, under our quotation QUT/DCTS/SQ160/2026 as accepted on 25-11-2026",
+      "unit": "Job",
+      "qty": 1,
+      "rate": 50000.0
+    }
+  ],
+  "grand_total_label": "TOTAL RECEIVED",
+  "instrument": {
+    "type": "transfer",
+    "payment_mode": "Bank transfer (Commercial Bank)",
+    "reference": "Reference number 101226A8057  |  MT103 :20:101226A8057, value date 10-12-2026, PROCESSED",
+    "drawer": "GLOBALEX FOR TRADING — debit a/c QA11 CBQA 0000 0040 1056 8200 32001",
+    "credited_to": "The New Doha Kitchen Equipment Services W.L.L. — QA06 CBQA 0000 0000 4010 7777 3900 1"
+  },
+  "notes": [
+    "ACCOUNT POSITION. Contract value QAR 110,000.00, as amended in manuscript on the quotation you accepted, stamped and signed on 25-11-2026. Payable 50% advance QAR 55,000.00, 30% on delivery of panels at site QAR 33,000.00 and 20% on completion and handover QAR 22,000.00. RECEIVED BY THIS RECEIPT QAR 50,000.00. BALANCE OF THE ADVANCE QAR 5,000.00, and total balance on the contract QAR 60,000.00.",
+    "Received with thanks. Your transfer is confirmed processed on 10-12-2026 under reference 101226A8057 and the funds are credited to our account; no realisation is pending on it.",
+    "KINDLY COMPLETE THE ADVANCE WITH THE REMAINING QAR 5,000.00. The 50% advance under the accepted terms is QAR 55,000.00 and QAR 50,000.00 has been received. Material delivery runs 7 to 10 days FROM THE APPROVED ADVANCE, so completing it now keeps the programme on one date rather than two. Our invoice INV-331/2026 accompanies this receipt and shows the position.",
+    "WHAT FOLLOWS. On the completed advance we place the panel and machine orders and confirm the delivery date to you in writing. The 30% of QAR 33,000.00 falls due on delivery of the panels at site, and the final 20% of QAR 22,000.00 on completion and handover after testing and commissioning.",
+    "This receipt is issued against INV-331/2026 and is subject to the terms of our quotation QUT/DCTS/SQ160/2026 as accepted by you on 25-11-2026."
+  ]
+}

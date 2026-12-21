@@ -1,0 +1,110 @@
+{
+  "type": "warranty",
+  "number": "WC/TNDK/003/2026",
+  "date": "05-12-2026",
+  "ref": "12 months — 05-12-2026 to 04-12-2027",
+  "currency": "QAR",
+  "filename": "WarrantyCertificate_WC-TNDK-003-2026_DayToDay_Chiller_and_FreezerRooms",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "ISSUED TO",
+    "name": "M/s. Day to Day Hypermarket",
+    "fields": [
+      "Doha, State of Qatar",
+      {
+        "label": "Installation",
+        "value": "One (1) chiller room 0 °C to +8 °C and one (1) freezer room –18 °C to –22 °C, each 3.00 x 3.00 x 2.40 m internal"
+      },
+      {
+        "label": "Our contract",
+        "value": "QUT/DCTS/SQ145/2026 dated 30-10-2026 — approved 12-11-2026"
+      },
+      {
+        "label": "Handed over",
+        "value": "05 December 2026 — handover report HO/TNDK/005/2026"
+      },
+      {
+        "label": "Warranty period",
+        "value": "TWELVE (12) MONTHS — 05 December 2026 to 04 December 2027, both dates inclusive"
+      },
+      {
+        "label": "To make a claim",
+        "value": "Tel 7706 0676  |  farhan@dctsqatar.com — quote this certificate number"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "COLD ROOM PANELS, BOTH ROOMS — 100 mm PUF sandwich panel to walls, ceiling and floor, 46.80 sqm to each room, with coving, corner angles, sealing and fixings",
+      "unit": "Rooms",
+      "qty": 2,
+      "result": "12 months"
+    },
+    {
+      "description": "INSULATED FLOORS, BOTH ROOMS — 100 mm PUF floor panel with 18 mm marine plywood and 1.5 mm MS chequered plate finish, 9.00 sqm to each room",
+      "unit": "Rooms",
+      "qty": 2,
+      "result": "12 months"
+    },
+    {
+      "description": "COLD ROOM DOORS — two (2) hinged doors 900 x 1900 mm with heated frames, gaskets, hinges, handles with lock and internal safety releases",
+      "unit": "Nos.",
+      "qty": 2,
+      "result": "12 months"
+    },
+    {
+      "description": "INSTALLATION WORKMANSHIP — erection, plumbing and alignment of both rooms, all coving, sealing and finishing, and the mechanical and electrical installation carried out by us",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "CHILLER ROOM PLANT — one (1) 2 HP air-cooled condensing unit with its matching evaporating unit on R404A",
+      "unit": "Set",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "FREEZER ROOM PLANT — one (1) 2.5 HP air-cooled condensing unit with its matching evaporating unit on R404A, with the solenoid valve and the electric defrost",
+      "unit": "Set",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "REFRIGERATION PIPEWORK AND ACCESSORIES — copper circuits with Armaflex insulation, brazed joints and supports, expansion valves, filter driers and sight glasses to both rooms",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "DRAIN LINES — insulated condensate drains to both rooms, and the heated drain line with heating tape to the freezer room",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "12 months"
+    },
+    {
+      "description": "CONTROL PANELS — two (2) digital temperature controllers with display, isolators, contactors, overloads, fuses and safeties, one to each room",
+      "unit": "Nos.",
+      "qty": 2,
+      "result": "12 months"
+    },
+    {
+      "description": "LIGHTING, HEATERS AND ELECTRICAL WORKS — internal vapour-proof LED lighting with door switch and door frame heater to each room, and the complete power and control wiring from the control panels onward",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "12 months"
+    }
+  ],
+  "notes": [
+    "WHAT THIS CERTIFICATE PROMISES. The New Doha Kitchen Equipment Services W.L.L. warrants that the works and equipment listed above are free from defects in material and workmanship, and undertakes to repair or, at our option, replace any item that proves defective within the warranty period, at our cost, including labour, parts and attendance at your site. Items 1 to 4 and 7 to 10 are warranted for twelve (12) months from the date of HANDOVER, 05 December 2026. Items 5 and 6 are warranted for twelve (12) months from the date of COMMISSIONING. Both periods end on 04 December 2027.",
+    "THE INSULATED FLOORS ARE COVERED, AND THE CHEQUERED PLATE IS THE THING TO LOOK AFTER. Each room has a full insulated floor — 100 mm PUF floor panel, 18 mm marine plywood and a 1.5 mm MS chequered plate finish — and it is part of the insulated envelope. Impact damage to the chequered plate from forklifts, pallets or trolleys is NOT covered, and a punctured plate admits moisture to the panel beneath, which in time destroys its insulation value. Please protect it and report any puncture at once.",
+    "WHAT IS NOT COVERED. Damage from misuse, abuse or impact, including forklift, pallet and trolley damage to panels, doors or floor plate; overloading of either room or blocking of the evaporator airflow; power surge, voltage outside the equipment's rated range, phase failure or interruption of supply; water ingress, flooding or washing down with a pressure hose; unauthorised modification, repair or interference by anyone other than ourselves or a person we authorise in writing; operation of either room outside its design condition; the absence of routine maintenance; consumable and wear items including lamps, fuses and gaskets damaged by impact; refrigerant lost other than through a defect in our work; and corrosion from chemicals, cleaning agents or stored product.",
+    "CONDITIONS ON WHICH THIS WARRANTY IS GIVEN. Each room is to be operated within its own design condition — the chiller room at 0 °C to +8 °C and the freezer room at –18 °C to –22 °C, and neither is to be run as the other. Condenser coils are to be kept clean and clear of obstruction; evaporator airflow is not to be blocked by stacked goods; doors are to be kept closed and their gaskets clean and undamaged; defrost cycles are to be allowed to complete; and routine servicing is to be carried out at least twice in the year, by us or by a competent refrigeration contractor, with the records kept.",
+    "HOW TO MAKE A CLAIM. Telephone 7706 0676 or write to farhan@dctsqatar.com, quoting this certificate number WC/TNDK/003/2026, saying which room is affected and describing the fault. On a failure where stored product is at risk we attend as a priority. Please report any fault promptly: damage caused by continuing to operate equipment after a fault is known is not covered. This certificate is issued in respect of our contract QUT/DCTS/SQ145/2026 and our handover report HO/TNDK/005/2026."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "type": "receipt",
+  "number": "RCT-326/2026",
+  "date": "05-12-2026",
+  "ref": "CON/TNDK/SQ118/2026 Rev. 1 — stage 3",
+  "meta_labels": ["RECEIPT NO", "DATE", "AGAINST"],
+  "currency": "QAR",
+  "filename": "Receipt_RCT-326-2026_Bismi_Stage3_Cash10000",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "RECEIVED FROM",
+    "name": "Bismi Group International W.L.L.",
+    "fields": [
+      "C.R. 178652  |  Doha, State of Qatar  |  Attn: Mr. Nizar Pulikkalakath Abdulkareem, Manager",
+      {"label": "Project", "value": "Freezer room and preparation room with epoxy floor"},
+      {"label": "Our contract", "value": "CON/TNDK/SQ118/2026 Rev. 1 dated 17-10-2026 — QAR 110,000.00"},
+      {"label": "Status", "value": "STAGE 3 COMPLETED IN FULL — 10% on installation of the machine, before the epoxy"},
+      {"label": "Received to date", "value": "QAR 100,000.00 of QAR 110,000.00"},
+      {"label": "Balance After This Receipt", "value": "QAR 10,000.00 — the handover stage only"}
+    ]
+  },
+  "lines": [
+    {"description": "Payment received IN CASH against the contract — applied as to QAR 9,000.00 in completion of stage 3, being 10% on installation of the machine and before the epoxy floor is laid, and as to QAR 1,000.00 on account of stage 4", "unit": "Job", "qty": 1, "rate": 10000.00}
+  ],
+  "grand_total_label": "TOTAL RECEIVED",
+  "instrument": {
+    "type": "cash",
+    "payment_mode": "Cash",
+    "received_on": "05-12-2026",
+    "against": "CON/TNDK/SQ118/2026 Rev. 1 — stage 3, 10% on installation of the machine before the epoxy"
+  },
+  "notes": [
+    "ACCOUNT POSITION, AND HOW THIS PAYMENT IS APPLIED. Contract value QAR 110,000.00 under CON/TNDK/SQ118/2026 Rev. 1, payable 50% advance, 30% on completion of the panel work and before delivery of the machine, 10% on installation of the machine and before the epoxy, and 10% on handover. Received before this receipt QAR 90,000.00 under RCT-285, RCT-308 and RCT-324/2026 — the 50% advance and the 30% stage both complete, together with QAR 2,000.00 already on account of stage 3. BY THIS RECEIPT QAR 10,000.00, of which QAR 9,000.00 COMPLETES STAGE 3 OF QAR 11,000.00 IN FULL, and QAR 1,000.00 is held on account of stage 4. TOTAL RECEIVED QAR 100,000.00. BALANCE QAR 10,000.00, being the handover stage of QAR 11,000.00 less the QAR 1,000.00 now on account.",
+    "Received with thanks, in cash. Ninety-one per cent of the contract is now settled and every stage has been paid as it fell due, without a reminder from us. We record it because it is not the common experience and it is appreciated.",
+    "STAGE 3 IS A WORK GATE AS WELL AS A PAYMENT, AND THE EPOXY NOW FOLLOWS. Under clause 4 of our contract this instalment falls due on installation of the machine and BEFORE the epoxy floor is laid. With this payment received the epoxy proceeds. We shall confirm the date to you in writing and shall need the area cleared and free of traffic while the floor is laid and while it cures; an epoxy floor walked on before it has cured is a floor laid twice.",
+    "WHAT REMAINS. QAR 10,000.00 only, falling due on handover after testing, commissioning and the handing over of the works. On settlement of that sum the contract stands at QAR 110,000.00 received in full and the account between us closes. No further invoice will follow beyond the handover invoice.",
+    "This receipt is issued against our contract CON/TNDK/SQ118/2026 Rev. 1 and is subject to its terms and to those of our quotation QUT/DCTS/SQ118/2026 (Revised)."
+  ]
+}

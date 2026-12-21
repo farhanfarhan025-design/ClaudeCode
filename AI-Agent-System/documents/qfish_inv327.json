@@ -1,0 +1,78 @@
+{
+  "type": "invoice",
+  "badge": [
+    "FINAL",
+    "INVOICE"
+  ],
+  "number": "INV-327/2026",
+  "date": "05-12-2026",
+  "ref": "QUT/DCTS/SQ144/2026 — handover report HO/TNDK/004/2026 — replaces INV-321/2026",
+  "currency": "QAR",
+  "filename": "Invoice_INV-327-2026_QFish_Final_Consolidated_30000",
+  "payee_name": "The New Doha Kitchen Equipment Services W.L.L.",
+  "notes_new_page": true,
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "BILL TO",
+    "name": "M/s. Q Fish Trading",
+    "fields": [
+      "C.R. 134683  |  P.O. Box 14569, Doha, State of Qatar",
+      {
+        "label": "Project",
+        "value": "Freezer room enlargement to 18.00 x 14.00 x 6.00 m (1,512.00 cbm), –18 °C to –22 °C — complete and handed over 05-12-2026"
+      },
+      {
+        "label": "Our quotation",
+        "value": "QUT/DCTS/SQ144/2026 — approved and company-stamped 06-11-2026"
+      },
+      {
+        "label": "Contract Value",
+        "value": "QAR 150,000.00"
+      },
+      {
+        "label": "Payment terms",
+        "value": "50% advance / 30% after installation of the sandwich panel / 10% during the works / 10% final"
+      },
+      {
+        "label": "Stage",
+        "value": "FINAL — the 10% during the works AND the 10% on completion and handover, consolidated. REPLACES INV-321/2026, which is not to be paid separately"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "THIRD PAYMENT — 10% OF THE CONTRACT VALUE\nThird instalment against our approved quotation QUT/DCTS/SQ144/2026, falling due during the works. PREVIOUSLY INVOICED UNDER INV-321/2026 OF 22-11-2026, WHICH THIS INVOICE REPLACES — it is carried here so that one document covers the whole of the balance, and INV-321/2026 is NOT to be paid separately.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 15000.0
+    },
+    {
+      "description": "FINAL PAYMENT — 10% OF THE CONTRACT VALUE\nFourth and final instalment, falling due on completion and handover of the enlarged freezer room, 18.00 x 14.00 x 6.00 m (1,512.00 cbm) at –18 °C to –22 °C, handed over on 05-12-2026 under our handover report HO/TNDK/004/2026.\nThe completed works comprise 636.00 sqm of new 100 mm PUF sandwich panel — 384.00 sqm to the walls and 252.00 sqm to the ceiling — with panel support steel, coving, angles, sealing and fasteners; the new sliding cold room door 2000 x 2500 mm with heated frame, track, rollers, guides and internal safety release; the new BITZER (Germany) LH135/4JE-22Y-40P condensing unit of 22 HP with its Güntner (Germany) GACC RX 050.2-2SN-JNA7E unit cooler; the re-commissioning of your two existing Dorin 15 HP units; copper pipework with Armaflex insulation, electric defrost and heated insulated drain lines; the control panel with all safeties; internal lighting and complete electrical works; and pressure testing, evacuation, charging, testing, commissioning and handover.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 15000.0
+    }
+  ],
+  "grand_total_label": "TOTAL AMOUNT NOW DUE",
+  "bank": {
+    "Bank": "The Commercial Bank (P.S.Q.C.), Grand Hamad Branch – 4010",
+    "Account Name": "The New Doha Kitchen Equipment Services W.L.L.",
+    "Account Number": "4010-777739-001",
+    "IBAN": "QA06 CBQA 0000 0000 4010 7777 3900 1",
+    "SWIFT / BIC": "CBQAQAQA",
+    "Currency": "Qatari Riyal (QAR)"
+  },
+  "notes": [
+    "PLEASE READ THIS NOTE FIRST — THIS INVOICE REPLACES INV-321/2026 AND IS NOT ADDITIONAL TO IT. Our invoice INV-321/2026 of 22-11-2026 for QAR 15,000.00, being the third instalment, is carried into this document as item 1 so that ONE INVOICE COVERS THE WHOLE OF THE REMAINING BALANCE. Kindly cancel or cross-reference INV-321/2026 in your books and enter this invoice in its place. THE TOTAL PAYABLE IS QAR 30,000.00 AND NOT QAR 45,000.00.",
+    "ACCOUNT POSITION, AND THIS IS THE LAST INVOICE ON THIS CONTRACT. Contract value QAR 150,000.00, payable in four stages as agreed between us. Received QAR 120,000.00 with thanks — the 50% advance of QAR 75,000.00 completed on 17-11-2026 across six transfers under RCT-302, 303, 304, 306 and 309/2026, and the 30% second instalment of QAR 45,000.00 on 20-11-2026 under RCT-317/2026. THIS INVOICE: the remaining two instalments of 10% each, QAR 30,000.00 in all. On settlement the contract stands at QAR 150,000.00 received in full and the account between us closes. No further invoice will follow.",
+    "WITH OUR THANKS. Eight transfers have been made on this contract and not one reminder has been sent by us. You settled the second instalment before our invoice for it had even reached you. We record it because it is not the common experience and it is appreciated.",
+    "THE FLOOR REMAINS OUTSIDE THIS CONTRACT. No floor panel, insulated floor build-up, under-floor ventilation or under-floor heating is included, and the room stands on your existing slab. On 1,512 cbm at –18 °C to –22 °C, frost heave beneath an uninsulated and unventilated slab is a real long-term risk and is expressly outside our warranty. We remain ready to survey the slab and quote an insulated floor or an under-floor ventilation system, and we should still be grateful for your written instruction either way.",
+    "THE TWO EXISTING DORIN 15 HP UNITS CARRY NO WARRANTY FROM US. They are your own equipment, re-used and re-commissioned under this contract. We warrant our re-commissioning work but not the units themselves.",
+    "Payment due on presentation of this invoice. Payment may be made by cheque or bank transfer to the account shown above; cheques to be crossed \"A/C Payee Only\" and drawn strictly in favour of the account name given, which is THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., with no word between Equipment and Services. Kindly quote INV-327/2026 as the reference — NOT INV-321/2026. This invoice is issued against our quotation QUT/DCTS/SQ144/2026 and our handover report HO/TNDK/004/2026 and is subject to their terms."
+  ]
+}

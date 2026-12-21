@@ -1,0 +1,77 @@
+{
+  "type": "invoice",
+  "badge": [
+    "ADVANCE",
+    "INVOICE"
+  ],
+  "number": "INV-333/2026",
+  "date": "13-12-2026",
+  "ref": "Your L.P.O. PROC-203/09.12.2026",
+  "currency": "QAR",
+  "filename": "Invoice_INV-333-2026_Nexom_ChillerRoom_75pctAdvance",
+  "payee_name": "The New Doha Kitchen Equipment Services W.L.L.",
+  "notes_new_page": true,
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "BILL TO",
+    "name": "Nexom Trading and Contracting W.L.L.",
+    "fields": [
+      "Level 14, Commercial Bank Plaza, West Bay, Doha, State of Qatar",
+      "Building No. 28, Zone 24, Street 840  |  P.O. Box 55962  |  Tel: 5007 1177 / 6604 3098",
+      {
+        "label": "Kind attention",
+        "value": "Ms. Amal Binu, Business Development Manager"
+      },
+      {
+        "label": "Your order",
+        "value": "L.P.O. PROC-203/09.12.2026 dated 09-12-2026, received and accepted with thanks"
+      },
+      {
+        "label": "Our quotation",
+        "value": "QUT/DCTS/SQ084/2026 Rev. 5 dated 09-12-2026"
+      },
+      {
+        "label": "Project",
+        "value": "ONE (1) CHILLER ROOM, internal 3.00 (L) x 2.30 (W) x 2.40 (H) m, 16.56 cbm, 0 °C to +8 °C"
+      },
+      {
+        "label": "Order Value",
+        "value": "QAR 24,300.00 lump sum — agreed on both documents"
+      },
+      {
+        "label": "Stage",
+        "value": "First instalment — 75% advance with the confirmed L.P.O."
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "ADVANCE PAYMENT — 75% OF THE ORDER VALUE\nFirst instalment against your L.P.O. PROC-203/09.12.2026 placed on our quotation QUT/DCTS/SQ084/2026 Rev. 5, for the supply, fabrication, installation, testing and commissioning of ONE (1) CHILLER ROOM of internal size 3.00 x 2.30 x 2.40 m (16.56 cbm) operating at 0 °C to +8 °C, comprising:\n• 100 mm pre-insulated PUF sandwich panel to walls and ceiling, CFC-free core at 40 ± 2 kg/cbm, 0.5 mm pre-painted galvanised steel (PPGI) both faces in food-grade white, cam-lock jointed, with aluminium sanitary coving, corner angles and capping, food-grade silicone sealing, PU foam joint backing, stainless steel fasteners and a continuous vapour barrier at the panel-to-floor interface.\n• One (1) hinged cold room door, single leaf, 100 mm thick, clear opening 900 x 1900 mm, with heated anti-condensation frame, three heavy-duty self-closing hinges, safety latch handle with internal anti-trap release, key lock and food-grade magnetic silicone double gasket.\n• One (1) clear flexible PVC strip curtain over the same opening — 200 mm wide x 2 mm thick strips at 50% overlap on a hook-on aluminium rail.\n• Split-type refrigeration, one (1) set: TECUMSEH (France) condensing unit with matching TECUMSEH (France) ceiling-suspended evaporator, 1.5 HP at +46 °C design ambient, on R404A, with copper interconnecting piping, Armaflex insulation, electric defrost with timer and termination thermostat, and an insulated drain line with heating tape.\n• Digital control panel in an IP54 metallic enclosure with Eliwell / Dixell / Carel controller, overload and phase-failure relays, HP/LP cut-outs, MCB, contactors and emergency stop; vapour-proof internal LED light; door frame heater; and all electrical works from the control panel onward.\n• Site survey, pressure testing, vacuum, gas charging, testing and commissioning, transportation, mobilisation, lifting at site, and handover with operation training and as-built documentation.\nOrder value QAR 24,300.00 — this invoice covers the 75% advance.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 18225.0
+    }
+  ],
+  "grand_total_label": "AMOUNT NOW DUE",
+  "bank": {
+    "Bank": "The Commercial Bank (P.S.Q.C.), Grand Hamad Branch – 4010",
+    "Account Name": "The New Doha Kitchen Equipment Services W.L.L.",
+    "Account Number": "4010-777739-001",
+    "IBAN": "QA06 CBQA 0000 0000 4010 7777 3900 1",
+    "SWIFT / BIC": "CBQAQAQA",
+    "Currency": "Qatari Riyal (QAR)"
+  },
+  "notes": [
+    "PAYMENT SCHEDULE, AS QUOTED AND AS ORDERED. 75% advance with the confirmed L.P.O. QAR 18,225.00 — this invoice; 20% on delivery of materials at site QAR 4,860.00; and 5% after successful testing, commissioning and handover QAR 1,215.00. Order value QAR 24,300.00, Qatari Riyals Twenty-Four Thousand Three Hundred only, which is the figure on both your L.P.O. and our quotation.",
+    "THE PROGRAMME RUNS FROM THE APPROVED ADVANCE, NOT FROM THE ORDER DATE. Material delivery is 4 to 6 days from the L.P.O. AND the approved advance; site mobilisation within 3 working days of material arrival; installation 7 to 10 working days on a civil-ready site; and testing and commissioning 1 to 2 working days thereafter — approximately 18 to 22 days in all, subject to site readiness. We shall confirm the material delivery date to you in writing once this instalment is received.",
+    "ROOM SIZE IS CONFIRMED AS AN INTERNAL DIMENSION, AND WE SHALL SET THE ROOM OUT TO IT. Your L.P.O. and the bill of quantities in our quotation both describe 3.00 x 2.30 x 2.40 m as the INTERNAL size, giving 16.56 cbm, and that is what we shall build. The project-description table on page 2 of our quotation labels the same figures as external dimensions and the panel quantity of 32.34 sqm was calculated on that reading; setting out to the internal size needs approximately 35.4 sqm. THE DIFFERENCE IS OURS, NOT YOURS — this is a lump-sum order at QAR 24,300.00 and the price does not change. We record it so there is no question later about which dimension governs. Our site survey before fabrication will confirm the final setting-out with you in writing.",
+    "BY OTHERS, AS OUR QUOTATION PROVIDES. Civil works, foundation, levelling and any structural support; the power supply and main cable run from the MDB to our control panel; removal, modification or restoration of any existing finishes or false ceiling; drain piping beyond 3 m from the evaporator drain outlet; backup power, UPS, generator or stabiliser; CCTV, BMS or IoT integration; municipality or authority fees; lifting equipment or cranes where access requires more than standard manual handling; and working at heights above 3 m. NO INSULATED FLOOR IS INCLUDED — the room is erected on your existing finished floor.",
+    "WARRANTY: twelve (12) months from the date of handover on the panels, door and our workmanship; twelve (12) months from commissioning on the compressor (manufacturer's warranty), the evaporator and condenser coils, and the electrical components and controls. Excluded: damage from misuse, power surge, improper voltage, water ingress, unauthorised modification or absence of routine maintenance.",
+    "Payment due on presentation of this invoice. Payment may be made by cheque or bank transfer to the account shown above; cheques to be drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., with no word between Equipment and Services. Kindly quote INV-333/2026 and your L.P.O. PROC-203/09.12.2026 as the reference. This invoice is issued against that L.P.O. and our quotation QUT/DCTS/SQ084/2026 Rev. 5, and is subject to their terms."
+  ]
+}

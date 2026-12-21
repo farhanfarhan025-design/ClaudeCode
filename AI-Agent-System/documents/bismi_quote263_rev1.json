@@ -1,0 +1,82 @@
+{
+  "type": "quotation",
+  "badge": [
+    "REVISED",
+    "QUOTATION"
+  ],
+  "number": "QUT/DCTS/263/2026 Rev. 1",
+  "date": "14-12-2026",
+  "ref": "15 days from date of quotation",
+  "currency": "QAR",
+  "notes_new_page": true,
+  "filename": "Quotation_QUT-DCTS-263-2026-Rev1_Bismi_AddedSlidingDoor_CheckerPlate_LessTwoDoors",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "TO",
+    "name": "Bismi Group International W.L.L.",
+    "fields": [
+      "C.R. 178652  |  Doha, State of Qatar  |  Attn: Mr. Nizar Pulikkalakath Abdulkareem, Manager",
+      {
+        "label": "Subject",
+        "value": "ADDITIONAL WORKS — evaporator to the chiller room, a new 50 mm panel room, a sliding door and checker plate. SUPERSEDES QUT/DCTS/263/2026 of 01-12-2026"
+      },
+      {
+        "label": "Completion / Payment",
+        "value": "7 to 10 working days from receipt of the payment, subject to site readiness and note 5  |  100% in advance with the confirmed order"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "ITEM 1 — ADDITIONAL EVAPORATOR TO THE CHILLER ROOM, 9.50 x 5.00 x 3.00 m (142.50 cbm)\nSupply and installation of one (1) additional evaporator / unit cooler selected for the duty of the room, with all refrigeration components, new copper lines brazed under dry nitrogen and Armaflex insulated, an insulated drain with trap and fall, a control panel box with digital controller and all safeties, and complete electrical wiring to the evaporator, defrost, door heater and light. Testing, gas charging, commissioning and handover.\nHINGED DOOR PREVIOUSLY IN THIS ITEM NOW OMITTED — see the deduction below and Item 3.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 7000.0
+    },
+    {
+      "description": "ITEM 2 — SUPPLY AND INSTALLATION OF 50 mm SANDWICH PANEL ROOM, 3.00 x 5.00 x 3.00 m (45.00 cbm)\nSupply and installation of 50 mm insulated sandwich panel to walls and ceiling — walls 48.00 sqm, ceiling 15.00 sqm, 63.00 sqm in all — erected, aligned and sealed, with all aluminium coving, corner angles, silicone, PU foam, rivets and fasteners.\nALUMINIUM DOOR PREVIOUSLY IN THIS ITEM NOW OMITTED — see the deduction below and note 3.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 5000.0
+    },
+    {
+      "description": "ITEM 3 — ADDITION: SLIDING COLD ROOM DOOR, 2000 x 2500 mm, TO THE MAIN CHILLER ROOM\nSupply and installation of one (1) sliding cold room door, clear opening 2000 x 2500 mm, to the main chiller room at Item 1 — insulated leaf matching the room panel, heated frame, top-hung track and rollers, bottom guide, handles, gasket and seals, including forming and sealing the new opening.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 7800.0
+    },
+    {
+      "description": "ITEM 4 — ADDITION: CHECKER PLATE WALL PROTECTION TO THE MAIN COLD ROOM\nSupply and installation of checker plate sheets to the internal walls of the main cold room at Item 1 as impact protection, with stainless steel fasteners, dressed edges and silicone sealing. Positions to be marked on site.",
+      "unit": "No.",
+      "qty": 5,
+      "rate": 380.0
+    }
+  ],
+  "adjustments": [
+    {
+      "label": "LESS: Hinged cold room door 900 x 1900 mm, omitted from Item 1",
+      "amount": -1850.0
+    },
+    {
+      "label": "LESS: Aluminium door 900 x 1900 mm, omitted from Item 2",
+      "amount": -1100.0
+    }
+  ],
+  "grand_total_label": "REVISED TOTAL",
+  "notes": [
+    "WHAT HAS CHANGED IN THIS REVISION, AND HOW THE NEW FIGURE IS BUILT. Our quotation of 01-12-2026 was QAR 12,000.00. ADDED: the sliding cold room door 2000 x 2500 mm at Item 3, QAR 7,800.00, and five (5) checker plate sheets at Item 4, QAR 380.00 each, QAR 1,900.00. DEDUCTED: the hinged cold room door 900 x 1900 mm that was inside Item 1, QAR 1,850.00, and the aluminium door 900 x 1900 mm that was inside Item 2, QAR 1,100.00. 12,000.00 plus 7,800.00 plus 1,900.00 less 1,850.00 less 1,100.00 = QAR 18,750.00. The rates for Items 1 and 2 are unchanged at QAR 7,000.00 and QAR 5,000.00; the two deductions are shown against the totals so that you can see exactly what has come out and at what value.",
+    "THESE ARE ADDITIONAL WORKS AND DO NOT FORM PART OF OUR EXISTING CONTRACT. This quotation is separate from and additional to contract CON/TNDK/SQ118/2026 Rev. 1 of 17-10-2026 for the freezer room, preparation room and epoxy floor. Nothing in this quotation varies that contract, its scope, its value of QAR 110,000.00 or its payment stages, and nothing in it is included in that price. The two accounts run separately.",
+    "PLEASE NOTE THAT THE NEW ROOM AT ITEM 2 NOW HAS NO DOOR. The aluminium door 900 x 1900 mm has been taken out of Item 2 at your instruction and the sliding door at Item 3 is fitted to the main chiller room, not to the new room. As this quotation stands, the new 3.00 x 5.00 x 3.00 m room is quoted as a panel enclosure with an open doorway and no door leaf, frame or hardware of any kind. KINDLY CONFIRM THAT THIS IS WHAT YOU INTEND. If a door is wanted there after all, tell us before you place the order and we shall add it back at the same QAR 1,100.00 rather than reprice it.",
+    "ITEM 1 STILL DEPENDS ON YOUR EXISTING CONDENSING UNIT HAVING SPARE CAPACITY, AND WE REPEAT THE WARNING FROM OUR FIRST QUOTATION. An additional evaporator added to an existing refrigeration system will only hold the room if the condensing unit serving it has duty to spare for the added load. A room of 9.50 x 5.00 x 3.00 m is 142.50 cbm. BEFORE WE ORDER THE EVAPORATOR we shall attend site to read the nameplate of your existing condensing unit, check its duty against the room and against the load already on it, and confirm to you in writing that the addition is within its capacity. SHOULD IT NOT BE, a larger or additional condensing unit will be required; that is NOT included in this price and would be quoted separately for your approval.",
+    "THE SLIDING DOOR IS MADE TO ORDER AND IT CUTS A NEW OPENING IN A ROOM THAT IS IN USE. A sliding door of 2000 x 2500 mm is manufactured against the order and is not a stock item; we shall confirm its delivery date to you in writing as soon as the order is placed, and the 7 to 10 working days for completion runs on the site works, not on that delivery. Forming the opening in the wall of a working chiller room means the room will be open for part of a day, so the room must be emptied of stored product, or its contents moved, on the day we cut. We shall agree that day with you in advance.",
+    "WHAT IS NOT INCLUDED. For Item 2, NO INSULATED FLOOR, floor panel or floor finish is included; the room is erected on your existing floor, and we shall be pleased to quote a floor separately. For both items: the main power supply and cabling from your distribution board to our control panel position; the floor drainage point; any additional or larger condensing unit as described in note 4; civil and builder's work of any kind, including plinths, screeds and floor levelling; and permits and approvals.",
+    "WHAT WE NEED FROM YOU. Access to the chiller room and to the position of the new room for the duration of the work; power and water available at site; the room emptied of stored product before we cut the opening or the panel or run the pipework; and the make, model and nameplate details of the existing condensing unit if you hold them, which will save us a visit.",
+    "WARRANTY: twelve (12) months from the date of handover on the sandwich panel, the sliding door, the checker plate, our workmanship and the new pipework and wiring, and twelve (12) months from the date of commissioning on the evaporator, the electrical components and the controls. Excludes your existing condensing unit and any other existing plant, which we do not supply and do not warrant, and excludes damage from misuse, power surge, improper voltage, water ingress, unauthorised modification, operation outside the design condition or the absence of routine maintenance.",
+    "PAYMENT: 100% in advance with your confirmed order. Payment may be made in cash, or by cheque or bank transfer; cheques to be crossed “A/C PAYEE ONLY” and drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L. — with NO word between Equipment and Services, as you have correctly done on every cheque to date, for which our thanks. Prices are quoted in Qatari Riyals and are valid for fifteen (15) days from the date of this quotation. THIS REVISION SUPERSEDES OUR QUOTATION QUT/DCTS/263/2026 OF 01-12-2026 IN FULL; please return this copy signed if it is in order. We thank you for your continued confidence in us."
+  ]
+}

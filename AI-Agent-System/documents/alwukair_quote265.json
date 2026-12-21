@@ -1,0 +1,46 @@
+{
+  "type": "quotation",
+  "badge": ["MAINTENANCE", "QUOTATION"],
+  "number": "QUT/DCTS/265/2026",
+  "date": "08-12-2026",
+  "ref": "15 days from date of quotation",
+  "meta_labels": ["QUOTATION NO", "DATE", "VALIDITY"],
+  "currency": "QAR",
+  "filename": "Quotation_QUT-DCTS-265-2026_AlWukairFreeZone_FreezerRoom_Service_DeIce_GasCharge",
+  "notes_new_page": true,
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "TO",
+    "name": "Al Wukair Free Zone",
+    "fields": [
+      "Al Wukair, State of Qatar",
+      {"label": "Subject", "value": "Service of the cold storage FREEZER ROOM — de-icing, complete check, water service and gas charging"},
+      {"label": "Work completion", "value": "01 day from the confirmed order, the room to be emptied and available to us"},
+      {"label": "Payment", "value": "100% in advance with the confirmed order"}
+    ]
+  },
+  "lines": [
+    {
+      "description": "SERVICE OF THE COLD STORAGE FREEZER ROOM — DE-ICING, COMPLETE CHECK, WATER SERVICE AND GAS CHARGING\n1. REMOVAL OF ICE — complete de-icing of the room: ice cleared from the evaporator coil, fan guards and fan blades, the drain pan and the drain line, and from the ceiling, walls, door frame, gasket and floor where it has formed. Ice broken out by hand and by controlled warming only; no sharp tool is used against a coil or a panel face. All ice and melt water cleared from the room and the room left dry.\n2. COMPLETE CHECKING OF THE COLD ROOM — panels, joints, coving and silicone inspected for damage and vapour leakage; door, gasket, hinges, closer, lock, heater and safety release checked and adjusted; internal lighting checked; evaporator fans, fan motors, defrost heaters, defrost termination and drain line heater tested; drain fall and trap checked; condensing unit, compressor, condenser coil and fan inspected; electrical connections checked and tightened; contactors, overloads, pressure cut-outs and controller settings inspected and verified against the design condition.\n3. COMPLETE WATER SERVICE — condenser and evaporator coils water-washed with coil cleaner and rinsed through; fan blades, guards and grilles cleaned; drain pan and drain line cleared and flushed; and the cabinet and the surrounding area left clean on completion.\n4. LEAK CHECK AND GAS FILLING — the accessible joints, brazed connections, valves, flare fittings, condenser, evaporator and interconnecting pipework leak tested with an electronic leak detector; the system then charged with refrigerant to the manufacturer's nameplate charge, the charge weighed in, and the superheat and sub-cooling measured and set against the running pressures and temperatures.\n5. TESTING, RUN-UP AND HANDOVER — the system run up and proved; suction and discharge pressures, superheat, compressor running current and room pull-down temperature measured and recorded; the defrost cycle observed through a full sequence; the safety cut-outs proved; and the room handed back pulling down to its set point.\n6. All labour, refrigerant for one (1) standard charge, coil cleaner and consumables, gauges, tools, and transportation to and from site are included.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 1700.00
+    }
+  ],
+  "grand_total_label": "TOTAL (LUMP SUM)",
+  "notes": [
+    "ICE HAS A CAUSE, AND REMOVING IT IS NOT THE SAME AS CURING IT. PLEASE READ THIS NOTE FIRST. Heavy ice in a freezer room is a symptom, not the fault itself. It is caused by warm moist air getting in or by the defrost not working — most often a worn or distorted door gasket, a door left open or not closing square, a failed door frame heater, a failed defrost heater or defrost termination, a blocked or frozen drain line, or a breach in the vapour seal of the panel. THIS QUOTATION CLEARS THE ICE AND FINDS THE CAUSE; IT DOES NOT INCLUDE CURING IT. We shall report in writing what we find and quote any repair for your approval. If the cause is not put right, the ice will return, and usually within weeks.",
+    "A LEAK MUST BE REPAIRED BEFORE THE SYSTEM CAN BE CHARGED. Gas charged into a leaking circuit is gas lost, and a freezer room that has needed topping up has usually lost it somewhere. Should the leak test find a leak, we shall report its location to you at once; THE REPAIR ITSELF IS NOT INCLUDED in the price above and will be quoted separately for your approval. The gas charge then follows the repair, not before it.",
+    "REFRIGERANT. The price includes the refrigerant required to bring ONE (1) refrigeration circuit of standard commercial size to its nameplate charge. Should the system prove to be of a materially larger capacity, should more than one circuit require charging, or should the plant run on a refrigerant of unusual cost, we shall advise you of the quantity and the cost in writing for your approval before charging.",
+    "THE COMPRESSOR. Whether the compressor is pumping correctly can only be established once the system is charged and run. Should our commissioning show that it is not pumping to duty — low discharge pressure, failure to pull the room down, worn valves or rings, or a seized or short-cycling machine — THE COMPRESSOR IS NOT COVERED BY THIS QUOTATION. A replacement compressor, with its labour, oil, additional filter drier and system flushing where contamination has occurred, will be charged extra, reported, quoted and carried out only on your written approval.",
+    "WHAT THIS QUOTATION DOES NOT COVER. Repair or replacement of any component — compressor, condenser, evaporator, expansion valve, filter drier, solenoid valve, fan motor, defrost or drain heater, contactor, thermostat or controller; the repair of any leak found during testing; the replacement of a door gasket, door heater, hinge or closer; compressor oil, should a top-up or change be found necessary; repair of panel, coving or vapour seal; and any electrical work beyond the checking and tightening of existing connections. Anything found necessary will be reported and quoted before it is done.",
+    "CONDITION OF THE EXISTING PLANT. The equipment is your own and its age, condition and service history are not known to us. This offer covers the work described above and does not warrant the capacity, performance or continued operation of the room or its plant as a whole.",
+    "WHAT WE NEED FROM YOU. THE ROOM IS TO BE EMPTIED OF STORED PRODUCT BEFORE WE START — a freezer room cannot be de-iced, washed and dried with goods in it, and we do not accept responsibility for product left in the room during the work. Power and water are to be available at site, and the room and the plant made accessible to us for the full day. The one (1) day runs from the confirmed order and a room that is ready, not from the date of the order alone.",
+    "WARRANTY: three (3) months from the date of handover on our workmanship. Excludes refrigerant loss through any leak outside the work described above, failure of any existing component, the return of ice where the underlying cause was reported and not repaired, moisture or contamination carried from elsewhere in the system, power surge, improper supply, and the absence of routine maintenance. PAYMENT: 100% in advance with the confirmed order; cheques to be crossed \"A/C PAYEE ONLY\" and drawn in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., with no word between Equipment and Services. Prices are in Qatari Riyals and valid for fifteen (15) days from the date of this quotation."
+  ]
+}

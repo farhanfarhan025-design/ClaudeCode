@@ -1,0 +1,61 @@
+{
+  "type": "lpo",
+  "number": "LPO-229/2026",
+  "date": "21-12-2026",
+  "ref": "Your quotation no. 211226 dated 21-12-2026",
+  "currency": "QAR",
+  "filename": "LPO-229-2026_Chilton_RimeDoors_FreezerEvaporators",
+  "notes_new_page": true,
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "VENDOR INFORMATION",
+    "name": "Chilton Trading",
+    "fields": [
+      "East Industrial Street, Ain Khalid, Doha, State of Qatar  |  Ref. 227448  |  accounts@chiltonqatar.com",
+      {
+        "label": "Material",
+        "value": "RIME hinged cold room doors and freezer-duty evaporators — TWO (2) Nos. of each"
+      },
+      {
+        "label": "Specification",
+        "value": "SUBJECT TO WRITTEN CONFIRMATION OF HANDING, FRAME AND DUTY BEFORE DESPATCH — SEE NOTES 3 AND 4"
+      },
+      {
+        "label": "Terms",
+        "value": "Your terms: 30 PDC upon delivery — see note 2, which asks you to put that in plain words"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "RIME HINGED COLD ROOM DOOR, 900 x 1900 mm, LHS, 3-SIDED FRAME\nTwo (2) Nos. as offered on your quotation no. 211226 of 21-12-2026, complete with frame, hinges, handle with lock and internal safety release, gasket and all standard hardware.\nHANDING, FRAME AND PANEL THICKNESS TO BE CONFIRMED IN WRITING BEFORE DESPATCH — SEE NOTE 3.",
+      "unit": "Nos.",
+      "qty": 2,
+      "rate": 7500.0
+    },
+    {
+      "description": "EVAPORATOR — MODEL RCE 340.4.7-50HZ-15Y, FREEZER DUTY, THREE (3) x 400 mm FANS\nTwo (2) Nos. as offered on your quotation no. 211226 of 21-12-2026, complete with their standard factory accessories, documentation and manufacturer's warranty.\nDUTY, REFRIGERANT, DEFROST AND ELECTRICAL SUPPLY TO BE CONFIRMED IN WRITING BEFORE DESPATCH — SEE NOTE 4.",
+      "unit": "Nos.",
+      "qty": 2,
+      "rate": 6950.0
+    }
+  ],
+  "discount": 699.4,
+  "grand_total_label": "TOTAL ORDER VALUE",
+  "notes": [
+    "Placed against your quotation no. 211226 dated 21-12-2026. Doors 2 Nos. at QAR 7,500.00 = QAR 15,000.00 less your 3.33% of QAR 499.50 = QAR 14,500.50. Evaporators 2 Nos. at QAR 6,950.00 = QAR 13,900.00 less your discount of QAR 199.90 = QAR 13,700.10. Gross QAR 28,900.00, total discount QAR 699.40, NET QAR 28,200.60, which agrees with your printed total. Your figures reconcile. Two points on the document itself: YOUR AMOUNT IN WORDS READS “TWENTY EIGHT THOUSAND TWO HUNDRED AND FIFTY NINE DIRHAM”, WHICH IS QAR 28,200.59 AND IS ONE DIRHAM SHORT OF YOUR OWN FIGURE OF 28,200.60 — kindly correct it on your invoice, because words govern figures; and the 1.44% shown on the second line is the rounding of 1.4381%, the discount actually applied being QAR 199.90. YOUR QUOTATION STATES NO VALIDITY PERIOD; kindly confirm the rates are held until delivery.",
+    "YOUR PAYMENT TERM READS “30 PDC UPON DELIVERY” AND WE WANT IT IN PLAIN WORDS BEFORE WE COMMIT TO IT. We read it as: on delivery of the goods we hand you one post-dated cheque for the full value, dated thirty (30) days from the date of delivery. KINDLY CONFIRM THAT READING IN WRITING, and confirm in the same reply the exact name the cheque is to be drawn in favour of. We note with thanks that you have offered credit terms rather than payment in advance, and we shall keep to them precisely.",
+    "THE DOORS — CONFIRM HANDING AND FRAME BEFORE DESPATCH, BECAUSE A WRONG-HANDED DOOR IS SCRAP TO US. Your line reads “90x190cm LHS 3 Frame”. Confirm in writing: (a) that 900 x 1900 mm is the CLEAR OPENING and not the overall frame size; (b) that LHS describes the hinge side as viewed from OUTSIDE the room, and state it in words so there is no doubt; (c) the leaf thickness and its insulation; (d) that the 3-sided frame is supplied with a heated anti-condensation frame suitable for freezer duty, or tell us plainly that it is not; and (e) that both doors are identical and both LHS. If either door should be right-handed, we must know before you despatch, not after.",
+    "THE EVAPORATORS — CONFIRM THE DUTY DATA BEFORE DESPATCH. For model RCE 340.4.7-50HZ-15Y, confirm in writing: the maker; the cooling capacity with the evaporating temperature and ambient at which it is rated, and that the rating is at a Doha design ambient of 46 °C, which is the ambient every one of our selections uses; the refrigerant; the defrost type, electric or otherwise, and its heater rating; the fan motor supply, 400V / 3 phase / 50 Hz or otherwise; and the fin spacing. These are freezer-duty units and fin spacing and defrost are what decide whether a coil blocks with ice in service.",
+    "NO SUBSTITUTION. Any change to the make, model, size, handing, leaf thickness, refrigerant, defrost arrangement, fan configuration or electrical supply requires our prior written approval BEFORE despatch. Goods supplied against a substitution we have not approved are liable to be returned at your cost and any sum paid refunded in full. If anything differs from what is confirmed under notes 3 and 4, STOP AND TELL US BEFORE DESPATCH.",
+    "DELIVERY, WHICH YOUR QUOTATION LEAVES BLANK. Your “Despatched through”, “Destination” and “Terms of Delivery” boxes are all empty. KINDLY CONFIRM IN WRITING: whether the price is delivered to our site or ex-works your premises; if delivered, that no transport, loading or handling charge will be added, since none is ordered and none will be accepted on your invoice; and the delivery date. Your payment term is tied to the date of delivery, so that date needs to be fixed in writing by both of us.",
+    "INSPECTION ON DELIVERY. We will inspect before accepting. We will check the model and serial numbers against your confirmation, the door handing and clear opening, the refrigerant and electrical supply, and that everything is new, unused, undamaged, in its original packing and complete with documentation and warranty papers. We may reject any item that is not. GOODS NOT INSPECTED ARE NOT ACCEPTED, and the post-dated cheque is handed over on acceptance, not on arrival.",
+    "WARRANTY. Your quotation states none. KINDLY CONFIRM IN WRITING the manufacturer's warranty period on both the doors and the evaporators, its start date — whether it runs from delivery or from commissioning — the claim procedure, and who handles it in Qatar. Please supply the warranty papers with the goods. Absent written terms before despatch we shall take it as twelve (12) months from commissioning.",
+    "PLEASE RAISE YOUR INVOICE IN THE NAME SHOWN ABOVE, IN FULL — THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., C.R. 199351 — quoting LPO-229/2026. Your quotation is made out to “THE NEW DOHA KITCHEN EQUIPMENT SERVICE”, which is not our registered name: it is SERVICES, in the plural, and it ends W.L.L. Kindly also tell us what “Barkath Al Awameer” on your quotation refers to, as it is not a name of ours. An invoice in any other name, or carrying any of our earlier order numbers, will be returned for correction and will delay your payment."
+  ]
+}

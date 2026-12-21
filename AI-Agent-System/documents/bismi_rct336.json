@@ -1,0 +1,82 @@
+{
+  "type": "receipt",
+  "number": "RCT-336/2026",
+  "date": "18-12-2026",
+  "ref": "INV-334/2026 and INV-335/2026",
+  "meta_labels": [
+    "RECEIPT NO",
+    "DATE",
+    "AGAINST INVOICES"
+  ],
+  "currency": "QAR",
+  "notes_new_page": true,
+  "filename": "Receipt_RCT-336-2026_Bismi_FinalSettlement_26950_PDC",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "RECEIVED FROM",
+    "name": "Bismi Group International W.L.L.",
+    "fields": [
+      "C.R. 178652  |  Doha, State of Qatar",
+      {
+        "label": "Attention",
+        "value": "Mr. Nizar Pulikkalakath Abdulkareem — Manager"
+      },
+      {
+        "label": "Covers",
+        "value": "BOTH ACCOUNTS — contract CON/TNDK/SQ118/2026 Rev. 1 and the additional works under QUT/DCTS/263/2026 Rev. 1"
+      },
+      {
+        "label": "Status",
+        "value": "BOTH ACCOUNTS SETTLED IN FULL. Nothing further is due from you on either, subject only to realisation of the cheque"
+      },
+      {
+        "label": "Please note",
+        "value": "THE CHEQUE IS DATED 20-12-2026 and cannot be presented before that date"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "Against INV-334/2026 of 14-12-2026 — FINAL BALANCE ON THE CONTRACT\nFourth and final instalment under Contract CON/TNDK/SQ118/2026 Revision 1 for the freezer room, epoxy floor coating and preparation room, completed and handed over on 14-12-2026 under Handover Report HO/TNDK/006/2026. SETTLED IN FULL BY THIS RECEIPT.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 10000.0
+    },
+    {
+      "description": "Against INV-335/2026 of 14-12-2026 — THE ADDITIONAL WORKS\nAdded evaporator to the chiller room, the new 50 mm sandwich panel room, the sliding cold room door 2000 x 2500 mm to the main chiller room and five (5) checker plate sheets, under quotation QUT/DCTS/263/2026 Rev. 1, completed and handed over on 14-12-2026. Invoiced at QAR 18,750.00 and settled at QAR 16,950.00 after the agreed deduction shown below.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 18750.0
+    }
+  ],
+  "adjustments": [
+    {
+      "label": "LESS: Agreed deduction on INV-335/2026, by agreement with Mr. Nizar",
+      "amount": -1800.0
+    }
+  ],
+  "grand_total_label": "TOTAL RECEIVED",
+  "instrument": {
+    "type": "cheque",
+    "payment_mode": "Cheque QAR 26,950.00 — POST-DATED, see note 2",
+    "cheque_no": "00000264 (634-001/037)",
+    "cheque_date": "20-12-2026 — POST-DATED; not presentable before that date",
+    "bank": "Qatar National Bank (Q.P.S.C.), Doha, Qatar",
+    "drawer": "BISMI GROUP INTERNATIONAL — drawn on a/c 0250057166001",
+    "crossing": "Crossed A/C PAYEE ONLY"
+  },
+  "notes": [
+    "THE BISMI ACCOUNT IS NOW SETTLED IN FULL, ON BOTH ORDERS, AND NOTHING FURTHER IS DUE FROM YOU. CONTRACT CON/TNDK/SQ118/2026 Rev. 1: value QAR 110,000.00, received QAR 100,000.00 under receipts RCT-285, RCT-308, RCT-324 and RCT-326, and the final QAR 10,000.00 by this receipt — QAR 110,000.00 IN FULL. ADDITIONAL WORKS under QUT/DCTS/263/2026 Rev. 1: invoiced QAR 18,750.00, less the agreed deduction of QAR 1,800.00, settled at QAR 16,950.00 by this receipt — NIL OUTSTANDING. Both are closed and no further invoice will be raised on either.",
+    "THIS CHEQUE IS POST-DATED AND WE RECORD THAT PLAINLY. Your cheque no. 00000264 is dated 20-12-2026, two days after the date of this receipt. It cannot be presented before that date and we shall not attempt to. This receipt is issued on the cheque being handed to us, SUBJECT TO ITS REALISATION ON OR AFTER 20-12-2026. Should it not be honoured, this receipt stands withdrawn and the sums shown above fall due again.",
+    "THE AGREED DEDUCTION OF QAR 1,800.00. The additional works were invoiced at QAR 18,750.00 under INV-335/2026. A deduction of QAR 1,800.00 has been agreed and is shown on the face of this receipt, bringing that invoice to QAR 16,950.00. We record it here so that it appears in both sets of books as an agreed reduction of price and not as an unpaid balance, a short payment or a disputed amount. NOTHING REMAINS OUTSTANDING ON INV-335/2026.",
+    "THE CHEQUE IS CORRECTLY DRAWN AND WE THANK YOU FOR IT. It is made payable to THE NEW DOHA KITCHEN EQUIPMENT SERVICES, with no word between Equipment and Services, which is the name on our bank account; it is crossed A/C PAYEE ONLY; and the amount in words agrees with the amount in figures. That is now the fourth cheque from you drawn exactly as asked — 00000221, 00000255, 00000257 and 00000264 — and it saves us both the trouble a wrongly drawn cheque causes at the bank.",
+    "WHAT YOU HOLD FROM US. Handover Report HO/TNDK/006/2026 of 14-12-2026, recording both orders; and Warranty Certificate WC/TNDK/004/2026, running twelve (12) months from 14-12-2026 to 13-12-2027 and covering both orders. Please keep the warranty certificate with your records; it is the document to quote if you need to call us. Your existing condensing unit, which now carries the added evaporator, is your own plant and is not covered by it.",
+    "A WORD ON MAINTENANCE, NOW THAT THE WHOLE INSTALLATION IS YOURS. Two evaporators now run on the site and one of them is carried by your own condensing unit. Servicing at least twice a year — condenser cleaning, gas and oil check, electrical tightening, defrost and safety testing, door and gasket adjustment — protects both the plant and the warranty, since absence of routine maintenance is excluded from it. We shall be pleased to quote an annual maintenance contract whenever you wish.",
+    "It has been a pleasure to work with you on this project, from the contract of 17-10-2026 through to handover on 14-12-2026, settled stage by stage without a single dispute. We thank you for your confidence and we look forward to serving you again."
+  ]
+}

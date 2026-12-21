@@ -1,0 +1,72 @@
+{
+  "type": "invoice",
+  "badge": [
+    "FINAL",
+    "INVOICE"
+  ],
+  "number": "INV-328/2026",
+  "date": "05-12-2026",
+  "ref": "QUT/DCTS/SQ145/2026 — handover report HO/TNDK/005/2026",
+  "currency": "QAR",
+  "filename": "Invoice_INV-328-2026_DayToDay_Final_20pct_Handover",
+  "payee_name": "The New Doha Kitchen Equipment Services W.L.L.",
+  "notes_new_page": true,
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "BILL TO",
+    "name": "M/s. Day to Day Hypermarket",
+    "fields": [
+      "Doha, State of Qatar",
+      {
+        "label": "Project",
+        "value": "One (1) chiller room and one (1) freezer room, each 3.00 x 3.00 x 2.40 m — complete and handed over 05-12-2026"
+      },
+      {
+        "label": "Our quotation",
+        "value": "QUT/DCTS/SQ145/2026 dated 30-10-2026 — approved 12-11-2026"
+      },
+      {
+        "label": "Contract Value",
+        "value": "QAR 52,000.00 (sub-total 61,250.00 less special discount 9,250.00)"
+      },
+      {
+        "label": "Payment terms",
+        "value": "50% advance / 30% on the panel stage / 20% at handover"
+      },
+      {
+        "label": "Stage",
+        "value": "FINAL — 20% at handover"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "FINAL PAYMENT — 20% OF THE CONTRACT VALUE\nThird and final instalment against our approved quotation QUT/DCTS/SQ145/2026 for the supply, installation, testing and commissioning of one (1) chiller room and one (1) freezer room, each 3.00 x 3.00 x 2.40 m internal, now complete and handed over.\nThe completed works comprise, to BOTH rooms: 100 mm PUF sandwich panel to walls, ceiling and floor, 46.80 sqm each, with coving, angles, sealing and fasteners; the insulated floor system of 100 mm PUF floor panel with 18 mm marine plywood and 1.5 mm MS chequered plate, 9.00 sqm each; two (2) hinged cold room doors 900 x 1900 mm with heated frames, gaskets and hardware; one (1) 2 HP condensing unit with matching evaporating unit on R404A to the chiller room and one (1) 2.5 HP condensing unit with matching evaporating unit to the freezer room, the latter with solenoid valve, electric defrost and heated insulated drain; copper pipework with Armaflex insulation, expansion valves, filter driers, sight glasses and drains; digital control panels with all safeties; internal LED lighting and door frame heaters; complete electrical works; and testing, commissioning, transportation, lifting at site and handover with operation training.\nContract value QAR 52,000.00 — this invoice covers the final instalment of 20%.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 10400.0
+    }
+  ],
+  "grand_total_label": "AMOUNT NOW DUE",
+  "bank": {
+    "Bank": "The Commercial Bank (P.S.Q.C.), Grand Hamad Branch – 4010",
+    "Account Name": "The New Doha Kitchen Equipment Services W.L.L.",
+    "Account Number": "4010-777739-001",
+    "IBAN": "QA06 CBQA 0000 0000 4010 7777 3900 1",
+    "SWIFT / BIC": "CBQAQAQA",
+    "Currency": "Qatari Riyal (QAR)"
+  },
+  "notes": [
+    "ACCOUNT POSITION, AND THIS IS THE LAST INVOICE ON THIS CONTRACT. Contract value QAR 52,000.00. Received QAR 26,000.00 with thanks, being the 50% advance paid in cash on 14-11-2026 against INV-305/2026 and receipted under RCT-307/2026. OUTSTANDING: QAR 15,600.00 under INV-325/2026, being the 30% panel stage, and QAR 10,400.00 under this final invoice — QAR 26,000.00 IN ALL. On settlement of both the contract stands at QAR 52,000.00 received in full and the account between us closes. No further invoice will follow.",
+    "BOTH ROOMS ARE HANDED OVER AND THE WARRANTY NOW RUNS. Our handover report HO/TNDK/005/2026 accompanies this invoice and lists every item installed, tested and checked on both rooms, together with the pressure, evacuation, charging, pull-down and safety test results — the chiller room proved to hold 0 °C to +8 °C and the freezer room –18 °C to –22 °C, each through a full defrost sequence. Our warranty certificate WC/TNDK/003/2026 gives twelve (12) months from 05-12-2026 on both rooms, their insulated floors, both doors, both machines and our workmanship.",
+    "BOTH ROOMS HAVE A FULL INSULATED FLOOR, AND IT IS WORTH PROTECTING. Each floor is a 100 mm PUF panel with 18 mm marine plywood and a 1.5 mm MS chequered plate finish. The chequered plate is the only thing between a forklift wheel and the insulation beneath it; impact damage to it is not covered by the warranty, and a punctured plate admits moisture to the panel below. Please report any puncture at once.",
+    "A WORD ON THE TWO ROOMS. They are built to different duties and must be run to them: the chiller room at 0 °C to +8 °C and the freezer room at –18 °C to –22 °C. Running the chiller room down to freezer temperatures will not harm the panel but will shorten the life of a 2 HP machine selected for chilled duty, and it falls outside the warranty.",
+    "Payment due on presentation of this invoice. Payment may be made in cash, or by cheque or bank transfer to the account shown above; cheques to be crossed \"A/C Payee Only\" and drawn strictly in favour of the account name given, which is THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., with no word between Equipment and Services. Where payment is made in cash, kindly obtain our numbered receipt at the time. Kindly quote INV-328/2026 as the reference.",
+    "This invoice is issued against our approved quotation QUT/DCTS/SQ145/2026 and our handover report HO/TNDK/005/2026 and is subject to their terms. With our thanks for the order and for the opportunity to work with you."
+  ]
+}

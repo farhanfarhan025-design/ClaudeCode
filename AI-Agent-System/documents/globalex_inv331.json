@@ -1,0 +1,77 @@
+{
+  "type": "invoice",
+  "badge": [
+    "ADVANCE",
+    "INVOICE"
+  ],
+  "number": "INV-331/2026",
+  "date": "10-12-2026",
+  "ref": "QUT/DCTS/SQ160/2026 — accepted 25-11-2026",
+  "currency": "QAR",
+  "filename": "Invoice_INV-331-2026_Globalex_Jamsheer_TwoFreezerRooms_50pctAdvance",
+  "payee_name": "The New Doha Kitchen Equipment Services W.L.L.",
+  "notes_new_page": true,
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "BILL TO",
+    "name": "Globalex for Trading",
+    "fields": [
+      "C.R. 238286  |  Doha, State of Qatar",
+      {
+        "label": "Kind attention",
+        "value": "Mr. Jamsheer"
+      },
+      {
+        "label": "Project",
+        "value": "TWO (2) FREEZER ROOMS, each 10.50 x 5.60 x 3.00 m (176.40 cbm each), –18 °C to –22 °C"
+      },
+      {
+        "label": "Our quotation",
+        "value": "QUT/DCTS/SQ160/2026 of 23-11-2026 — accepted, stamped and signed by you on 25-11-2026"
+      },
+      {
+        "label": "Contract Value",
+        "value": "QAR 110,000.00 — as amended in manuscript on the accepted quotation from QAR 115,000.00"
+      },
+      {
+        "label": "Payment terms",
+        "value": "50% advance with the order / 30% on delivery of panels at site / 20% on completion and handover"
+      },
+      {
+        "label": "Stage",
+        "value": "First instalment — 50% advance with the order"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "ADVANCE PAYMENT — 50% OF THE CONTRACT VALUE\nFirst instalment against our quotation QUT/DCTS/SQ160/2026 as accepted by you on 25-11-2026, for the supply, fabrication, installation, testing and commissioning of TWO (2) FREEZER ROOMS, each 10.50 x 5.60 x 3.00 m (176.40 cbm) at –18 °C to –22 °C, comprising per room:\n• 100 mm pre-insulated PUF sandwich panel to walls and ceiling, 0.5 mm PPGI both faces — 155.40 sqm per room (walls 96.60 + ceiling 58.80), 310.80 sqm in total, with aluminium coving, corner angles, silicone sealing, panel support steel, fasteners and full vapour sealing.\n• One (1) sliding cold room door, clear opening 2000 x 2500 mm, 100 mm thick, with heated anti-condensation frame, top-hung track and rollers, bottom guide and internal safety release.\n• One (1) DORIN (Italy) AU2-H1001CS air-cooled condensing unit, 10 HP, 11.5 kW at –25 °C evaporating / +45 °C ambient, on an outdoor steel base, with one (1) GUNAY (Turkey) GNE 345.8C ceiling-suspended unit cooler with electric defrost, on R404A.\n• Copper piping, Armaflex insulation, thermostatic expansion and solenoid valves, filter drier, sight glass, electric defrost and insulated drain line with heating tape.\n• Digital control panel with temperature controller, defrost timer and all safeties; vapour-proof LED lighting; door frame heater; and complete electrical works from the control panel onward.\n• Testing, commissioning, transportation, mobilisation, lifting at site and handover with operation training.\nContract value QAR 110,000.00 — this invoice covers the 50% advance.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 55000.0
+    }
+  ],
+  "grand_total_label": "AMOUNT NOW DUE",
+  "bank": {
+    "Bank": "The Commercial Bank (P.S.Q.C.), Grand Hamad Branch – 4010",
+    "Account Name": "The New Doha Kitchen Equipment Services W.L.L.",
+    "Account Number": "4010-777739-001",
+    "IBAN": "QA06 CBQA 0000 0000 4010 7777 3900 1",
+    "SWIFT / BIC": "CBQAQAQA",
+    "Currency": "Qatari Riyal (QAR)"
+  },
+  "notes": [
+    "THE CONTRACT VALUE IS QAR 110,000.00, AS AMENDED ON THE ACCEPTED QUOTATION. Our quotation QUT/DCTS/SQ160/2026 of 23-11-2026 was priced at QAR 115,000.00. On the copy accepted, stamped and signed by you on 25-11-2026 the grand total was struck through and amended in manuscript to QAR 110,000.00 — One Hundred and Ten Thousand Riyals only — and initialled. WE ACCEPT THAT AMENDMENT and this invoice and all that follow are raised on a contract value of QAR 110,000.00.",
+    "PAYMENT SCHEDULE, AS ACCEPTED. 50% advance with the order QAR 55,000.00; 30% on delivery of the panels at site QAR 33,000.00; and 20% on completion and handover QAR 22,000.00. These are the terms printed on the quotation you accepted and signed, and they are the terms on which we proceed.",
+    "WE ACKNOWLEDGE QAR 50,000.00 RECEIVED ON 10-12-2026 WITH THANKS, AND QAR 5,000.00 REMAINS ON THIS INSTALMENT. Your bank transfer reference 101226A8057 of 10-12-2026 for QAR 50,000.00 has been received and is receipted under RCT-332/2026, which accompanies this invoice. The 50% advance is QAR 55,000.00, so a balance of QAR 5,000.00 falls due on this invoice. Kindly arrange it so that the advance is complete and the programme runs from a single date.",
+    "THE PROGRAMME RUNS FROM THE COMPLETED ADVANCE. Material delivery is 7 to 10 days from the order and the approved advance; site mobilisation within 3 working days of material arrival; installation 20 to 25 working days on a civil-ready site; and testing and commissioning 2 to 3 working days thereafter — 30 to 40 days in all, subject to site readiness. We shall confirm the panel delivery date to you in writing.",
+    "BY OTHERS, AS YOUR ACCEPTED QUOTATION PROVIDES. Civil, masonry and floor works; the power supply up to our control panel; floor drain points; lifting beyond normal site access; and statutory approvals. NO INSULATED FLOOR IS INCLUDED — both rooms are erected on your existing finished floor. On rooms of 176.40 cbm each held at –18 °C to –22 °C, we shall be pleased to quote an insulated floor or under-floor ventilation separately should you want it.",
+    "WARRANTY: twelve (12) months from the date of handover against manufacturing defects on the panels, doors and our workmanship; the compressor as per the manufacturer's warranty; and twelve (12) months from commissioning on the coils, electrical components and controls. Consumables, misuse, power faults and refrigerant top-up after commissioning are excluded.",
+    "Payment due on presentation of this invoice. Payment may be made by cheque or bank transfer to the account shown above; cheques to be drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., with no word between Equipment and Services. Kindly quote INV-331/2026 as the reference. This invoice is issued against our quotation QUT/DCTS/SQ160/2026 as accepted by you on 25-11-2026 and is subject to its terms."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "type": "lpo",
+  "number": "LPO-228/2026",
+  "date": "21-12-2026",
+  "ref": "QT-1161226 dated 21-12-2026",
+  "currency": "QAR",
+  "filename": "LPO-228-2026_AlMamoura_DorinCondensingUnits_2nos",
+  "notes_new_page": true,
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "VENDOR INFORMATION",
+    "name": "Al Mamoura Refrigeration",
+    "fields": [
+      "Doha, State of Qatar  |  Tel: 4432 0858  |  Mob: 5595 2801  |  Fax: 4432 0855  |  www.almamouraref.com",
+      {
+        "label": "Attention",
+        "value": "Mr. Edison Solomon — Sales Engineer  |  Mob: 5569 7269  |  Edison@almamouraref.com"
+      },
+      {
+        "label": "Material",
+        "value": "DORIN (Italy) air-cooled condensing unit, model AU2 H1003CC — TWO (2) Nos."
+      },
+      {
+        "label": "Model",
+        "value": "AU2 H1003CC AS QUOTED — SUBJECT TO WRITTEN CONFIRMATION OF MODEL AND DUTY, SEE NOTE 2"
+      },
+      {
+        "label": "Terms",
+        "value": "100% advance with the order, per your terms  |  EXW Doha — WE COLLECT  |  Ex-stock, see note 4"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "DORIN (ITALY) AIR-COOLED CONDENSING UNIT — MODEL AU2 H1003CC\nTwo (2) Nos., complete units as offered on your quotation QT-1161226 of 21-12-2026, supplied with their standard factory accessories, documentation and manufacturer's warranty.\nMODEL, DUTY AND REFRIGERANT ARE TO BE CONFIRMED IN WRITING BEFORE ANY ADVANCE IS RELEASED — SEE NOTE 2.",
+      "unit": "Nos.",
+      "qty": 2,
+      "rate": 16800.0
+    }
+  ],
+  "discount": 1000.0,
+  "grand_total_label": "TOTAL ORDER VALUE",
+  "notes": [
+    "Placed against your quotation QT-1161226 dated 21-12-2026 — two (2) units at QAR 16,800.00 each, sub-total QAR 33,600.00, less your discount of QAR 1,000.00, NET QAR 32,600.00. Your arithmetic has been checked and it reconciles exactly. YOUR VALIDITY IS SEVEN (7) DAYS and we are placing this order within it. Please acknowledge this order in writing by return, signed and stamped. We note that your quotation carries an unsigned signature line and no amount in words; kindly put both on your acknowledgement and on your invoice.",
+    "BEFORE ANY ADVANCE IS RELEASED, CONFIRM THE MODEL AND ITS DUTY IN WRITING. Your quotation offers the DORIN AU2 H1003CC. We require, by return: (a) the full and exact model designation of what you will supply, confirming it is the AU2 H1003CC and not a near neighbour in the range; (b) the DORIN selection printout for that unit, stating its cooling capacity, the evaporating temperature and the ambient at which it is rated, and the refrigerant; (c) confirmation that the rating is at a Doha design ambient of 46 °C, which is the ambient every one of our selections uses — a unit rated at 45 °C is being read one degree below the condition it will actually work in, and one degree at the top of the envelope is exactly where a marginal machine stops holding the room; and (d) the motor supply, 400V / 3 phase / 50 Hz. WE SHALL CONFIRM THE DUTY POINT WE REQUIRE IN WRITING WITHIN ONE (1) WORKING DAY OF THIS ORDER. NO ADVANCE IS RELEASED UNTIL YOUR SELECTION DATA AND OUR DUTY POINT AGREE, AND THE TIME TAKEN IS NOT A DELAY OF OUR MAKING.",
+    "YOUR TERM IS 100% IN ADVANCE WITH THE ORDER, AND WE ACCEPT IT ON THREE CONDITIONS. (a) The advance is released only against your written acknowledgement of this order, confirming the model and duty under note 2 and the allocation under note 4. (b) It buys the two units described here and nothing else; it is not an advance on account against any other order. (c) Should the units prove not to meet the duty we confirm under note 2, or should they not be available, the advance is returnable in full on demand.",
+    "“EX-STOCK, STRICTLY SUBJECT TO PRIOR SALE” — SO CONFIRM THE UNITS ARE ALLOCATED TO US. Your availability line reserves the right to sell the stock to someone else. We are paying 100% in advance, which does not sit easily beside that. ON YOUR ACKNOWLEDGEMENT, CONFIRM THAT TWO (2) UNITS ARE PHYSICALLY IN STOCK AND ALLOCATED TO THIS ORDER, and give us their serial numbers if they are known. If the stock is gone, tell us before you take our money, not after.",
+    "NO SUBSTITUTION. Any change to the model, the compressor, the refrigerant, the motor supply, the configuration or the manufacturer requires our prior written approval BEFORE despatch. Goods supplied against a substitution we have not approved are liable to be returned at your cost and the sum paid refunded in full. If anything differs from what is confirmed under note 2, STOP AND TELL US BEFORE DESPATCH.",
+    "INSPECTION ON COLLECTION. We will inspect before we take the units away. We will check the nameplate model and serial number against your acknowledgement, the refrigerant, the motor supply, and that the units are new, unused, undamaged, in their original packing and complete with their documentation and warranty papers. We may reject any unit that is not. GOODS NOT INSPECTED ARE NOT ACCEPTED.",
+    "WARRANTY. Your quotation states none. KINDLY CONFIRM IN WRITING the manufacturer's warranty period on these units and its start date — whether it runs from supply or from commissioning — together with the procedure for a claim and who handles it in Qatar. Please supply the warranty certificate and the manufacturer's documentation with the goods. We shall take it as twelve (12) months from commissioning unless you tell us otherwise in writing before despatch.",
+    "COLLECTION. Delivery is EX-WORKS and WE COLLECT; no delivery, transport, loading, handling or mobilisation charge of any kind is ordered and none will be accepted on your invoice. Kindly give us the readiness date in writing as soon as the advance is received and the order is acknowledged.",
+    "PLEASE RAISE YOUR INVOICE IN THE NAME SHOWN ABOVE — The New Doha Kitchen Equipment Services W.L.L., C.R. 199351 — quoting LPO-228/2026. YOUR QUOTATION WAS ADDRESSED TO DOHA COOLING TRADING & SOLUTIONS W.L.L., WHICH IS AN ASSOCIATED BUT SEPARATE COMPANY. THIS ORDER IS PLACED BY THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L. AND YOUR INVOICE MUST BE IN THAT NAME. An invoice made out to Doha Cooling, or to any other name, will be returned for correction and will delay your payment."
+  ]
+}

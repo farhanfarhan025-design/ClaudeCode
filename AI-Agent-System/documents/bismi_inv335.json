@@ -1,0 +1,102 @@
+{
+  "type": "invoice",
+  "badge": [
+    "FINAL",
+    "INVOICE"
+  ],
+  "number": "INV-335/2026",
+  "date": "14-12-2026",
+  "ref": "QUT/DCTS/263/2026 Rev. 1",
+  "currency": "QAR",
+  "notes_new_page": true,
+  "filename": "Invoice_INV-335-2026_Bismi_AdditionalWorks_Final_18750",
+  "payee_name": "The New Doha Kitchen Equipment Services W.L.L.",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "BILL TO",
+    "name": "Bismi Group International W.L.L.",
+    "fields": [
+      "C.R. 178652  |  Doha, State of Qatar",
+      {
+        "label": "Attention",
+        "value": "Mr. Nizar Pulikkalakath Abdulkareem — Manager"
+      },
+      {
+        "label": "Subject",
+        "value": "ADDITIONAL WORKS — evaporator to the chiller room, a new 50 mm panel room, a sliding door and checker plate"
+      },
+      {
+        "label": "Our quotation",
+        "value": "QUT/DCTS/263/2026 Rev. 1 of 14-12-2026, which supersedes the version of 01-12-2026"
+      },
+      {
+        "label": "Stage",
+        "value": "FINAL — THE ADDITIONAL WORKS ARE COMPLETE AND WERE HANDED OVER ON 14-12-2026"
+      },
+      {
+        "label": "Status",
+        "value": "SEPARATE ACCOUNT from contract CON/TNDK/SQ118/2026 Rev. 1 and from our invoice INV-334/2026"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "ITEM 1 — ADDITIONAL EVAPORATOR TO THE CHILLER ROOM, 9.50 x 5.00 x 3.00 m (142.50 cbm)\nOne (1) additional evaporator / unit cooler for the duty of the room, with all refrigeration components, new copper lines brazed under dry nitrogen and Armaflex insulated, insulated drain with trap and fall, control panel box with digital controller and all safeties, and complete electrical wiring. Testing, gas charging, commissioning and handover. NO HINGED DOOR — deducted below.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 7000.0
+    },
+    {
+      "description": "ITEM 2 — 50 mm SANDWICH PANEL ROOM, 3.00 x 5.00 x 3.00 m (45.00 cbm)\n50 mm insulated sandwich panel to walls and ceiling — walls 48.00 sqm, ceiling 15.00 sqm, 63.00 sqm in all — erected, aligned and sealed, with all aluminium coving, corner angles, silicone, PU foam, rivets and fasteners. NO ALUMINIUM DOOR — deducted below, see note 3.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 5000.0
+    },
+    {
+      "description": "ITEM 3 — SLIDING COLD ROOM DOOR, 2000 x 2500 mm, TO THE MAIN CHILLER ROOM\nOne (1) sliding cold room door, clear opening 2000 x 2500 mm, with insulated leaf matching the room panel, heated frame, top-hung track and rollers, bottom guide, handles, gasket and seals, including forming and sealing the new opening.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 7800.0
+    },
+    {
+      "description": "ITEM 4 — CHECKER PLATE WALL PROTECTION TO THE MAIN COLD ROOM\nChecker plate sheets to the internal walls of the main cold room as impact protection, with stainless steel fasteners, dressed edges and silicone sealing. Positions to be marked on site.",
+      "unit": "No.",
+      "qty": 5,
+      "rate": 380.0
+    }
+  ],
+  "adjustments": [
+    {
+      "label": "LESS: Hinged cold room door 900 x 1900 mm, omitted from Item 1",
+      "amount": -1850.0
+    },
+    {
+      "label": "LESS: Aluminium door 900 x 1900 mm, omitted from Item 2",
+      "amount": -1100.0
+    }
+  ],
+  "grand_total_label": "AMOUNT NOW DUE",
+  "bank": {
+    "Bank": "The Commercial Bank (P.S.Q.C.), Grand Hamad Branch – 4010",
+    "Account Name": "The New Doha Kitchen Equipment Services W.L.L.",
+    "Account Number": "4010-777739-001",
+    "IBAN": "QA06 CBQA 0000 0000 4010 7777 3900 1",
+    "SWIFT / BIC": "CBQAQAQA",
+    "Currency": "Qatari Riyal (QAR)"
+  },
+  "notes": [
+    "THE ADDITIONAL WORKS ARE COMPLETE AND WERE HANDED OVER TO YOU ON 14-12-2026, together with the contract works. Everything in the schedule above has been installed, tested and commissioned and is recorded in our Handover Report HO/TNDK/006/2026, which accompanies this invoice. THIS IS A FINAL INVOICE FOR WORK DONE, NOT AN ADVANCE. Nothing further will be raised against these works.",
+    "HOW THE FIGURE IS BUILT, AND WHAT CAME OUT. Our quotation of 01-12-2026 was QAR 12,000.00. ADDED: the sliding cold room door at QAR 7,800.00 and five (5) checker plate sheets at QAR 380.00 each, QAR 1,900.00. DEDUCTED: the hinged cold room door that was inside Item 1, QAR 1,850.00, and the aluminium door that was inside Item 2, QAR 1,100.00. 12,000.00 plus 7,800.00 plus 1,900.00 less 1,850.00 less 1,100.00 = QAR 18,750.00. The deductions are shown against the totals above so that you can see exactly what has been taken out and at what value.",
+    "THIS IS A SEPARATE ORDER AND DOES NOT TOUCH YOUR CONTRACT. These works are additional to and separate from Contract CON/TNDK/SQ118/2026 Rev. 1 for the freezer room, preparation room and epoxy floor. Nothing here is included in that contract's value of QAR 110,000.00. Our final invoice on the contract, INV-334/2026 for QAR 10,000.00, is enclosed separately. KINDLY PAY THE TWO INVOICES AS TWO SEPARATE AMOUNTS against their own invoice numbers, so that neither account is confused with the other.",
+    "THE NEW ROOM AT ITEM 2 HAS BEEN BUILT WITH NO DOOR, AT YOUR INSTRUCTION, AND WE RECORD IT HERE SO THERE IS NO QUESTION LATER. The aluminium door was deducted from Item 2 at QAR 1,100.00 and the sliding door at Item 3 was fitted to the main chiller room, not to the new room. The new 3.00 x 5.00 x 3.00 m room therefore stands as a panel enclosure with an open doorway and no leaf, frame or hardware of any kind. This is as quoted and as instructed. Should you want a door fitted there later, we shall be pleased to quote it as a separate order.",
+    "ITEM 1 — THE ADDED EVAPORATOR IS COMMISSIONED AND THE ROOM IS HOLDING. The additional evaporator has been connected to your existing condensing unit, pressure tested, evacuated, charged, commissioned and run, and the room has been pulled down to and is holding its temperature. We warrant our evaporator, pipework, wiring, controls and workmanship as set out in Warranty Certificate WC/TNDK/004/2026. YOUR EXISTING CONDENSING UNIT REMAINS YOUR OWN PLANT: we did not supply it, we do not warrant it, and its continued capacity to carry the added load over time is not within our warranty.",
+    "WARRANTY. These additional works are covered by Warranty Certificate WC/TNDK/004/2026, which accompanies this invoice and runs for twelve (12) months from 14-12-2026 to 13-12-2027 — the same certificate now covers both the contract works and these additional works, scheduled separately on its face.",
+    "NOT INCLUDED, AS QUOTED. For Item 2, no insulated floor, floor panel or floor finish; the room stands on your existing floor. For both items: the main power supply and cabling from your distribution board to our control panel position; the floor drainage point; any additional or larger condensing unit; civil and builder's work of any kind; and permits and approvals.",
+    "Payment due on presentation of this invoice. Payment may be made in cash, or by cheque or bank transfer to the account shown above; cheques to be crossed “A/C PAYEE ONLY” and drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L. — with NO word between Equipment and Services. Kindly quote INV-335/2026. This invoice is raised against our quotation QUT/DCTS/263/2026 Rev. 1 of 14-12-2026 and is subject to its terms."
+  ]
+}
