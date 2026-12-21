@@ -6554,3 +6554,54 @@ contract, 64,975 came in as CASH with no deposit slip on our side.** Four receip
 client's hands. On TNDK's side there is nothing showing that money reached a bank. The job is now
 closed, handed over and paid, which means this is the last moment it will be easy to reconstruct.
 **It is the oldest open item on this client and it is now the only one.**
+
+---
+
+### OL-178 — A Dorin model that does not match what was sold, on a 100% advance to a vendor we have never used
+**Owner:** Farhan · **Raised:** 2026-12-21 · **Value:** QAR 32,600 · **DECIDE BEFORE THE ADVANCE MOVES**
+
+**LPO-228/2026** placed on **Al Mamoura Refrigeration**, a vendor new to these records, against
+their quotation **QT-1161226** of 21-12-2026: **two (2) DORIN (Italy) AU2 H1003CC** air-cooled
+condensing units at 16,800 each, less 1,000, **32,600.00**. Their arithmetic reconciles exactly.
+
+**1. THE MODEL DOES NOT MATCH WHAT WAS SOLD, AND THE QUANTITY SAYS IT MIGHT HAVE TO.**
+
+Quotation **QUT/DCTS/SQ160/2026**, which Globalex accepted, stamped and signed on 25-11-2026 for
+**110,000**, sells **DORIN (Italy) AU2-H1001CS, 10 HP, 11.5 kW at –25 °C / +45 °C**, one set per
+room for **two** freezer rooms. This quotation is for **two** units of **AU2 H1003CC**. The count
+matches exactly and no other live job in the order book needs two Dorin units.
+
+**Farhan was asked directly whether this is the Globalex machine and whether the model change is
+intended. He did not answer.** So nothing has been assumed. The LPO orders exactly what Al Mamoura
+quoted and **holds the model and the duty open**: note 2 requires, before any advance, the exact
+model designation, the Dorin selection printout with capacity, evaporating temperature, ambient and
+refrigerant, confirmation of the rating **at 46 °C** rather than 45 °C, and the motor supply — and
+states that we will confirm our required duty point in writing within one working day.
+
+**WHY THIS ONE MATTERS MORE THAN THE USUAL SPEC QUERY.** On Gozl (OL-120, OL-151) TNDK sold two
+BITZER 2EES-3Y with GUNAY GNE 240.8B2 and installed RIME units with BITZER 2FES-3Y and GUNAY
+GYE 235-6B, and **never told the client**. It had to be disclosed afterwards in a handover note
+asking for written acceptance. **If H1003CC is going into the Globalex rooms in place of the
+H1001CS that Globalex signed for, say so to them in writing BEFORE it ships** — not at handover.
+The contract is 110,000 and 50,000 of it is already received.
+
+**2. 100% IN ADVANCE, EX-STOCK “STRICTLY SUBJECT TO PRIOR SALE”, AND A VENDOR WITH NO HISTORY.**
+Those three together are the commercial risk. Their own availability line reserves the right to
+sell the stock to somebody else while holding our money. Note 4 therefore requires written
+confirmation that **two units are physically in stock and allocated to this order**, with serial
+numbers if known, before the advance moves, and note 3 makes the advance returnable in full on
+demand if the units do not meet the confirmed duty or are not available.
+
+**3. They state no warranty at all.** Note 7 demands the period, its start date, the claim
+procedure and who handles it in Qatar, and says that absent written terms before despatch we take
+it as twelve (12) months from commissioning.
+
+**4. The quotation is addressed to the wrong company.** Al Mamoura wrote to **Doha Cooling Trading
+& Solutions W.L.L.**, attn. Mr. Joby. Farhan confirmed TNDK places the order, so the LPO states
+plainly that the invoice must be in **The New Doha Kitchen Equipment Services W.L.L., C.R. 199351**
+and that one made out to Doha Cooling will be returned for correction. Worth watching — an invoice
+in the wrong entity's name is how an inter-company tangle starts, and there is already a Doha
+Cooling / TNDK payment statement running.
+
+**THE ONE THING TO DO FIRST: answer the model question.** Everything else on this order waits
+behind it.
