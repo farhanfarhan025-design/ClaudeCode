@@ -6846,3 +6846,48 @@ September.
 invoice series against the receipt series once, end to end, and listing every invoice with no
 receipt and no receivables row. That is a half-hour job and it is the only way to know whether this
 is one slip or a pattern.
+
+---
+
+### OL-184 — Nexom's advance cut from 75% to 50%: INV-333 withdrawn, and 6,075 less cash before the spend
+**Owner:** Farhan · **Raised:** 2026-12-22 · **Value:** QAR 6,075 of working capital · **DECIDED, BUT THE CASH SHAPE CHANGED**
+
+Nexom asked to pay **50%** rather than the **75%** their signed order carries. **INV-341/2026** for
+**12,150.00** is issued and **INV-333/2026 for 18,225.00 is withdrawn in full.** Nothing had been
+received against it, so the withdrawal is clean.
+
+**THE REPLACEMENT IS GUARDED THE SAME WAY AS GOZL INV-322 AND Q FISH INV-327.** The party block, a
+"PLEASE READ THIS NOTE FIRST" note and the payment reference line all say that INV-333 is withdrawn,
+that it must be destroyed or marked cancelled, and that **the two must never both be taken into
+their accounts** — they are the same instalment at a different percentage, not two amounts. The
+register says **count INV-341 or INV-333, never both.**
+
+**THE SCHEDULE WAS RESTATED 50 / 45 / 5, AND WHERE THE 25% WENT MATTERS.**
+
+| | QAR |
+|---|---|
+| 50% advance with the order — INV-341 | 12,150.00 |
+| 45% on delivery of materials at site | 10,935.00 |
+| 5% after testing, commissioning and handover | 1,215.00 |
+| **Order value, unchanged** | **24,300.00** |
+
+The 25% taken out of the advance was added to the **materials** stage, not to the final stage.
+That is deliberate: materials delivery is the point at which the panel, the door and the machine
+have already been bought and paid for by us, so the money arrives when the cash has gone out. Had
+it gone to the back end the retention would have quadrupled to 30% and the job would have financed
+itself out of TNDK's pocket. **The 5% retention is untouched.**
+
+Nexom have not confirmed the revised split in writing. Note 3 asks them to, and says that paying
+the invoice will be taken as agreement — which is the practical way to get it settled without a
+second exchange.
+
+**THE REAL EFFECT IS ON CASH, AND IT IS WORTH SEEING PLAINLY.** TNDK now receives **6,075 less**
+before any material is bought, against exactly the same committed spend: **LPO-226 to JMB for the
+panel at 3,180**, already placed and on their 50/50 terms, plus the TECUMSEH condensing unit and
+evaporator still to be ordered. On a 24,300 job that is a quarter of the order value moved from
+before the spend to after it.
+
+**It is not dangerous at this size** — and keeping a customer who is placing orders is worth more
+than 6,075 of timing. But **the programme note is now doing real work**: material delivery runs 4
+to 6 days from the approved advance, so the job does not start, and nothing is bought, until the
+12,150 is in. Do not order the Tecumseh machine on the strength of the order alone.

@@ -39,10 +39,10 @@ ROWS = [
      "are 50/30/20, not the 75/20/5 on the long-form quotation. Advance is 55,000; 50,000 received 10-12 by "
      "transfer 101226A8057 (processed), so 5,000 of the advance is still due on INV-331. LPO-225 is this job’s "
      "panel and buys 0.30 mm facing against the 0.5 mm PPGI sold — see OL-175."),
-    ("M/s. Nexom Trading and Contracting", "Chiller room 3.00 x 2.30 x 2.40 m internal", 24300, 0, 18225, 6075,
-     "WON 09-12 on L.P.O. PROC-203/09.12.2026 \u2014 the LPO reconciles exactly to SQ084 Rev. 5, no amendments. "
-     "INV-333 raised 13-12 for the 75% advance of 18,225. Nothing received yet; the programme does not start "
-     "until it is. Then 4,860 on delivery of materials and 1,215 at handover."),
+    ("M/s. Nexom Trading and Contracting", "Chiller room 3.00 x 2.30 x 2.40 m internal", 24300, 0, 12150, 12150,
+     "INV-333 at 75% (18,225) WITHDRAWN 22-12, nothing received against it, replaced by INV-341 at 50% "
+     "(12,150) at Nexom's request. Count one or the other, never both. Revised schedule 50/45/5: the 25% "
+     "came out of the advance and went to the MATERIALS stage, not the final 5%. 6,075 less up front."),
     ("M/s. Dana Hypermarket", "Service call \u2014 electrical rectification + isolator", 450, 0, 450, 0,
      "INV-340 of 22-12, due on presentation. SAME DATE as INV-339 but a separate job; each invoice names "
      "the other and says both are payable. Isolator supplied and included. See OL-182."),
