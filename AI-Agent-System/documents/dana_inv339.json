@@ -1,0 +1,59 @@
+{
+  "type": "invoice",
+  "badge": [
+    "SERVICE",
+    "INVOICE"
+  ],
+  "number": "INV-339/2026",
+  "date": "22-12-2026",
+  "ref": "Service call — cold room refrigeration",
+  "currency": "QAR",
+  "notes_new_page": false,
+  "filename": "Invoice_INV-339-2026_DanaHypermarket_LeakTest_Vacuum_GasCharge_1250",
+  "payee_name": "The New Doha Kitchen Equipment Services W.L.L.",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "BILL TO",
+    "name": "M/s. Dana Hypermarket",
+    "fields": [
+      "Al Kheesa, Doha, State of Qatar",
+      {
+        "label": "Subject",
+        "value": "SERVICE CALL — leak testing, evacuation (vacuum), refrigerant gas charging and system service"
+      },
+      {
+        "label": "Status",
+        "value": "WORK COMPLETED. Payment due on presentation of this invoice"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "SERVICE CALL — COLD ROOM REFRIGERATION SYSTEM\nAttendance at your premises and carrying out the following, complete:\n• LEAK TESTING — pressure testing of the refrigeration circuit and examination of joints, brazed connections, valves, flare fittings and service ports for leakage.\n• EVACUATION (VACUUM) — the system evacuated under deep vacuum to draw off moisture and non-condensable gases, and the vacuum held and proved before charging.\n• REFRIGERANT GAS CHARGING — the system charged with refrigerant to its correct operating charge, and the running condition checked on the gauges.\n• SERVICE AND SYSTEM CHECK — condenser and evaporator cleaned down, electrical connections checked and tightened, controls, defrost, safeties and cut-outs tested, and the room checked to be pulling down and holding temperature.\nAll labour, attendance, refrigerant gas, tools and consumables included as one lump sum.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 1250.0
+    }
+  ],
+  "grand_total_label": "AMOUNT NOW DUE",
+  "bank": {
+    "Bank": "The Commercial Bank (P.S.Q.C.), Grand Hamad Branch – 4010",
+    "Account Name": "The New Doha Kitchen Equipment Services W.L.L.",
+    "Account Number": "4010-777739-001",
+    "IBAN": "QA06 CBQA 0000 0000 4010 7777 3900 1",
+    "SWIFT / BIC": "CBQAQAQA",
+    "Currency": "Qatari Riyal (QAR)"
+  },
+  "notes": [
+    "REFRIGERANT GAS IS INCLUDED IN THE PRICE. The lump sum covers attendance, labour, the leak test, the evacuation, the refrigerant charge and consumables. NO SPARE PARTS WERE SUPPLIED OR REPLACED. Should any component need replacing — a valve, drier, fan motor, contactor or similar — we shall quote it to you separately for your approval before carrying it out.",
+    "WHY THE SYSTEM NEEDED CHARGING, AND WHAT IT MEANS. Refrigerant is not consumed in normal service. A circuit that is low on gas has lost it somewhere, which is why the leak test and the deep vacuum were carried out before recharging rather than simply topping the system up. The circuit was tested and the vacuum proved before the charge was put in. IF THE SYSTEM LOSES ITS CHARGE AGAIN, there is a leak that did not show at test pressure and will only show under running conditions — CALL US AND WE SHALL RETURN AND TRACE IT UNDER WORKING PRESSURE rather than recharge it a second time.",
+    "WARRANTY: thirty (30) days from the date of this invoice on our workmanship — the evacuation, the charging and any joint or connection we have made or remade. THE REFRIGERANT CHARGE ITSELF CARRIES NO WARRANTY, because a charge can only be guaranteed on a circuit proved tight under working conditions over time. Excluded throughout: damage from misuse, power surge or interruption, water ingress, work by others, and any pre-existing fault reported to you but not instructed to be repaired.",
+    "A WORD WORTH HAVING. This is our second visit to you — we replaced the cold room door handle under our invoice INV-270/2026 in September. A system that has lost its gas, and a door that has needed attention, are both signs that regular servicing would cost you less than call-outs do. Twice a year covers condenser cleaning, gas and oil checks, electrical tightening, defrost and safety testing, and door and gasket adjustment. WE SHALL BE PLEASED TO QUOTE AN ANNUAL MAINTENANCE CONTRACT, and we would rather keep your rooms running than be called when they stop.",
+    "Payment due on presentation. Payment may be made in cash, or by cheque or bank transfer to the account shown above; cheques to be drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., with no word between Equipment and Services. Kindly quote INV-339/2026. We thank you for calling us again."
+  ]
+}

@@ -6772,3 +6772,41 @@ means a defrost cycle that is not completing or terminating, a failed heater or 
 gasket or door heater letting warm moist air in, a blocked or freezing drain, or a low charge. If
 they call again within a few weeks, **trace it rather than clear it** — and the AMC offer in note 4
 is the right conversation to have at that point.
+
+---
+
+### OL-182 — Dana Hypermarket: second job, still no client record, and a system that has leaked
+**Owner:** Farhan · **Raised:** 2026-12-22 · **Value:** QAR 1,250 now, 1,850 across two jobs · **TWO THINGS, ONE CLERICAL AND ONE TECHNICAL**
+
+**INV-339/2026** issued to **M/s. Dana Hypermarket**, Al Kheesa, for **1,250.00** — leak testing,
+evacuation under deep vacuum, refrigerant gas charging and a system service. Gas is included in the
+lump sum; no parts were supplied.
+
+**1. THE CLERICAL POINT, AND IT HAS NOW BEEN OPEN SINCE SEPTEMBER.** This is the second job for
+this client: INV-270/2026 of 26-09-2026 replaced a cold room door handle for 600. **There is still
+no registered trading name, no C.R., no address beyond "Al Kheesa", no contact name and no
+telephone number on file.** It was flagged when INV-270 went out and nothing has been added since.
+Two invoices and 1,850 of work now rest on a name and a district. **Get the trade licence and a
+contact number on the next visit** — and there is likely to be a next visit, for the reason below.
+
+**2. THE TECHNICAL POINT, WHICH IS WHERE THE MONEY IS.** Refrigerant is not consumed in service. A
+circuit that needed charging has **lost its gas somewhere**. The right things were done here — the
+circuit was leak tested and a deep vacuum proved before the charge went in, rather than the system
+simply being topped up, which is what INV-271 for BSI could not say.
+
+But a leak test at test pressure does not always find a leak that only opens under running
+pressure and vibration. So the invoice gives **thirty (30) days on workmanship and expressly NO
+WARRANTY ON THE REFRIGERANT CHARGE**, and note 2 says plainly that if the system goes flat again
+there is a leak the test did not catch, and asks them to call so we **trace it under working
+pressure rather than recharge it a second time**. Without that wording, a system flat in three
+weeks becomes our problem rather than the leak's.
+
+**What is not on file and should be:** the refrigerant type and the quantity charged. Neither was
+given. It is not on the invoice and nobody has asked for it, but if Dana ever query the charge, or
+a claim arises, or the system is recharged again, the first question will be how much of what went
+in the first time. **Record it from the technician's notes while the visit is recent.**
+
+**3. And the opening it creates.** Two call-outs in three months — a door needing attention and a
+system that has lost its gas — is exactly the profile of a site that should be on a maintenance
+contract. Note 4 of the invoice says so and offers to quote one. **That is a warmer lead than most
+of the quotations in the order book, and it costs a phone call.**
