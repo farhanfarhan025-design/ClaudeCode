@@ -1,0 +1,59 @@
+{
+  "type": "invoice",
+  "badge": [
+    "SERVICE",
+    "INVOICE"
+  ],
+  "number": "INV-338/2026",
+  "date": "22-12-2026",
+  "ref": "Maintenance call — cold room refrigeration",
+  "currency": "QAR",
+  "notes_new_page": false,
+  "filename": "Invoice_INV-338-2026_LazizMarza_MaintenanceCall_600",
+  "payee_name": "The New Doha Kitchen Equipment Services W.L.L.",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "BILL TO",
+    "name": "M/s. Laziz Marza",
+    "fields": [
+      "Doha, State of Qatar",
+      {
+        "label": "Subject",
+        "value": "MAINTENANCE CALL — de-icing of the evaporator, rectification of the evaporator fan and motor, and a complete system check"
+      },
+      {
+        "label": "Status",
+        "value": "WORK COMPLETED. Payment due on presentation of this invoice"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "MAINTENANCE CALL — COLD ROOM REFRIGERATION SYSTEM\nAttendance at your premises and carrying out the following, complete:\n• DE-ICING OF THE EVAPORATOR — removal of the ice build-up from the coil, fins and drain tray, clearing of the drain line, and the coil left clean and free-draining.\n• EVAPORATOR, FAN AND MOTOR — inspection and rectification of the evaporator unit, its fan and fan motor, with the blades, guards, mountings and electrical connections checked, cleaned, tightened and set to run correctly.\n• COMPLETE SYSTEM CHECK — refrigeration circuit, suction and discharge condition, defrost operation and termination, thermostat and controller settings, safeties and cut-outs, electrical connections, and the room checked to be pulling down and holding.\nAll labour, attendance, tools and consumables included as one lump sum.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 600.0
+    }
+  ],
+  "grand_total_label": "AMOUNT NOW DUE",
+  "bank": {
+    "Bank": "The Commercial Bank (P.S.Q.C.), Grand Hamad Branch – 4010",
+    "Account Name": "The New Doha Kitchen Equipment Services W.L.L.",
+    "Account Number": "4010-777739-001",
+    "IBAN": "QA06 CBQA 0000 0000 4010 7777 3900 1",
+    "SWIFT / BIC": "CBQAQAQA",
+    "Currency": "Qatari Riyal (QAR)"
+  },
+  "notes": [
+    "SERVICE AND LABOUR ONLY. The price covers attendance, labour and consumables. NO SPARE PARTS WERE SUPPLIED OR REPLACED AND NO REFRIGERANT GAS WAS CHARGED. Should any part need replacing, or the system need gas, we shall quote it to you separately for your approval before carrying it out.",
+    "IF THE ICE RETURNS QUICKLY, THE CAUSE IS NOT THE ICE. De-icing clears the symptom. Heavy or rapid ice build-up on an evaporator usually points to something underlying — a defrost cycle that is not completing or not terminating, a failed defrost heater or timer, a door gasket or door heater letting warm moist air in, a drain line that is blocked or freezing, or a low refrigerant charge. We have left the system running correctly. If the ice is back within a few weeks, call us and we shall trace the cause rather than simply clear it again.",
+    "WARRANTY: thirty (30) days from the date of this invoice on our workmanship in rectifying the evaporator fan and motor. De-icing and cleaning are a service and not a repair, and carry no warranty — ice will reform in normal use. Excluded throughout: damage from misuse, power surge or interruption, water ingress, work by others, and any pre-existing fault we have reported to you but not been instructed to repair.",
+    "WE SHOULD BE GLAD TO PUT THIS ON A REGULAR FOOTING. A cold room of this kind benefits from servicing at least twice a year — condenser cleaning, gas and oil check, electrical tightening, defrost and safety testing, and door and gasket adjustment. It costs less than call-outs do and it is what stops an evaporator icing up in the first place. We shall be pleased to quote an annual maintenance contract whenever you wish.",
+    "Payment due on presentation. Payment may be made in cash, or by cheque or bank transfer to the account shown above; cheques to be drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., with no word between Equipment and Services. Kindly quote INV-338/2026. We thank you for your custom and for calling us."
+  ]
+}

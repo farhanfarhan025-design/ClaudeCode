@@ -43,6 +43,9 @@ ROWS = [
      "WON 09-12 on L.P.O. PROC-203/09.12.2026 \u2014 the LPO reconciles exactly to SQ084 Rev. 5, no amendments. "
      "INV-333 raised 13-12 for the 75% advance of 18,225. Nothing received yet; the programme does not start "
      "until it is. Then 4,860 on delivery of materials and 1,215 at handover."),
+    ("M/s. Laziz Marza", "Maintenance call \u2014 de-icing, fan and motor, system check", 600, 0, 600, 0,
+     "INV-338 of 22-12, due on presentation. Service and labour only, no parts and no gas. New client; "
+     "registered name, C.R. and address not yet on file \u2014 see OL-181."),
     ("Private Office of H.H. The Father Amir", "Two (2) Rotorup axial fans 4T-S500S \u2014 supply only", 3300, 0, 3300, 0,
      "WON 08-12 on LPO PO55933 against quotation 258. Delivered to their Stores 10-12 under DN-254; "
      "INV-330 raised, 100% against delivery. Payment turns on their signed copy of the delivery note."),

@@ -6741,3 +6741,34 @@ that quotations for work on TNDK's projects come to TNDK and not to the client; 
 Er. Mohammed approached them directly, which would change the complexion of it entirely; and
 decide whether future Star quotations are to be addressed to TNDK as a condition of the next LPO.
 **The relationship is worth more than the 600 difference between the two options.**
+
+---
+
+### OL-181 — Laziz Marza: a new client invoiced with no registered name, no C.R. and no address
+**Owner:** Farhan · **Raised:** 2026-12-22 · **Value:** QAR 600 · **SMALL MONEY, SAME GAP AS OL-171**
+
+**INV-338/2026** issued to **M/s. Laziz Marza** for 600.00 — a maintenance call: de-icing the
+evaporator, rectifying the evaporator fan and motor, and a complete system check. Service and
+labour only; no parts supplied and no gas charged, which the invoice states on its face so that a
+later parts quotation cannot be read as something that should have been included.
+
+**What is missing, and it is the same thing missing on Al Wukair (OL-171).** "Laziz Marza" is a
+trading name as given. There is **no registered company name, no C.R. number and no address** on
+file, so the invoice carries none. For 600 on a cash-or-cheque job that is survivable. It stops
+being survivable the moment the client wants the invoice for their own books, or a cheque has to be
+matched to a registered payer, or this turns into the annual maintenance contract the invoice
+offers them.
+
+**Get the trade licence on the next visit.** It takes a photograph. Then the file has the
+registered name, the C.R. and the address, and the next document for them is right first time.
+
+**Nothing was quoted and nothing was ordered in writing** — a direct call-out priced at 600 after
+the fact. That is normal for a service call and no criticism; it is recorded only so the order book
+shows why there is no quotation reference against it.
+
+**One thing on the technical side that may be worth money.** Note 2 of the invoice tells them
+plainly that de-icing clears the symptom, not the cause, and that heavy or fast re-icing usually
+means a defrost cycle that is not completing or terminating, a failed heater or timer, a door
+gasket or door heater letting warm moist air in, a blocked or freezing drain, or a low charge. If
+they call again within a few weeks, **trace it rather than clear it** — and the AMC offer in note 4
+is the right conversation to have at that point.
