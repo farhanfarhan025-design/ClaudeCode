@@ -6810,3 +6810,39 @@ in the first time. **Record it from the technician's notes while the visit is re
 system that has lost its gas — is exactly the profile of a site that should be on a maintenance
 contract. Note 4 of the invoice says so and offers to quote one. **That is a warmer lead than most
 of the quotations in the order book, and it costs a phone call.**
+
+---
+
+### OL-183 — Dana's INV-270 of September has no receipt and no receivables row. Is the 600 paid or lost?
+**Owner:** Farhan · **Raised:** 2026-12-22 · **Value:** QAR 600 · **FOUND WHILE BILLING THE SAME CLIENT TWICE IN ONE DAY**
+
+**INV-270/2026** was issued to Dana Hypermarket on **26-09-2026** for 600.00, replacing a cold room
+door handle. It was recorded at the time as moving *"600 from quoted-not-won into invoiced-and-
+unpaid."*
+
+**Since then: no receipt has ever been issued against it, and it does not appear in the receivables
+report.** It is in neither column. That means one of two things and the records cannot tell which:
+
+1. **It was paid** — most likely in cash on the day, as several small service calls have been — and
+   no receipt was raised and no entry made. The money is in but the paperwork is not.
+2. **It was never paid**, and because it never reached the receivables report, nobody has chased it
+   for three months.
+
+**Neither is acceptable, and the second is worse.** A 600 invoice that silently left the ledger is
+a small loss; a habit of small invoices leaving the ledger is not small at all.
+
+**It surfaced today only because two more invoices went to the same client** — INV-339/2026 for
+1,250 and INV-340/2026 for 450 — and the account was looked at properly for the first time since
+September.
+
+**What to do, in this order:**
+1. **Ask the technician or check the cash record for 26–27 September.** If 600 came in, raise the
+   receipt now, dated when the money was actually received, and the matter closes.
+2. **If it was not paid**, Dana now owes **2,300** across three invoices and should be sent a
+   statement of account rather than a third separate invoice chased piecemeal.
+3. **Either way, add it to the receivables report** so it cannot vanish again.
+
+**And the wider check this implies: INV-270 may not be the only one.** It is worth running the
+invoice series against the receipt series once, end to end, and listing every invoice with no
+receipt and no receivables row. That is a half-hour job and it is the only way to know whether this
+is one slip or a pattern.

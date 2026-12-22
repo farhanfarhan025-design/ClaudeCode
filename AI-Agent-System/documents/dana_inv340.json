@@ -1,0 +1,64 @@
+{
+  "type": "invoice",
+  "badge": [
+    "SERVICE",
+    "INVOICE"
+  ],
+  "number": "INV-340/2026",
+  "date": "22-12-2026",
+  "ref": "Service call — electrical rectification",
+  "currency": "QAR",
+  "notes_new_page": false,
+  "filename": "Invoice_INV-340-2026_DanaHypermarket_ElectricalRectification_Isolator_450",
+  "payee_name": "The New Doha Kitchen Equipment Services W.L.L.",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "BILL TO",
+    "name": "M/s. Dana Hypermarket",
+    "fields": [
+      "Al Kheesa, Doha, State of Qatar",
+      {
+        "label": "Subject",
+        "value": "SERVICE CALL — rectification of electrical faults, supply and replacement of the isolator, and service"
+      },
+      {
+        "label": "Please note",
+        "value": "SEPARATE FROM AND ADDITIONAL TO OUR INVOICE INV-339/2026 OF THE SAME DATE — BOTH ARE PAYABLE, NEITHER REPLACES THE OTHER"
+      },
+      {
+        "label": "Status",
+        "value": "WORK COMPLETED. Payment due on presentation of this invoice"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "SERVICE CALL — ELECTRICAL RECTIFICATION AND ISOLATOR REPLACEMENT\nAttendance at your premises and carrying out the following, complete:\n• RECTIFICATION OF ELECTRICAL FAULTS — fault finding on the cold room electrical supply and controls, with connections, terminations, glands and earthing examined, cleaned, tightened and made good, and the faults found on the day rectified and proved.\n• SUPPLY AND REPLACEMENT OF THE ISOLATOR — the defective isolator removed and a new isolator supplied and installed in its place, wired, glanded, earthed, labelled and tested, and the correct operation of the switching proved.\n• SERVICE AND TESTING — the system run up and checked after the work, controls, safeties and cut-outs tested, and the room checked to be running correctly.\nAll labour, attendance, the isolator, tools and consumables included as one lump sum.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 450.0
+    }
+  ],
+  "grand_total_label": "AMOUNT NOW DUE",
+  "bank": {
+    "Bank": "The Commercial Bank (P.S.Q.C.), Grand Hamad Branch – 4010",
+    "Account Name": "The New Doha Kitchen Equipment Services W.L.L.",
+    "Account Number": "4010-777739-001",
+    "IBAN": "QA06 CBQA 0000 0000 4010 7777 3900 1",
+    "SWIFT / BIC": "CBQAQAQA",
+    "Currency": "Qatari Riyal (QAR)"
+  },
+  "notes": [
+    "THIS INVOICE IS SEPARATE FROM OUR INVOICE INV-339/2026 OF THE SAME DATE, AND BOTH ARE PAYABLE. INV-339/2026 for QAR 1,250.00 covers the leak testing, evacuation, refrigerant gas charging and system service. THIS INVOICE for QAR 450.00 covers the electrical rectification and the replacement isolator. They are different work and neither replaces the other. KINDLY PAY THEM AS TWO SEPARATE AMOUNTS against their own invoice numbers, so that neither is taken for a duplicate of the other.",
+    "THE ISOLATOR IS SUPPLIED AND IS INCLUDED IN THE PRICE. The lump sum covers attendance, labour, the new isolator and consumables. NO OTHER PARTS WERE SUPPLIED OR REPLACED. Should anything further need replacing — a contactor, overload, relay, thermostat or cabling — we shall quote it to you separately for your approval before carrying it out.",
+    "WHAT THIS COVERS, AND WHAT IT DOES NOT. We have rectified the faults found on the cold room electrical supply and controls on the day of our visit, and replaced the isolator. WE HAVE NOT SURVEYED, TESTED OR CERTIFIED YOUR WIDER ELECTRICAL INSTALLATION, and nothing here covers your distribution board, the supply cable feeding it, or any circuit beyond the cold room equipment. If you would like the whole installation to the cold rooms inspected and reported on, we shall be pleased to quote that separately.",
+    "WARRANTY: twelve (12) months from the date of this invoice on the isolator itself, against manufacturing defect, under the manufacturer's warranty; and thirty (30) days on our workmanship in rectifying the electrical faults and installing it. Excluded: damage from misuse, power surge, phase failure, improper voltage or interruption of supply; water ingress; work by others; and any pre-existing fault in your installation that we have reported to you but not been instructed to repair.",
+    "THE SAME ADVICE AS ON OUR OTHER INVOICE TODAY, AND IT IS WORTH REPEATING. This is the third time we have attended your premises this year — a door handle in September under INV-270/2026, the refrigeration system today under INV-339/2026, and now the electrics. Three call-outs on one site is what a maintenance contract exists to prevent, and it would cost you less than the call-outs do. WE SHALL BE PLEASED TO QUOTE AN ANNUAL MAINTENANCE CONTRACT whenever you wish.",
+    "Payment due on presentation. Payment may be made in cash, or by cheque or bank transfer to the account shown above; cheques to be drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., with no word between Equipment and Services. Kindly quote INV-340/2026. We thank you for calling us."
+  ]
+}
