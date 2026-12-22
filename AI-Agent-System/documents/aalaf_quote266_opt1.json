@@ -1,0 +1,48 @@
+{
+  "type": "quotation",
+  "number": "QUT/DCTS/266/2026",
+  "date": "22-12-2026",
+  "ref": "14 days from the date of this quotation",
+  "currency": "QAR",
+  "notes_new_page": false,
+  "filename": "A_Option1",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "TO",
+    "name": "Al Mairqab Industrial Investment W.L.L. (Aalaf)",
+    "fields": [
+      "P.O. Box 295, Doha, State of Qatar",
+      {
+        "label": "Kind attention",
+        "value": "Mr. Francis Lloyd De Ramos — Procurement Manager  |  Copy: Er. Mohammed, site"
+      },
+      {
+        "label": "Subject",
+        "value": "EPOXY FLOOR COATING to the chiller room floor — Aalaf, Mesaieed. ADDITIONAL WORK, separate from your LPO 26-00330"
+      },
+      {
+        "label": "This page",
+        "value": "OPTION 1 OF 2 — SIKA 264 SG. Option 2 follows on the next page and the terms apply to both"
+      },
+      {
+        "label": "Completion / Payment",
+        "value": "10 working days from receipt of the advance and your order  |  50% advance, balance on completion"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "OPTION 1 — SIKA 264 SG FLOOR EPOXY WITH GRIP SAND, RAL 7040\nSupply and application of epoxy floor coating complete: surface preparation, application of the sealer coat, epoxy putty, and TWO (2) FINISH COATS with grip sand, carried up the wall as a 50 mm skirt and sealed. All labour, material, tools and consumables included, as one lump sum.\nCoating product: SIKA 264 SG, finished in RAL 7040, with grip sand throughout and a 50 mm up-skirt to the wall.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 4680.0
+    }
+  ],
+  "discount": 80.0,
+  "grand_total_label": "TOTAL — OPTION 1 (SIKA 264 SG)"
+}

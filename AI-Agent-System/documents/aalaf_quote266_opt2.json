@@ -5,7 +5,7 @@
   "ref": "14 days from the date of this quotation",
   "currency": "QAR",
   "notes_new_page": true,
-  "filename": "Quotation_QUT-DCTS-266-2026_Aalaf_EpoxyFloorCoating_TwoOptions",
+  "filename": "B_Option2",
   "company": {
     "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
     "legal": "The New Doha Kitchen Equipment Services W.L.L.",
@@ -23,35 +23,35 @@
       },
       {
         "label": "Subject",
-        "value": "EPOXY FLOOR COATING to the chiller room — Aalaf, Mesaieed. ADDITIONAL WORK, separate from your LPO 26-00330"
+        "value": "EPOXY FLOOR COATING to the chiller room floor — Aalaf, Mesaieed. ADDITIONAL WORK, separate from your LPO 26-00330"
       },
       {
-        "label": "Two options",
-        "value": "OPTION 1 — SIKA 264 SG at QAR 4,600.00  |  OPTION 2 — DCP Griptop MD at QAR 4,000.00. TAKE EITHER, NOT BOTH — see note 1"
+        "label": "This page",
+        "value": "OPTION 2 OF 2 — DCP GRIPTOP MD. AN ALTERNATIVE TO OPTION 1, NOT ADDITIONAL TO IT — take one or the other"
       },
       {
         "label": "Completion / Payment",
-        "value": "10 working days from receipt of the advance and your order, subject to note 4  |  50% advance, balance on completion"
+        "value": "10 working days from receipt of the advance and your order  |  50% advance, balance on completion"
       }
     ]
   },
   "lines": [
     {
-      "description": "EPOXY FLOOR COATING TO THE CHILLER ROOM FLOOR, INCLUDING A 50 mm UP-SKIRT TO THE WALL\nSupply and application of epoxy floor coating complete: surface preparation, application of the sealer coat, epoxy putty, and TWO (2) FINISH COATS with grip sand, carried up the wall as a 50 mm skirt and sealed. Supplied and applied as one lump sum, all labour, material, tools and consumables included.\n\nOPTION 1 — SIKA 264 SG floor epoxy with grip sand, RAL 7040. Gross QAR 4,680.00, less QAR 80.00, NET QAR 4,600.00. This is the option priced in the total below.\n\nOPTION 2 — DCP GRIPTOP MD floor epoxy with grip sand. QAR 4,000.00, a deduction of QAR 600.00 from Option 1. Identical scope and workmanship; the difference is the coating product only.\n\nTHE TWO OPTIONS ARE ALTERNATIVES AND ARE NOT ADDITIONAL TO ONE ANOTHER. Kindly tell us which you want when you place your order.",
+      "description": "OPTION 2 — DCP GRIPTOP MD FLOOR EPOXY WITH GRIP SAND\nSupply and application of epoxy floor coating complete: surface preparation, application of the sealer coat, epoxy putty, and TWO (2) FINISH COATS with grip sand, carried up the wall as a 50 mm skirt and sealed. All labour, material, tools and consumables included, as one lump sum.\nCoating product: DCP Griptop MD, with grip sand throughout and a 50 mm up-skirt to the wall. The scope, preparation, number of coats, grip sand and skirt are IDENTICAL to Option 1; the coating product is the only difference.",
       "unit": "Lot",
       "qty": 1,
-      "rate": 4680.0
+      "rate": 4480.0
     }
   ],
-  "discount": 80.0,
-  "grand_total_label": "TOTAL — AS OPTION 1 (SIKA 264 SG)",
+  "discount": 480.0,
+  "grand_total_label": "TOTAL — OPTION 2 (DCP GRIPTOP MD)",
   "notes": [
-    "TWO OPTIONS, AND YOU MAY TAKE EITHER. OPTION 1, SIKA 264 SG floor epoxy with grip sand in RAL 7040: QAR 4,600.00, Qatari Riyals Four Thousand Six Hundred only. OPTION 2, DCP Griptop MD floor epoxy with grip sand: QAR 4,000.00, Qatari Riyals Four Thousand only. The scope, preparation, number of coats, grip sand and 50 mm up-skirt are IDENTICAL in both; the only difference is the coating product. The total shown on the previous page is Option 1; should you take Option 2, deduct QAR 600.00. PLEASE STATE WHICH OPTION YOU HAVE CHOSEN ON YOUR ORDER, because we cannot buy the material until you do.",
+    "THESE TERMS APPLY TO BOTH OPTIONS, AND YOU MAY TAKE EITHER. OPTION 1, SIKA 264 SG with grip sand in RAL 7040: QAR 4,680.00 less QAR 80.00, NET QAR 4,600.00. OPTION 2, DCP Griptop MD with grip sand: QAR 4,480.00 less QAR 480.00, NET QAR 4,000.00. THE TWO ARE ALTERNATIVES AND ARE NOT ADDITIONAL TO ONE ANOTHER. The scope, preparation, number of coats, grip sand and 50 mm up-skirt are identical in both; the only difference is the coating product. PLEASE STATE WHICH OPTION YOU HAVE CHOSEN ON YOUR ORDER, because we cannot buy the material until you do.",
     "THIS IS ADDITIONAL WORK AND IT DOES NOT FORM PART OF YOUR EXISTING ORDER. Your LPO 26-00330 dated 03-11-2026, value QAR 95,000.00, covers the chiller room 5.70 x 6.20 x 2.60 m, the civil works with under-floor ventilation and the stainless steel shelving. NO EPOXY FLOOR COATING IS INCLUDED IN THAT PRICE. Nothing in this quotation varies that order, its scope, its value or its payment stages, and nothing in it is included in that price. The two accounts run separately and will be invoiced separately.",
     "THE PRICE IS A LUMP SUM FOR THE CHILLER ROOM FLOOR AS DISCUSSED AND SEEN ON SITE. It is not a rate per square metre. Should the area to be coated change, or should the scope change in any way — a different room, additional floors, a different skirt height, or any making good of the substrate beyond ordinary preparation — the price and the completion period will change, and we shall tell you in writing before we proceed rather than afterwards.",
     "WHEN WE CAN START, AND WHAT HAS TO BE FINISHED FIRST. The finish coat can only be applied once the panel installation and the equipment installation are complete, because an epoxy floor laid before them is walked on, loaded and damaged by the trades that follow. Our completion of 10 working days runs from receipt of your advance and your order, OR from the date the room is handed to us clear and ready, whichever is the later. We need the room empty, dry, free of other trades, and power and water available while we work.",
     "WHAT IS NOT INCLUDED. Any making good, levelling, screeding or repair of the existing floor slab beyond ordinary surface preparation; removal of existing coatings, tiles or adhesive; drainage, gullies or channels; civil or builder's work of any kind; power and water, which are to be available at site; and permits and approvals.",
-    "WARRANTY: twelve (12) months from the date of completion on the coating and on our workmanship, against delamination, lifting and coating failure under normal use. Excluded: mechanical damage from trolleys, pallets, forklifts, dropped goods or dragged steel; cleaning with solvent, strong acid or any agent not suitable for a food-grade epoxy floor; water ingress from below or failure of the substrate; and operation outside normal use.",
+    "WARRANTY on whichever option you take: twelve (12) months from the date of completion on the coating and on our workmanship, against delamination, lifting and coating failure under normal use. Excluded: mechanical damage from trolleys, pallets, forklifts, dropped goods or dragged steel; cleaning with solvent, strong acid or any agent not suitable for a food-grade epoxy floor; water ingress from below or failure of the substrate; and operation outside normal use.",
     "PAYMENT: 50% in advance with your confirmed order, the balance on completion. Payment may be made in cash, or by cheque or bank transfer; cheques to be crossed “A/C PAYEE ONLY” and drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L. — with NO word between Equipment and Services. This quotation is valid for fourteen (14) days from its date. We shall be glad to carry out this work for you and thank you for the opportunity."
   ]
 }
