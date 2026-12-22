@@ -6699,3 +6699,45 @@ CCC's **Engineering, Procurement, Installation & Commissioning (EPIC) for NGL5 P
 (0013-211506-001), while our works are at the **CCC Labour Camp**. That tends to confirm the labour
 camp serves the NGL5 project. Note 5 of the receipt asks CCC to say now if their accounts want a
 different reference on the next invoice — better to learn that before submitting 76,050 than after.
+
+---
+
+### OL-180 — Our subcontractor quoted our client direct, and we are passing their price through at nil margin
+**Owner:** Farhan · **Raised:** 2026-12-22 · **Value:** QAR 4,600 on this job, the relationship beyond it · **TWO SEPARATE POINTS, ONE DECIDED AND ONE NOT**
+
+**QUT/DCTS/266/2026** issued to Aalaf for epoxy floor coating to the chiller room floor, two
+options: **SIKA 264 SG at 4,600** and **DCP Griptop MD at 4,000**, alternatives not additions.
+Additional work, expressly outside LPO 26-00330.
+
+**1. THE DECIDED POINT: WE ARE SELLING AT COST, AND FARHAN CHOSE THAT WITH THE NUMBERS IN FRONT
+OF HIM.** 4,600 and 4,000 are **Star Technical's own prices** from their STS/QT/161/2026-R2. He was
+offered 6,000 / 5,200 (about 30%) and 7,000 / 6,000 (about 34–35%, matching the 38.3% he took on
+LPO-219 for Star's civil works on this same job) and chose the pass-through. **That is his call and
+it is recorded as his call, not an oversight.**
+
+What it costs is worth stating once, plainly, so it is not rediscovered later: TNDK quotes the
+client, carries the 12-month warranty on the coating, pays Star 50% up front, and earns **nothing**.
+The quotation's 50/50 terms at least mean TNDK is not funding Star out of its own pocket — the
+client's advance covers the subcontractor's advance. **If this is a goodwill price on a 95,000
+contract, it works. If it becomes the habit on Star's work, every job of theirs is free labour for
+our paperwork, our warranty and our collection risk.**
+
+**2. THE UNDECIDED POINT, AND IT IS THE BIGGER ONE. STAR TECHNICAL SENT THEIR QUOTATION STRAIGHT
+TO AALAF.** STS/QT/161/2026-R2 of 22-12-2026 is addressed **To: M/s. AALAF, Attention: Er.
+Mohammed, Project: AALAF-MESAEED**, signed by their Managing Director and company-stamped. It is
+not a quotation to TNDK that we are marking up. **It is our subcontractor quoting our client
+directly on our job.**
+
+Star are on this site because TNDK put them there under **LPO-219/2026**. They now have the
+client's engineer, the project name and a priced relationship of their own. Whatever was intended,
+the client has seen a price from Star and a price from TNDK **for the same work at the same
+figure** — which tells Aalaf exactly what TNDK's cost is, and that TNDK adds nothing to it.
+
+**Star's name appears nowhere on QUT/DCTS/266/2026** and the client is not told who does the
+coating. But that only protects the next job, not this one.
+
+**What is worth doing, and none of it is urgent or hostile:** say to Star, in writing and pleasantly,
+that quotations for work on TNDK's projects come to TNDK and not to the client; ask whether
+Er. Mohammed approached them directly, which would change the complexion of it entirely; and
+decide whether future Star quotations are to be addressed to TNDK as a condition of the next LPO.
+**The relationship is worth more than the 600 difference between the two options.**
