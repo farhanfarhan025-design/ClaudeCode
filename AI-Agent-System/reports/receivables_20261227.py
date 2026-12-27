@@ -39,6 +39,10 @@ ROWS = [
      "are 50/30/20, not the 75/20/5 on the long-form quotation. Advance is 55,000; 50,000 received 10-12 by "
      "transfer 101226A8057 (processed), so 5,000 of the advance is still due on INV-331. LPO-225 is this job’s "
      "panel and buys 0.30 mm facing against the 0.5 mm PPGI sold — see OL-175."),
+    ("Talabat Mart \u2013 Qatar", "Al Gharrafa \u2014 chiller room + freezer room + civil works", 97500, 0, 73125, 24375,
+     "WON 24-12 on P.O. DMQA-005871 against our SQ167. INV-342 of 27-12 for the 75% advance of 73,125. "
+     "CAUTION: their PO states 50% advance, our quotation 75%. The conflict is declared on the invoice "
+     "with an offer to reissue at 48,750. If 50% prevails, invoiced drops to 48,750. See OL-187."),
     ("M/s. Nexom Trading and Contracting", "Chiller room 3.00 x 2.30 x 2.40 m internal", 24300, 0, 12150, 12150,
      "INV-333 at 75% (18,225) WITHDRAWN 22-12, nothing received against it, replaced by INV-341 at 50% "
      "(12,150) at Nexom's request. Count one or the other, never both. Revised schedule 50/45/5: the 25% "

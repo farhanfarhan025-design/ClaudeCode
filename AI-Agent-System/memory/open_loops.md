@@ -6991,3 +6991,54 @@ A retention with no stated release condition is how 25,350 sits out a year.
    works, reference DN-254 and the completion date, and invite them to tell us if their procedure
    requires anything more — exactly as INV-293 did, which worked.
 4. **When the LPO arrives, fill in the terms table properly** and reconcile the split against it.
+
+---
+
+### OL-187 — Talabat: our quotation says 75%, their purchase order says 50%, and nobody reconciled them
+**Owner:** Farhan · **Raised:** 2026-12-27 · **Value:** QAR 97,500 contract, 24,375 of advance in dispute · **DECLARE IT, DO NOT BURY IT**
+
+**P.O. DMQA-005871** of 24-12-2026 from **Talabat Mart – Qatar** for **97,500.00** — chiller and
+freezer cold rooms at Al Gharrafa — placed on our quotation **QUT/DCTS/SQ167/2026** of 14-12-2026.
+The order value agrees exactly on both documents and the amount in words agrees with the figures on
+both. **The payment terms do not agree at all.**
+
+| | Advance | Then |
+|---|---|---|
+| Our SQ167 | **75%** = 73,125 | 20% on materials at site, 5% at handover |
+| Their P.O. | **50%** = 48,750 | *"Remaining Progressive Payment"* — undefined |
+
+**INV-342/2026 is raised at 75%, 73,125**, on Farhan's instruction, and **note 1 declares the
+conflict on the face of the invoice**, asks Talabat to confirm which applies, and offers to
+**reissue at 48,750 by return** if their procedure requires it. That is the right way round: a
+corporate finance team checks the invoice against the PO before paying, so a silent 75% claim gets
+held in their ledger without anyone telling us why. Declaring it costs nothing and may get an
+answer in a day.
+
+**“REMAINING PROGRESSIVE PAYMENT” IS UNDEFINED, AND THAT IS THE SAME HOLE AS CCC (OL-186).** Their
+PO sets no milestones and no percentages for the balance. If the 50% prevails, **48,750 would sit
+against stages nobody has written down.** Settle the wording before the materials stage, not after.
+
+**THEIR OWN PO DEMANDS A TRN AND LEAVES IT BLANK.** It reads *"invoices should be made in the name
+of 'Talabat Mart - Qatar' and should mention our TRN Number"* — and the TRN field on the order is
+empty. The invoice is correctly made out to Talabat Mart – Qatar, and note 3 asks them for the
+number so it can be carried on this and every later invoice. Expect their finance to query an
+invoice without it.
+
+**THEIR PAYMENT PROCEDURE IS DOCUMENT-DRIVEN, SO THE PAPERWORK IS THE PAYMENT.** PO, invoice and a
+**signed and stamped delivery note or completion certificate** must go to
+qatar-tmart.finance@talabat.com, and acceptance is subject to their **Quality Controller**. Note 4
+records this. **Get the site representative's signature and stamp on the delivery note at the time
+of delivery** — on this client an unsigned note is not a chasing problem, it is a non-payment.
+
+**THE QUOTATION WAS NEVER LOGGED.** SQ167 was issued on 14-12-2026 for 97,500 and **does not appear
+anywhere in these registers.** It surfaced on 27-12 only because the purchase order arrived. The
+**SQ series runs parallel to the QUT/DCTS/NNN series — SQ084, SQ118, SQ130, SQ143, SQ160, SQ167 —
+and is not being logged at all.** A 97,500 quotation that nobody recorded is how a job gets won
+without the order book knowing. **Sweep the SQ series and enter what is missing.**
+
+**AND THE TEMPLATE DEFECT FROM OL-176 IS BACK, LARGER.** SQ167's project-description table heads
+the column EXTERNAL DIMENSIONS while the bill of quantities calls the same figures internal, and
+the 182.96 sqm panel quantity follows the external reading. Built to the internal sizes the
+requirement is about **192.6 sqm — roughly 9.6 sqm more, around QAR 920.** Lump sum, so it is ours.
+Note 6 of the invoice states the internal reading governs and the price does not change. **This is
+the second job in two weeks with the same defect; fix the template.**

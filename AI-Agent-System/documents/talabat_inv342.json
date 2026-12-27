@@ -1,0 +1,75 @@
+{
+  "type": "invoice",
+  "badge": [
+    "ADVANCE",
+    "INVOICE"
+  ],
+  "number": "INV-342/2026",
+  "date": "27-12-2026",
+  "ref": "Your P.O. DMQA-005871 dated 24-12-2026",
+  "currency": "QAR",
+  "notes_new_page": true,
+  "filename": "Invoice_INV-342-2026_TalabatMart_AlGharrafa_75pctAdvance",
+  "payee_name": "The New Doha Kitchen Equipment Services W.L.L.",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "BILL TO",
+    "name": "Talabat Mart – Qatar",
+    "fields": [
+      "Building 190, Al Shageya St, Zone 61, 27th & 28th Floor, Borooq Tower, West Bay, Doha, State of Qatar",
+      {
+        "label": "Kind attention",
+        "value": "Mr. Shan — Senior Specialist Procurement  |  Copy: procurement@talabat.com"
+      },
+      {
+        "label": "Your order",
+        "value": "PURCHASE ORDER DMQA-005871 dated 24-12-2026 — QAR 97,500.00, received with thanks"
+      },
+      {
+        "label": "Our quotation",
+        "value": "QUT/DCTS/SQ167/2026 dated 14-12-2026 — the detailed scope behind your order"
+      },
+      {
+        "label": "Project",
+        "value": "AL GHARRAFA — one (1) chiller room 0 °C to +5 °C and one (1) freezer room –18 °C to –22 °C, with civil works"
+      },
+      {
+        "label": "Stage",
+        "value": "FIRST INSTALMENT — 75% advance with the confirmed order, per our quotation. PLEASE SEE NOTE 1"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "ADVANCE PAYMENT — 75% OF THE ORDER VALUE\nFirst instalment against your Purchase Order DMQA-005871 of 24-12-2026, placed on our quotation QUT/DCTS/SQ167/2026, for the supply, fabrication, installation, testing and commissioning at AL GHARRAFA of:\n• CHILLER ROOM — 4.00 x 4.50 x 3.00 m (54.00 cbm), 0 °C to +5 °C. 87.00 sqm of 100 mm PUF panel to walls, ceiling and floor; insulated floor system of 100 mm PUF floor panel, 18 mm marine-grade plywood and 1.5 mm MS chequered plate (18.00 sqm); one (1) hinged door 900 x 1900 mm; one (1) 4 HP air-cooled condensing unit with matching unit cooler, piping, insulation, valves and drain line; digital control panel with all safeties, internal LED lighting and door frame heater.\n• FREEZER ROOM — 4.40 x 4.70 x 3.00 m (62.04 cbm), –18 °C to –22 °C. 95.96 sqm of 100 mm PUF panel to walls, ceiling and floor; insulated floor system as above (20.68 sqm); one (1) hinged door 900 x 1900 mm; one (1) 5 HP low-temperature air-cooled condensing unit with matching unit cooler with electric defrost, piping, insulation, valves and drain line with heating tape; digital control panel with all safeties, internal LED lighting and door frame heater.\n• Panel 182.96 sqm in all, 0.5 mm PPGI both faces, with all aluminium coving, corner angles, silicone sealing, fasteners and full vapour sealing. Condensing units TECUMSEH (France) or DANFOSS (Denmark) as per availability, on R404A.\n• CIVIL WORKS — cutting and enlarging the existing wall opening to take the cold room door, with lintel support where required, making good and finishing, and debris removal.\n• Pressure testing, vacuum, gas charging, testing, commissioning, transportation, mobilisation, lifting at site, and handover with operation training and as-built documentation.\nOrder value QAR 97,500.00 — this invoice covers the 75% advance.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 73125.0
+    }
+  ],
+  "grand_total_label": "AMOUNT NOW DUE",
+  "bank": {
+    "Bank": "The Commercial Bank (P.S.Q.C.), Grand Hamad Branch – 4010",
+    "Account Name": "The New Doha Kitchen Equipment Services W.L.L.",
+    "Account Number": "4010-777739-001",
+    "IBAN": "QA06 CBQA 0000 0000 4010 7777 3900 1",
+    "SWIFT / BIC": "CBQAQAQA",
+    "Currency": "Qatari Riyal (QAR)"
+  },
+  "notes": [
+    "PLEASE READ THIS NOTE FIRST — THE ADVANCE PERCENTAGE. Our quotation QUT/DCTS/SQ167/2026 of 14-12-2026, on which your order was placed, states 75% advance with the confirmed order, 20% on delivery of materials at site and 5% after successful testing, commissioning and handover. YOUR PURCHASE ORDER DMQA-005871 STATES “50% ADVANCE, REMAINING PROGRESSIVE PAYMENT”. This invoice is raised on our quoted terms at 75%, QAR 73,125.00. KINDLY CONFIRM WHICH APPLIES. If your procedure requires the 50%, tell us and WE SHALL REISSUE THIS INVOICE AT QAR 48,750.00 BY RETURN, with the balance following as progressive payments — we would rather correct it in a day than have it sit unpaid in your ledger. The order value of QAR 97,500.00 is not in question and is agreed on both documents.",
+    "THE SCOPE IS OUR QUOTATION, NOT THE ONE LINE ON THE ORDER. Your purchase order describes the work as “Chiller and Freezer Cold Rooms with back up units — Garaffa”. The detailed scope, room sizes, temperatures, panel quantities, machine capacities, flooring build-up, civil works, exclusions and warranty are all set out in our quotation QUT/DCTS/SQ167/2026 of 14-12-2026, which this invoice is raised against and which should be read with it.",
+    "TWO THINGS WE NEED FROM YOU, AND ONE OF THEM IS ON YOUR OWN ORDER. Your purchase order asks that invoices mention your TRN number, but the TRN field on the order has been left blank. KINDLY SEND US YOUR TRN and we shall carry it on this and every following invoice. Second, kindly confirm the advance percentage under note 1. Both can come in the same reply.",
+    "YOUR PAYMENT PROCEDURE, WHICH WE SHALL FOLLOW. We note that payment requires the purchase order, the invoice and a signed and stamped delivery note or service completion certificate to be sent to qatar-tmart.finance@talabat.com. This invoice and your order cover the first two. The signed delivery note will follow at the material delivery stage and the completion certificate at handover, and we shall ask your site representative to sign each at the time. We also note that acceptance of delivered goods is subject to approval by your Quality Controller.",
+    "THE PROGRAMME RUNS FROM THE APPROVED ADVANCE. Material delivery is 5 to 7 days from the order AND the approved advance payment; site mobilisation within 3 working days of material arrival; installation 12 to 16 working days on a civil-ready site; and testing and commissioning 2 to 3 working days thereafter — 20 to 25 days in all, subject to site readiness. We shall confirm the material delivery date in writing once this instalment is received.",
+    "ROOM SIZES ARE CONFIRMED AS INTERNAL DIMENSIONS AND WE SHALL SET THE ROOMS OUT TO THEM. The bill of quantities in our quotation describes 4.00 x 4.50 x 3.00 m and 4.40 x 4.70 x 3.00 m as INTERNAL sizes, giving 54.00 cbm and 62.04 cbm, and that is what we shall build. The project-description table on page 2 labels the same figures as external dimensions and the panel quantity of 182.96 sqm was calculated on that reading. THE DIFFERENCE IS OURS, NOT YOURS — this is a lump-sum order and the price does not change. Our site survey before fabrication will confirm the final setting-out with you in writing.",
+    "BY OTHERS, AS OUR QUOTATION PROVIDES. Civil works other than the wall opening priced in our bill of quantities, including foundation, levelling and structural support; the power supply and main cable run from the MDB to our control panel; removal or restoration of existing finishes or false ceiling; drain piping beyond 3 m from the evaporator outlet; backup power, UPS, generator or stabiliser; CCTV, BMS or IoT integration; municipality or authority fees; lifting or cranes where access requires more than standard manual handling; and working at heights above 3 m.",
+    "WARRANTY: twelve (12) months from the date of handover on the panels, doors and our workmanship; twelve (12) months from commissioning on the compressors under the manufacturer's warranty, the evaporator and condenser coils, and the electrical components and controls. Excluded: damage from misuse, power surge, improper voltage, water ingress, unauthorised modification or absence of routine maintenance.",
+    "Payment due on presentation of this invoice. Payment may be made by cheque or bank transfer to the account shown above; cheques to be drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., with no word between Equipment and Services. Kindly quote INV-342/2026 and your purchase order DMQA-005871 as the references. This invoice is issued against that order and our quotation QUT/DCTS/SQ167/2026, and is subject to their terms."
+  ]
+}
