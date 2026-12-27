@@ -175,6 +175,7 @@ so `images` and `resize` are generally used together.
 
 | Field | Effect |
 |---|---|
+| `panel_core` | `"PIR"` by default — the house panel. Section 1's type, core, k-value and fire rating rows are rewritten, the PIR sheet replaces the master's PU artwork, and the flooring table, scope and BOQ all say PIR. `"PUF"` restores the master's own wording and photograph, for a client whose scope of works names polyurethane |
 | `validity` | defaults to `"15 Days from quote date"` |
 | `subject` | replaces the text after `Subject:` |
 | `intro` | replaces the "Dear Sir, ..." paragraph |

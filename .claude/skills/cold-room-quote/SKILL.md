@@ -80,6 +80,10 @@ Defaulted if not supplied:
 - Reference — next in the `QUT/DCTS/SQNNN/YYYY` series
 - Date — today, formatted `05 August 2026`
 - Validity — `15 Days from quote date`
+- Panel core — **PIR**, the house panel: section 1 reads polyisocyanurate,
+  k = 0.021, B-s1 d0, and the PIR sheet replaces the master's PU artwork.
+  `panel_core: "PUF"` goes back to the old core where a client's own spec
+  calls for it
 - Panel thickness — `100 mm` (use `150 mm` for freezers)
 - Door — 1 No., hinged, 900 × 1900 mm; pass `"type": "sliding"` for a slider
 - Floor — included; `floor_included: false` reworks the BOQ and the scope so
@@ -200,6 +204,13 @@ on top of a row that already means something else. Any `*_rows` key written as
 through `text` when the addition changes what the section is about, and expect
 the page to need help: the master's own photograph is the thing with slack, so
 pair the new rows with a `resize`.
+
+**The panel is PIR.** Every quotation goes out on polyisocyanurate unless a
+client's own scope of works names polyurethane — then `panel_core: "PUF"`,
+which restores the master's wording and its PU photograph. The core is
+written into section 1, the flooring table, the scope and the bill of
+quantities together, so the document never offers one core and illustrates
+another.
 
 **Reference numbers** run `QUT/DCTS/SQNNN/YYYY`. The last issued was
 `QUT/DCTS/SQ072/2026`. Check the register before assuming the next number —

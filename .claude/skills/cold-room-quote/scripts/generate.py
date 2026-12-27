@@ -36,6 +36,17 @@ MASTER = SKILL_DIR / "template" / "master.docx"
 HOUSE_DOOR_PHOTO = SKILL_DIR / "template" / "door.png"
 # The sliding-door sheets carry their opening in the artwork — "SIZE: 2000 mm
 # (W) x 2500 mm (H)" — so each one goes in only on a job quoting that size
+# The house panel is PIR. The master was drawn around PU, so a quote that
+# leaves the core alone has its section 1 rows and its panel photograph
+# switched to PIR; `panel_core: "PUF"` restores the master's own wording.
+HOUSE_PIR_PHOTO = SKILL_DIR / "template" / "panel-pir-100mm.jpg"
+PIR_ROWS = {
+    "Panel Type": "Pre-insulated Polyisocyanurate (PIR) Sandwich Panel",
+    "Insulation Core": "CFC-free injected polyisocyanurate foam, density 40 ± 2 kg/m³",
+    "Thermal Conductivity (k)": "0.021 W/m·K (typical)",
+    "Fire Rating": "B-s1 d0",
+}
+
 HOUSE_SLIDING_DOORS = {
     (900, 1900): SKILL_DIR / "template" / "door-sliding-900x1900.png",
     (1500, 2000): SKILL_DIR / "template" / "door-sliding-1500x2000.png",
@@ -313,8 +324,19 @@ def fill_project_table(doc, spec, qs):
                  if room.get("panel_included", True) else "Not applicable")
 
 
+def panel_core(spec):
+    """'PIR' (the house panel) or 'PUF' when a job calls for the old core."""
+    return "PUF" if str(spec.get("panel_core", "PIR")).strip().upper() in ("PUF", "PU") else "PIR"
+
+
 def fill_panel_section(doc, spec, qs, tot):
     t = find_table(doc, "Panel Type", "Wall Coverage")
+    if panel_core(spec) == "PIR":
+        for label, value in PIR_ROWS.items():
+            try:
+                set_row(t, label, value)
+            except LookupError:
+                pass
     set_row(t, "Panel Thickness", thickness_label(spec))
     panelled = [q for q in qs if q["panelled"]]
     if len(panelled) == 1:
@@ -815,7 +837,7 @@ def fill_flooring_section(doc, spec, tot):
     floored = [r for r in spec["rooms"] if r.get("floor_included", True)]
     thickness = thickness_label({"rooms": floored or spec["rooms"]})
     set_row(t, "Insulated Floor Panel",
-            f"{thickness} PUF panel, same specification as wall panels — {area}")
+            f"{thickness} {panel_core(spec)} panel, same specification as wall panels — {area}")
     fl = flooring_spec(spec)
     set_row(t, "Plywood Layer",
             f"{fl['plywood']} Marine-grade plywood laid over the floor panel — {area}")
@@ -1059,9 +1081,10 @@ def fill_scope(doc, spec, tot):
     door_qty = door.get("qty", 1)
     kind = door_kind(spec)
     fl = flooring_spec(spec)
+    core = panel_core(spec)
     surfaces = "walls, ceiling and floor" if tot["floor"] else "walls and ceiling"
     floor_bullet = (
-        f"Supply and installation of insulated floor system: {thickness} PUF floor "
+        f"Supply and installation of insulated floor system: {thickness} {core} floor "
         f"panel + {fl['plywood']} marine plywood + {fl['plate']} MS chequered plate."
         if tot["floor"] else
         "Insulated flooring is not included in this offer — the room will be "
@@ -1069,7 +1092,7 @@ def fill_scope(doc, spec, tot):
     over = spec.get("scope", {})
     rules = [
         (r"^Supply of .* sandwich panels for walls.*$",
-         f"Supply of {thickness} PUF sandwich panels for {surfaces} "
+         f"Supply of {thickness} {core} sandwich panels for {surfaces} "
          f"(total {fmt(tot['total_panel'])} sqm)."),
         (r"^Supply and installation of .* hinged cold room door.*$",
          f"Supply and installation of {n_words.get(door_qty, str(door_qty))} No. "
@@ -1223,13 +1246,14 @@ def default_boq(spec, qs, tot):
         gear = "heavy-duty track, rollers and safety handle with inside release"
     else:
         gear = "heavy-duty hinges, safety latch handle and inside release"
+    core = panel_core(spec)
     panel_area = (f" (total panel area incl. floor: {fmt(tot['total_panel'])} sqm)"
                   if tot["floor"] else
                   f" (total panel area: {fmt(tot['total_panel'])} sqm)")
     items = [
         {"description":
             f"Supply, fabrication & installation of cold room — {size}, complete with "
-            f"{thickness} PUF sandwich panels for walls & ceiling{panel_area}, all "
+            f"{thickness} {core} sandwich panels for walls & ceiling{panel_area}, all "
             f"aluminum coving, corner angles, silicone sealing, fasteners and "
             f"accessories."},
         {"description":
@@ -1241,7 +1265,7 @@ def default_boq(spec, qs, tot):
     ]
     if tot["floor"]:
         items.append({"description":
-            f"Supply & installation of insulated floor system: {thickness} PUF floor panel "
+            f"Supply & installation of insulated floor system: {thickness} {core} floor panel "
             f"+ {fl['plywood']} marine plywood + {fl['plate']} MS chequered plate "
             f"({fmt(tot['floor'])} sqm)."})
     items += [
@@ -1794,6 +1818,13 @@ def generate(spec, output, scales=None):
     fill_subject(doc, spec, tot)
     fill_project_table(doc, spec, qs)
     fill_panel_section(doc, spec, qs, tot)
+    if panel_core(spec) == "PIR" and HOUSE_PIR_PHOTO.is_file():
+        # the master's panel artwork has "PU INSULATED" burnt into it, so on
+        # the house panel it would contradict the table beneath it
+        swaps = spec.setdefault("replace", [])
+        if not any("panel details" in (r.get("after") or "").lower() for r in swaps):
+            swaps.append({"after": "PANEL DETAILS", "before": "Panel Type",
+                          "path": str(HOUSE_PIR_PHOTO), "height_in": 2.4})
     fill_door_section(doc, spec)
     no_floor = floorless(spec, tot)
     if no_floor:
