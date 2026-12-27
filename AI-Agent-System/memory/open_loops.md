@@ -6891,3 +6891,48 @@ before the spend to after it.
 than 6,075 of timing. But **the programme note is now doing real work**: material delivery runs 4
 to 6 days from the approved advance, so the job does not start, and nothing is bought, until the
 12,150 is in. Do not order the Tecumseh machine on the strength of the order alone.
+
+---
+
+### OL-185 — Two panel deliveries open 34,685 of invoicing, and LPO-220 is finally allocated
+**Owner:** Farhan · **Raised:** 2026-12-27 · **Value:** QAR 34,685 now invoiceable · **THE NOTES ARE THE TRIGGER — GET THEM SIGNED**
+
+**DN-255/2026** to **Aalaf** at Mesaieed: 117.20 sqm in 34 pieces (2.90 m x 25, 6.20 m x 6,
+2.50 m x 3). **DN-256/2026** to **Nexom**: 33.30 sqm in 14 pieces (2.40 m x 11, 2.30 m x 3).
+
+**1. BOTH NOTES BRING A PAYMENT STAGE INTO EFFECT, AND NEITHER INVOICE EXISTS YET.**
+
+| | Stage reached | QAR |
+|---|---|---|
+| Aalaf | 25% on delivery of panels | 23,750.00 |
+| Nexom | 45% on delivery of materials at site | 10,935.00 |
+| | **Invoiceable on these two notes** | **34,685.00** |
+
+Each note says so on its face and asks for a signed copy back, because **the signed note is the
+document the stage invoice is payable against.** An unsigned delivery note is the commonest reason
+a milestone claim gets argued. Chase the signatures, then raise both invoices.
+
+**2. NEXOM HAS PANEL ON SITE AND HAS PAID NOTHING.** INV-341 for the 50% advance of **12,150 is
+still outstanding** — it was issued 22-12 and nothing has come in. The material went anyway.
+After this delivery Nexom will owe **23,085 of a 24,300 order** with only the 5% retention left to
+earn. DN-256 records the outstanding advance on its face, which is the polite way of putting it in
+front of them. **The caution written on 22-12 — that nothing should be bought until the 12,150 is
+in — has been overtaken by events.** Not fatal at this size, but it is the second stage running
+ahead of the cash on this job.
+
+**3. LPO-220 IS NOW ALLOCATED, AND THAT REVIVES OL-134.** Farhan confirmed on 27-12 that the Aalaf
+panel comes from **LPO-220/2026** — 117.20 sqm, which has sat unallocated since 16-11. One order off
+the unidentified list. **But OL-134's query is now live on a delivered panel, not a paper one: the
+cut list is 2.90 m high and the room sold is 2.60 m.** The delivery note lists the lengths as
+delivered and says final setting-out and any trimming are part of our installation and at our cost,
+which protects the client position — but **somebody has to look at 25 pieces of 2.90 m panel
+against a 2.60 m room before they are cut.** If the 2.90 is wrong, it is wrong on 72.50 sqm.
+
+**LPO-220 also carried the 0.30 mm facing question with the advance held.** What JMB actually
+supplied is not recorded. **Check the facing with a gauge at the stack before installation**, and
+record it — this is the fourth job where the gauge is unverified.
+
+**4. The delivery notes are deliberately unsigned by us.** Both signature blocks are left blank for
+completion at the point of offloading, by whoever delivers and whoever receives, with the date
+written in at the time. Pre-applying Farhan's signature and seal would put his name on a delivery
+he did not attend and would weaken the note as evidence.

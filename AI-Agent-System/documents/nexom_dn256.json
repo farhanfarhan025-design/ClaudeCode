@@ -1,0 +1,72 @@
+{
+  "type": "delivery_note",
+  "number": "DN-256/2026",
+  "date": "27-12-2026",
+  "ref": "Your L.P.O. PROC-203/09.12.2026",
+  "meta_labels": [
+    "DN NUMBER",
+    "DATE",
+    "REF LPO"
+  ],
+  "currency": "QAR",
+  "filename": "DeliveryNote_DN-256-2026_Nexom_SandwichPanel_33sqm",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "extra_column": {
+    "label": "PIECES",
+    "field": "pieces",
+    "width": 11.0,
+    "align": "c",
+    "position": "end"
+  },
+  "party": {
+    "title": "DELIVER TO",
+    "name": "Nexom Trading and Contracting W.L.L.",
+    "fields": [
+      "Level 14, Commercial Bank Plaza, West Bay, Doha  |  Bldg. 28, Zone 24, St. 840  |  P.O. Box 55962",
+      {
+        "label": "Kind attention",
+        "value": "Ms. Amal Binu — Business Development Manager"
+      },
+      {
+        "label": "Order",
+        "value": "L.P.O. PROC-203/09.12.2026 — chiller room 3.00 x 2.30 x 2.40 m internal, QAR 24,300.00"
+      },
+      {
+        "label": "Delivery",
+        "value": "SANDWICH PANEL ONLY — see note 1. The door, strip curtain, machine and controls follow separately"
+      },
+      {
+        "label": "Vehicle / Trip",
+        "value": "_______________________________________"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "100 mm INSULATED SANDWICH PANEL — 2.40 m LENGTH\nJMBCS cold store sandwich panel, 100 mm, polyisocyanurate (PIR) core at 40–42 kg/m³, pre-painted galvanised steel both faces in RAL 9003 PE, with protective film\nCut length 2.40 m x standard 1.00 m module width — the wall panels",
+      "unit": "Sqm",
+      "qty": 26.4,
+      "pieces": "11"
+    },
+    {
+      "description": "100 mm INSULATED SANDWICH PANEL — 2.30 m LENGTH\nSame specification as above\nCut length 2.30 m x standard 1.00 m module width — the ceiling panels",
+      "unit": "Sqm",
+      "qty": 6.9,
+      "pieces": "3"
+    }
+  ],
+  "notes": [
+    "THIS DELIVERY IS SANDWICH PANEL ONLY — FOURTEEN (14) PIECES, 33.30 SQM IN ALL. It is a part delivery against your L.P.O. PROC-203/09.12.2026 and not the whole of our scope. The hinged cold room door 900 x 1900 mm, the PVC strip curtain, the TECUMSEH condensing unit and evaporator, the pipework, the control panel and the electrical works are all separate and will follow. Nothing in this note is a handover of the works or an acceptance that the installation is complete.",
+    "PLEASE CHECK BEFORE YOU SIGN, AND SIGN ONLY FOR WHAT YOU HAVE COUNTED. Count the pieces against the schedule above, check the cut lengths, and look over every panel for dents, edge damage, delamination, coating defects and foam voids, and that the protective film is intact. ANY SHORTAGE OR DAMAGE MUST BE WRITTEN ON THIS NOTE AT THE TIME OF OFFLOADING and signed by both of us. We cannot accept a claim for shortage or transit damage raised after the lorry has left.",
+    "THE CUT LENGTHS ABOVE ARE AS DELIVERED. The eleven (11) pieces at 2.40 m are the wall panels and the three (3) at 2.30 m are the ceiling. Final setting-out at the room, and any trimming of panel to suit it, form part of our installation and are at our cost, as our invoice has already recorded. Please do not cut, trim or alter any panel yourselves — a panel cut to the wrong length is scrap and cannot be replaced from this delivery.",
+    "STORING THE PANEL UNTIL WE INSTALL IT. Keep the panels FLAT, on level bearers clear of the ground, under cover and out of standing water, and LEAVE THE PROTECTIVE FILM ON until installation. Do not stand them on edge, do not stack anything on them, and do not let other trades walk on them. Once the panels have been offloaded and signed for they are in your care, and we cannot be responsible for damage, distortion or loss occurring at site before or during our installation.",
+    "WHAT THIS DELIVERY MEANS FOR THE ACCOUNT. Your revised payment schedule is 50% advance, 45% on delivery of the materials at site and 5% after testing, commissioning and handover. OUR INVOICE INV-341/2026 FOR THE 50% ADVANCE OF QAR 12,150.00 REMAINS OUTSTANDING and we should be grateful for it. THIS DELIVERY BRINGS THE 45% MATERIALS STAGE OF QAR 10,935.00 INTO EFFECT, and our invoice for it follows separately.",
+    "KINDLY RETURN ONE SIGNED COPY OF THIS NOTE. It is the proof of delivery and it is the document the materials-stage invoice is payable against. An unsigned note helps neither of us. We thank you."
+  ],
+  "notes_new_page": true
+}

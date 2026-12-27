@@ -1,0 +1,82 @@
+{
+  "type": "delivery_note",
+  "number": "DN-255/2026",
+  "date": "27-12-2026",
+  "ref": "Your LPO 26-00330 dated 03-11-2026",
+  "meta_labels": [
+    "DN NUMBER",
+    "DATE",
+    "REF LPO"
+  ],
+  "currency": "QAR",
+  "filename": "DeliveryNote_DN-255-2026_Aalaf_SandwichPanel_117sqm",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "extra_column": {
+    "label": "PIECES",
+    "field": "pieces",
+    "width": 11.0,
+    "align": "c",
+    "position": "end"
+  },
+  "party": {
+    "title": "DELIVER TO",
+    "name": "Al Mairqab Industrial Investment W.L.L. (Aalaf)",
+    "fields": [
+      "P.O. Box 295, Doha, State of Qatar",
+      {
+        "label": "Kind attention",
+        "value": "Mr. Francis Lloyd De Ramos — Procurement Manager"
+      },
+      {
+        "label": "Order",
+        "value": "LPO 26-00330 dated 03-11-2026 — chiller room 5.70 x 6.20 x 2.60 m, QAR 95,000.00"
+      },
+      {
+        "label": "Delivery",
+        "value": "SANDWICH PANEL ONLY — see note 1. The door, machine, controls and shelving follow separately"
+      },
+      {
+        "label": "Site",
+        "value": "Aalaf — Mesaieed"
+      },
+      {
+        "label": "Vehicle / Trip",
+        "value": "_______________________________________"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "100 mm INSULATED SANDWICH PANEL — 2.90 m LENGTH\nJMBCS cold store sandwich panel, 100 mm, polyisocyanurate (PIR) core at 40–42 kg/m³, pre-painted galvanised steel both faces in RAL 9003 PE, with protective film\nCut length 2.90 m x standard 1.00 m module width",
+      "unit": "Sqm",
+      "qty": 72.5,
+      "pieces": "25"
+    },
+    {
+      "description": "100 mm INSULATED SANDWICH PANEL — 6.20 m LENGTH\nSame specification as above\nCut length 6.20 m x standard 1.00 m module width",
+      "unit": "Sqm",
+      "qty": 37.2,
+      "pieces": "6"
+    },
+    {
+      "description": "100 mm INSULATED SANDWICH PANEL — 2.50 m LENGTH\nSame specification as above\nCut length 2.50 m x standard 1.00 m module width",
+      "unit": "Sqm",
+      "qty": 7.5,
+      "pieces": "3"
+    }
+  ],
+  "notes": [
+    "THIS DELIVERY IS SANDWICH PANEL ONLY — THIRTY-FOUR (34) PIECES, 117.20 SQM IN ALL. It is a part delivery against your LPO 26-00330 and not the whole of our scope. The cold room door, the refrigeration machine and its components, the control panel and electrical works, the stainless steel shelving and the civil works with under-floor ventilation are all separate and will follow. Nothing in this note is a handover of the works or an acceptance that the installation is complete.",
+    "PLEASE CHECK BEFORE YOU SIGN, AND SIGN ONLY FOR WHAT YOU HAVE COUNTED. Count the pieces against the schedule above, check the cut lengths, and look over every panel for dents, edge damage, delamination, coating defects and foam voids, and that the protective film is intact. ANY SHORTAGE OR DAMAGE MUST BE WRITTEN ON THIS NOTE AT THE TIME OF OFFLOADING and signed by both of us. We cannot accept a claim for shortage or transit damage raised after the lorry has left.",
+    "THE CUT LENGTHS ABOVE ARE AS DELIVERED. Final setting-out at the room, and any trimming of panel to suit it, form part of our installation and are at our cost. Please do not cut, trim or alter any panel yourselves — a panel cut to the wrong length is scrap and cannot be replaced from this delivery.",
+    "STORING THE PANEL UNTIL WE INSTALL IT. Keep the panels FLAT, on level bearers clear of the ground, under cover and out of standing water, and LEAVE THE PROTECTIVE FILM ON until installation. Do not stand them on edge, do not stack anything on them, and do not let other trades walk on them. Once the panels have been offloaded and signed for they are in your care, and we cannot be responsible for damage, distortion or loss occurring at site before or during our installation.",
+    "WHAT THIS DELIVERY MEANS FOR THE ACCOUNT. Your agreed payment schedule is 30% advance, 25% on delivery of the panels, 25% on delivery of the machines and 20% on completion, testing and commissioning. The 30% advance of QAR 28,500.00 was received on 12-11-2026 under our receipt RCT-313/2026. THIS DELIVERY BRINGS THE 25% PANEL STAGE OF QAR 23,750.00 INTO EFFECT, and our invoice for it follows separately.",
+    "KINDLY RETURN ONE SIGNED COPY OF THIS NOTE. It is the proof of delivery and it is the document the panel-stage invoice is payable against. An unsigned note helps neither of us. We thank you."
+  ],
+  "notes_new_page": true
+}
