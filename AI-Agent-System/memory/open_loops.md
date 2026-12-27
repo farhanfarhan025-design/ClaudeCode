@@ -6936,3 +6936,58 @@ record it — this is the fourth job where the gauge is unverified.
 completion at the point of offloading, by whoever delivers and whoever receives, with the date
 written in at the time. Pre-applying Farhan's signature and seal would put his name on a delivery
 he did not attend and would weaken the note as evidence.
+
+---
+
+### OL-186 — Nobody at TNDK has ever seen CCC's LPO, and 101,400 turns on what it says
+**Owner:** Farhan · **Raised:** 2026-12-27 · **Value:** QAR 101,400 · **ASKED FOR TWICE IN OCTOBER, NEVER SUPPLIED**
+
+Farhan asked on 27-12 what the criterion for CCC's third payment is under their LPO. **The honest
+answer is that it is not known, and it cannot be known from anything in these records, because the
+LPO has never been supplied.** It was asked for on **20-10-2026** and again on **28-10-2026**
+(OL-114) and has not arrived.
+
+**WHAT IS ACTUALLY ON FILE**
+
+| | |
+|---|---|
+| Order | **LPO DIAR-L05531 MCR**, Consolidated Contractors, cold rooms at the CCC Labour Camp |
+| Contract | **253,500.00** |
+| Split | **30 / 30 / 30 / 10** — attributed to the LPO, but never read off it |
+| Received | 76,050 (first 30%, July 2026, no invoice or receipt on file) + 76,050 (INV-293, RCT-337) |
+| Outstanding | **101,400** — third 30% of 76,050 and 10% retention of 25,350 |
+
+**The payment-terms table carries the percentages and nothing else. It is the only client row in
+that table with no trigger events against it**, and that is not an oversight in the bookkeeping —
+it is because there is no source document to copy them from.
+
+**WHAT THE EVIDENCE SUPPORTS, AS DISTINCT FROM WHAT THE LPO SAYS**
+
+The second 30% was claimed on **material delivery**, citing DN-254/2026 of 28-10-2026 — 134 pieces,
+412.00 sqm. That was an inference at the time and OL-114 recorded it as one: *"the stage is
+inferred, not read."* **CCC then paid it in full on 21-12-2026 by cheque 00000919 with no query,
+no deduction and no request for further documentation.** That is good retrospective evidence that
+their accounts will accept a delivery or progress basis. **It is not proof of what the LPO
+requires**, and it does not tell us what the third stage attaches to.
+
+On the ordinary shape of a 30/30/30/10 schedule the stages run advance, delivery, completion of
+installation, and retention. **The works were reported complete on 28-09-2026**, so on that
+reading the third 30% is plainly due and has been due for three months. But that is reasoning from
+the shape of the numbers, not from the contract.
+
+**WHAT IS ALSO UNKNOWN, AND MATTERS JUST AS MUCH:** the retention terms. When is the 10% released
+— on final account, after a defects liability period, against a guarantee? None of it is recorded.
+A retention with no stated release condition is how 25,350 sits out a year.
+
+**WHAT TO DO**
+
+1. **Ask CCC for a copy of LPO DIAR-L05531 MCR.** Third time of asking. It is a one-line request
+   to the same people who have just paid 76,050 without argument, so it is not a difficult
+   conversation.
+2. **Chase the answer to RCT-337 note 3**, which already asks what certification, measurement or
+   documentation they need for the balance. That question went out on 21-12 and is unanswered.
+3. **Do not delay the third invoice waiting for either.** The works are complete and CCC have paid
+   promptly on a delivery-based claim once already. Raise the 76,050 on the completion of the
+   works, reference DN-254 and the completion date, and invite them to tell us if their procedure
+   requires anything more — exactly as INV-293 did, which worked.
+4. **When the LPO arrives, fill in the terms table properly** and reconcile the split against it.
