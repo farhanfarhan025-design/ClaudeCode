@@ -7091,3 +7091,42 @@ simply that nobody asks for it back.
 says 75%, their purchase order says 50%. **If Talabat insist on 50%, the security cheque must be
 exchanged for one at QAR 48,750 and this letter reissued.** Do not leave a 73,125 cheque standing
 against a 48,750 advance.
+
+---
+
+**UPDATE 27-12-2026 to OL-186 — a completion certificate is now out for CCC's signature.**
+
+**HO/TNDK/007/2026**, a **COMPLETION CERTIFICATE for the cold room sandwich panel works** under
+L.P.O. DIAR-L05531 MCR, has been issued, signed and sealed on TNDK's side and sent to CCC for their
+inspection and acceptance signature. It exists because OL-186 established that **we do not know
+what the third instalment attaches to**, and the practical answer to an unknown milestone is to put
+a signed certificate of the works in front of the client and let them accept it.
+
+**HOW IT IS BUILT, AND WHY THAT WAY.** It schedules eight items with a VERIFIED column against
+each — the 412.00 sqm in 134 pieces delivered under DN-254/2026, then erection of wall, ceiling and
+partition panel, coving and angles, sealing and vapour sealing, fixings, and inspection and site
+clearance. A tick-list is easier for a site engineer to sign than a paragraph, and it is far better
+evidence afterwards.
+
+**It is deliberately confined to the panel works.** Note 3 says in terms that it is **not** a
+certificate of practical completion of the whole contract, certifies no refrigeration, electrical,
+mechanical or civil works, and releases nothing in respect of defects. **Certifying more than we
+can evidence would be the quickest way to have the whole certificate refused**, and the panel works
+are what DN-254 and the records actually support.
+
+**Note 2 is the one that may decide whether it comes back.** It asks CCC, if anything is not as
+stated, to **strike it out, annotate it and sign the rest** rather than hold the certificate back.
+Most unsigned certificates are not refused, they are simply never returned.
+
+**The completion date is stated as 28-09-2026 per our records, with an invitation to amend it.**
+That is honest — it is Farhan's own report of completion — and it puts on the face of a document
+CCC will sign that the works have been finished for three months.
+
+**THE TWO OLD ASKS ARE REPEATED ON IT.** Note 5 asks again what certification, measurement or
+documentation their procedure requires — first asked on RCT-337 of 21-12, unanswered — and asks
+again for a copy of the LPO, now the third time of asking.
+
+**WHAT HAPPENS NEXT.** On the signed certificate, raise the third instalment of **76,050**. Do not
+wait for the LPO to arrive before invoicing; the same approach was taken on INV-293, which CCC paid
+in full without query. **The 25,350 retention still has no stated release condition and nothing
+issued here changes that** — it needs the LPO or a written answer from them.

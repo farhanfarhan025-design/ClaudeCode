@@ -1,0 +1,112 @@
+{
+  "type": "handover",
+  "badge": [
+    "COMPLETION",
+    "CERTIFICATE"
+  ],
+  "number": "HO/TNDK/007/2026",
+  "date": "27-12-2026",
+  "ref": "LPO DIAR-L05531 MCR",
+  "meta_labels": [
+    "CERTIFICATE NO",
+    "DATE",
+    "REF LPO"
+  ],
+  "currency": "QAR",
+  "notes_new_page": true,
+  "filename": "CompletionCertificate_HO-TNDK-007-2026_CCC_SandwichPanelWorks",
+  "sign_labels": [
+    "Certified complete by (TNDK)",
+    "Inspected & accepted by (CCC)"
+  ],
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "HANDOVER TO",
+    "name": "Consolidated Contractors Group S.A.L. (Offshore) — CCC",
+    "fields": [
+      "Doha, State of Qatar",
+      {
+        "label": "Order",
+        "value": "L.P.O. DIAR-L05531 MCR — cold rooms, CCC Labour Camp. Contract value QAR 253,500.00"
+      },
+      {
+        "label": "Works certified",
+        "value": "THE COLD ROOM SANDWICH PANEL WORKS — supply, erection and completion. See note 3 for what is NOT certified here"
+      },
+      {
+        "label": "Material reference",
+        "value": "Delivered under our delivery note DN-254/2026 — 412.00 sqm in 134 pieces"
+      },
+      {
+        "label": "Date of completion",
+        "value": "28-09-2026 per our records — kindly confirm, or amend on this certificate if your records differ"
+      },
+      {
+        "label": "Site representative",
+        "value": "Name: _______________________  Designation: _______________________"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "SANDWICH PANEL SUPPLIED AND DELIVERED TO SITE — 100 mm insulated panel, 412.00 sqm in 134 pieces: 3.00 m x 111, 2.00 m x 12 and 5.00 m x 11, at the standard 1.00 m module width, delivered under our delivery note DN-254/2026",
+      "unit": "Sqm",
+      "qty": 412.0,
+      "result": "Delivered"
+    },
+    {
+      "description": "WALL PANEL ERECTED — set out to the room lines, erected, plumbed, aligned and cam-locked, with all joints drawn up and closed",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "CEILING PANEL INSTALLED — laid, aligned and jointed, with support and suspension as required and joints closed",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "PARTITION PANEL INSTALLED — erected, aligned and jointed to the wall and ceiling panels",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "ALUMINIUM COVING, CORNER ANGLES AND TRIM — sanitary coving at the wall-to-floor and wall-to-ceiling junctions, corner angles and capping at all external corners",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "SEALING AND VAPOUR SEALING — food-grade silicone sealant to all panel joints and junctions, expanding PU foam to joint backing, and a continuous vapour seal at the panel-to-floor interface",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "FIXINGS AND FASTENINGS — stainless steel rivets, screws and washers throughout, panels fixed and secured",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    },
+    {
+      "description": "INSPECTION AND SITE CLEARANCE — panels inspected for dents, edge damage, delamination and coating defects, protective film removed, and offcuts, film and packing cleared from the work area",
+      "unit": "Lot",
+      "qty": 1,
+      "result": "Complete"
+    }
+  ],
+  "notes": [
+    "THIS CERTIFIES THAT THE COLD ROOM SANDWICH PANEL WORKS UNDER L.P.O. DIAR-L05531 MCR ARE COMPLETE. The panel scheduled above — 412.00 sqm in 134 pieces, delivered under our delivery note DN-254/2026 — has been erected, aligned, coved, sealed, vapour sealed, fixed and inspected, and the work area cleared. Our records show completion on 28-09-2026. Kindly inspect against the schedule and sign where indicated.",
+    "IF ANYTHING IS NOT AS STATED, MARK IT ON THIS CERTIFICATE RATHER THAN HOLD THE CERTIFICATE BACK. Strike out or annotate any line you do not accept, note what you require, and sign the remainder. A certificate returned with a comment tells us what to put right; one not returned tells us nothing and delays us both.",
+    "WHAT THIS DOES NOT COVER. It is confined to the sandwich panel works scheduled above. It is NOT a certificate of practical completion of the whole contract, it certifies no refrigeration, electrical, mechanical or civil works, and it does not release us from our obligations for defects in the panel works. Any other element will be certified separately when it is done.",
+    "WHY WE ASK FOR IT. This certificate is issued in support of the third instalment. Of the 30 / 30 / 30 / 10 schedule, the advance and the second 30% are received — the latter under INV-293/2026, settled by your cheque 00000919 on 21-12-2026, with our thanks. A signed certificate of the works is the evidence your accounts will want before the third is released.",
+    "TWO REQUESTS STILL OPEN, AND BOTH WOULD SAVE TIME. On our receipt RCT-337/2026 of 21-12-2026 we asked what certification, measurement or documentation your procedure requires for the remaining instalments; we have had no answer. IF THIS IS NOT THE FORM YOU NEED, TELL US WHAT IS and we shall produce it by return. A copy of L.P.O. DIAR-L05531 MCR would also help — it has been requested before and we do not hold one. Please return one signed and stamped copy to farhan@dctsqatar.com."
+  ]
+}
