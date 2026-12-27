@@ -133,6 +133,21 @@ TYPES = {
         "money": True,
         "sign": "sales",
     },
+    "letter": {
+        # Correspondence on the company's letterhead, for the things that are not an invoice,
+        # a quotation or an order: an undertaking, a confirmation, a withdrawal, a release.
+        # The letter series has shared the quotation serial since LTR/DCTS/247 and 248, but
+        # had no entry here, so those two were produced outside this renderer. Added
+        # 27 December 2026 for LTR/DCTS/267, the Talabat guarantee-cheque undertaking.
+        # The substance of a letter is its notes; the table carries whatever is being
+        # scheduled, such as the particulars of an instrument handed over, and may be empty.
+        "badge": ["LETTER"],
+        "party": "TO",
+        "meta": ["REFERENCE", "DATE", "SUBJECT"],
+        "counterparty": "ADDRESSEE",
+        "money": False,
+        "sign": "sales",
+    },
     "work_order": {
         # The sheet the technicians carry to site. Same house format so a job that starts as a
         # quotation ends as a signed record without anything being retyped: the scope becomes

@@ -1,0 +1,55 @@
+{
+  "type": "letter",
+  "number": "LTR/DCTS/267/2026",
+  "date": "27-12-2026",
+  "ref": "SECURITY CHEQUE — NOT FOR PRESENTATION",
+  "currency": "QAR",
+  "notes_new_page": true,
+  "filename": "Letter_LTR-DCTS-267-2026_Talabat_GuaranteeCheque_NotForPresentation",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "TO",
+    "name": "Talabat Mart – Qatar",
+    "fields": [
+      "Building 190, Al Shageya St, Zone 61, 27th & 28th Floor, Borooq Tower, West Bay, Doha, State of Qatar",
+      {
+        "label": "Kind attention",
+        "value": "Mr. Shan — Senior Specialist Procurement  |  Copy: procurement@talabat.com"
+      },
+      {
+        "label": "Subject",
+        "value": "SECURITY CHEQUE NO. 01000502 HANDED TO YOU AS GUARANTEE ONLY — IT IS NOT TO BE PRESENTED OR DEPOSITED"
+      },
+      {
+        "label": "Against",
+        "value": "Our invoice INV-342/2026 — 75% advance of QAR 73,125.00 under your P.O. DMQA-005871"
+      },
+      {
+        "label": "Project",
+        "value": "AL GHARRAFA — one (1) chiller room and one (1) freezer room, order value QAR 97,500.00"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "ONE (1) CHEQUE, DELIVERED TO YOU AS SECURITY AND FOR NO OTHER PURPOSE\nCheque number — 01000502\nDrawn on — The Commercial Bank (P.S.Q.C.), Grand Hamad Branch, Doha, State of Qatar\nAccount — 4010-777739-001, in the name of The New Doha Kitchen Equipment Services W.L.L.\nPayee — TALABAT FOR SERVICES\nAmount — QAR 73,125.00 (Qatari Riyals Seventy-Three Thousand One Hundred and Twenty-Five only)\nDate on the cheque — 27-12-2026\nSecures — the 75% advance under our invoice INV-342/2026 against your purchase order DMQA-005871 dated 24-12-2026, and nothing else",
+      "unit": "No.",
+      "qty": 1
+    }
+  ],
+  "notes": [
+    "THIS CHEQUE IS A SECURITY. IT IS NOT A PAYMENT. We hand you cheque no. 01000502, described above, at your request and SOLELY AS SECURITY for the 75% advance payment of QAR 73,125.00 invoiced under our INV-342/2026 against your purchase order DMQA-005871. It is not a payment, a part-payment, a settlement, a deposit or a discharge of any sum owed by us to you, and it creates no debt. It stands as security only, and only for so long as that advance remains unrecovered by performance of the works.",
+    "IT IS NOT TO BE PRESENTED, AND THIS IS THE WHOLE PURPOSE OF THIS LETTER. The cheque SHALL NOT be presented, deposited, banked, cashed, cleared, negotiated, discounted, endorsed, pledged, assigned or transferred to any person, and SHALL NOT be used for any purpose other than the security described above. It is personal to you and is not transferable to any other entity, company, affiliate, bank or third party.",
+    "WHAT MUST HAPPEN BEFORE THE CHEQUE MAY EVER BE PRESENTED. Should you at any time consider that a circumstance has arisen entitling you to call on this security, YOU WILL FIRST NOTIFY US IN WRITING BY EMAIL TO farhan@dctsqatar.com AND BY TELEPHONE ON 7706 0676, stating the reason relied upon and the amount claimed, AND YOU WILL ALLOW US NOT LESS THAN SEVEN (7) WORKING DAYS FROM THAT NOTICE to answer it or to put the matter right. NO PRESENTATION SHALL BE MADE WITHOUT THAT NOTICE AND WITHOUT THAT PERIOD HAVING EXPIRED. Presentation without prior notice would be contrary to the basis on which this cheque is given and on which you accept it.",
+    "WHEN THE CHEQUE IS TO BE RETURNED TO US. The cheque is to be returned to us intact and uncancelled, by hand or by courier, immediately upon the earliest of: (a) completion of the works and their handover to you; (b) the advance having been wholly recovered through the progress of the works; (c) your issuing of any replacement security in its place; or (d) the cancellation or termination of the order for any reason. We may also ask for its return at any time by giving you a replacement security of equivalent value.",
+    "THE CHEQUE SECURES THIS ORDER AND NOTHING ELSE. It does not secure, and may not be applied against, any other invoice, order, project, claim, counterclaim, set-off or liability between us, whether now existing or arising in the future, and whether with your company or with any affiliate of it. Any sum recovered under it is limited to the amount of the advance then outstanding, and in no circumstance may it exceed QAR 73,125.00.",
+    "VALIDITY. A cheque in the State of Qatar is valid for six (6) months from its date. This cheque is dated 27-12-2026 and therefore lapses on or about 27-06-2027. We ask that it be returned to us before that date in accordance with note 4, and we shall not be asked to replace it except on the terms set out in this letter.",
+    "ONE POINT ON THE NAME, WHICH WE RAISE NOW RATHER THAN LATER. Your purchase order and our invoice are in the name of TALABAT MART – QATAR, while the cheque has been drawn, at your instruction, in favour of TALABAT FOR SERVICES. KINDLY CONFIRM IN WRITING THAT THESE ARE THE SAME ENTITY, or tell us which name the security is to be held in, and we shall exchange the cheque at once. We raise it only so that the security sits with the same party we are contracting with.",
+    "KINDLY ACKNOWLEDGE. We should be grateful if you would countersign the copy of this letter enclosed and return it to us, confirming your acceptance of the terms on which the cheque is held. THE CHEQUE IS GIVEN AND ACCEPTED ON THESE TERMS, AND ON NO OTHERS. We thank you for your order and we look forward to carrying out the works at Al Gharrafa to your complete satisfaction."
+  ]
+}
