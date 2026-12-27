@@ -7042,3 +7042,52 @@ the 182.96 sqm panel quantity follows the external reading. Built to the interna
 requirement is about **192.6 sqm — roughly 9.6 sqm more, around QAR 920.** Lump sum, so it is ours.
 Note 6 of the invoice states the internal reading governs and the price does not change. **This is
 the second job in two weeks with the same defect; fix the template.**
+
+---
+
+### OL-188 — A 73,125 security cheque is out of the door on TNDK's own account
+**Owner:** Farhan · **Raised:** 2026-12-27 · **Value:** QAR 73,125 contingent · **THE LETTER IS THE ONLY THING STANDING BETWEEN US AND THAT CHEQUE**
+
+Talabat asked for a guarantee cheque against the advance. **Cheque no. 01000502**, drawn on our own
+Commercial Bank account **4010-777739-001**, payee **TALABAT FOR SERVICES**, **QAR 73,125.00**,
+dated 27-12-2026, covered by **LTR/DCTS/267/2026**.
+
+**WHAT THE LETTER DOES.** It states the cheque is security and not a payment; that it shall not be
+presented, deposited, banked, negotiated, discounted, endorsed, pledged or transferred to anyone;
+that before any presentation Talabat must give **written notice by email AND by telephone, with not
+less than seven (7) working days** for us to answer it or put the matter right; that it is
+returnable intact on handover, on recovery of the advance, on replacement or on cancellation; that
+it secures **this order and nothing else** and can never exceed 73,125; and that it lapses around
+27-06-2027, six months from its date.
+
+**THE THREE THINGS THAT MATTER NOW**
+
+**1. GET THE COUNTERSIGNED COPY BACK.** Note 8 asks Talabat to countersign and return. **Until that
+arrives the terms are ours alone, not an agreed bilateral undertaking.** A security cheque with an
+unacknowledged covering letter is worth a good deal less than one with an acknowledged letter.
+Chase it, and do not treat this as closed until it is in the file.
+
+**2. THE CHEQUE MUST ACTUALLY CARRY THE DATE 27-12-2026.** The cheque was photographed blank. The
+letter is written on the footing that it is dated 27-12-2026, which is what starts the six-month
+limitation. **An undated security cheque never lapses and can be presented at any time, years
+later.** That is a materially worse position. If a different date is written on it, the letter must
+be reissued to match.
+
+**3. THE PAYEE IS NOT THE PARTY WE CONTRACTED WITH.** The purchase order and INV-342 are with
+**TALABAT MART – QATAR**. The cheque is drawn in favour of **TALABAT FOR SERVICES**. Those are not
+the same name. Note 7 asks them to confirm in writing that they are the same entity, or to say
+which name the security should be in, and offers to exchange the cheque at once. **Security held by
+a different legal person from the one you contracted with is worth arguing about later and costs
+nothing to fix now.**
+
+**THE BACKGROUND RISK, STATED ONCE.** In the State of Qatar a dishonoured cheque is not only a civil
+matter. Giving a security cheque on the terms of a covering letter is ordinary commercial practice
+here, but **the protection lies entirely in that letter and in their acknowledgement of it.** Keep
+the original letter, the countersigned copy and a photograph of the completed cheque together in the
+file, and **diarise the return of the cheque at handover** — the commonest way these go wrong is
+simply that nobody asks for it back.
+
+**STILL OPEN BEHIND ALL OF THIS.** The advance percentage itself is unsettled (OL-187): our SQ167
+says 75%, their purchase order says 50%. **If Talabat insist on 50%, the security cheque must be
+exchanged for one at QAR 48,750 and this letter reissued.** Do not leave a 73,125 cheque standing
+against a 48,750 advance.
