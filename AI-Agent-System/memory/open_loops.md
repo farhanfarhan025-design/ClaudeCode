@@ -7130,3 +7130,47 @@ again for a copy of the LPO, now the third time of asking.
 wait for the LPO to arrive before invoicing; the same approach was taken on INV-293, which CCC paid
 in full without query. **The 25,350 retention still has no stated release condition and nothing
 issued here changes that** — it needs the LPO or a written answer from them.
+
+---
+
+### OL-189 — Nexom paid on 22-12 and we told them on 27-12 that they hadn't
+**Owner:** Farhan · **Raised:** 2026-12-28 · **Value:** QAR 12,150 received · **MY ERROR, CORRECTED ON THE FACE OF THE RECEIPT**
+
+**RCT-343/2026** issued for **12,150.00** — Commercial Bank transfer **221226B1576**, corporate CL763,
+released 22-12-2026 at 21:06, **Corporate Status PROCESSED, value date AND processed date both
+22-12-2026**, commission nil. It settles **INV-341/2026 in full** and discharges the 50% advance.
+It is the best-evidenced receipt of the month: processed status filled, both dates filled, debit
+and beneficiary accounts shown, no realisation pending.
+
+**Nexom paid on the same day the invoice was issued.** INV-341 went out on 22-12; the transfer was
+released that evening.
+
+**AND THAT IS THE PROBLEM, BECAUSE WE DID NOT KNOW.** Their bank advice did not reach us until
+28-12. In the meantime, on 27-12, delivery note **DN-256/2026** went out carrying note 5:
+*"OUR INVOICE INV-341/2026 FOR THE 50% ADVANCE OF QAR 12,150.00 REMAINS OUTSTANDING and we should
+be grateful for it."* **That was untrue when it was written — the money had been in TNDK's account
+for five days.**
+
+The records said received = 0, and they said it because nobody had entered the payment, not because
+the payment had not been made. **The wording was mine and the error is recorded as mine.**
+
+**IT IS CORRECTED ON THE FACE OF THE RECEIPT, UNPROMPTED.** Note 4 of RCT-343 withdraws the
+statement in terms, apologises for it, and says their account was never in arrears and their
+payment record on this order is exemplary. **That is the right way round: a client who pays the
+same day should not be reminded about arrears, and the correction should not wait for them to
+complain.** If DN-256 has already gone to Nexom, send the receipt now and let note 4 do its work;
+if it has not gone yet, send them together.
+
+**THE LESSON, AND IT IS NOT A SMALL ONE.** A payment can be in the bank for five days before it
+reaches these records, and in that window any document that states an account position will state
+it wrongly. **Before any document asserts that a sum is outstanding, check the bank, not the
+ledger.** Dunning a client who has already paid costs more goodwill than the chase was ever worth.
+
+**WHAT IS NOW DUE.** The panel was delivered on 27-12 under DN-256, so the **45% materials stage of
+QAR 10,935.00 has fallen due and is not yet invoiced.** Note 3 of the receipt tells Nexom so and
+asks for the signed delivery note, which is what that stage is payable against. Balance on the
+order QAR 12,150.00 — 10,935 at materials and 1,215 at handover.
+
+**One minor thing for their end.** Their advice carries no invoice number — beneficiary reference
+"INVOICE", customer reference "AGANIST INVOICE" — and labels the specific purpose "Maintenance
+Payment", which this contract is not. Note 5 asks them to quote the invoice number in future.

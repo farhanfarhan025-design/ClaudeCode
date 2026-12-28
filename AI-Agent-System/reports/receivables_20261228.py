@@ -43,10 +43,10 @@ ROWS = [
      "WON 24-12 on P.O. DMQA-005871 against our SQ167. INV-342 of 27-12 for the 75% advance of 73,125. "
      "CAUTION: their PO states 50% advance, our quotation 75%. The conflict is declared on the invoice "
      "with an offer to reissue at 48,750. If 50% prevails, invoiced drops to 48,750. See OL-187."),
-    ("M/s. Nexom Trading and Contracting", "Chiller room 3.00 x 2.30 x 2.40 m internal", 24300, 0, 12150, 12150,
-     "INV-333 at 75% (18,225) WITHDRAWN 22-12, nothing received against it, replaced by INV-341 at 50% "
-     "(12,150) at Nexom's request. Count one or the other, never both. Revised schedule 50/45/5: the 25% "
-     "came out of the advance and went to the MATERIALS stage, not the final 5%. 6,075 less up front."),
+    ("M/s. Nexom Trading and Contracting", "Chiller room 3.00 x 2.30 x 2.40 m internal", 24300, 12150, 0, 12150,
+     "50% ADVANCE RECEIVED IN FULL 22-12 by transfer 221226B1576, processed, RCT-343 \u2014 paid the same day "
+     "INV-341 was issued. Panel delivered 27-12 under DN-256, so the 45% materials stage of 10,935 has "
+     "fallen due and is NOT YET INVOICED. Then 1,215 at handover."),
     ("M/s. Dana Hypermarket", "Service call \u2014 electrical rectification + isolator", 450, 0, 450, 0,
      "INV-340 of 22-12, due on presentation. SAME DATE as INV-339 but a separate job; each invoice names "
      "the other and says both are payable. Isolator supplied and included. See OL-182."),
