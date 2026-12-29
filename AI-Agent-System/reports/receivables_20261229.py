@@ -7,10 +7,11 @@ q = lambda n: "{:,.2f}".format(n)
 
 # client, project, contract, received, invoiced_unpaid, not_invoiced, note
 ROWS = [
-    ("Consolidated Contractors (CCC)", "Cold rooms \u2014 CCC Labor Camp", 253500, 152100, 0, 101400,
-     "INV-293 SETTLED IN FULL 21-12 by QNB cheque 00000919 for 76,050 (RCT-337) \u2014 not post-dated, bank it. "
-     "Works complete since 2026. The remaining 101,400 \u2014 third 30% of 76,050 and 10% retention of 25,350 \u2014 "
-     "has STILL never been invoiced. CCC pay promptly when invoiced; nobody has asked. See OL-179."),
+    ("Consolidated Contractors (CCC)", "Cold rooms \u2014 CCC Labor Camp", 253500, 152100, 76050, 25350,
+     "THIRD INSTALMENT INVOICED 29-12 under INV-344 for 76,050, pitched on completion of the works on "
+     "28-09, evidenced by DN-254 and completion certificate HO/TNDK/007 (with CCC for counter-signature). "
+     "Same figure as INV-293 because both stages are 30% \u2014 the invoice warns it is not a duplicate. "
+     "Only the 10% retention of 25,350 then remains, release condition still unknown. See OL-186."),
     ("M/s. Q Fish Trading", "Freezer room enlargement, 1,512 cbm", 150000, 120000, 30000, 0,
      "Complete and handed over 05-12 (HO/TNDK/004). INV-327 is a consolidated final invoice of 30,000 "
      "covering both remaining stages and replacing INV-321. Nothing further will be invoiced."),

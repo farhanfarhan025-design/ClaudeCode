@@ -7174,3 +7174,47 @@ order QAR 12,150.00 — 10,935 at materials and 1,215 at handover.
 **One minor thing for their end.** Their advice carries no invoice number — beneficiary reference
 "INVOICE", customer reference "AGANIST INVOICE" — and labels the specific purpose "Maintenance
 Payment", which this contract is not. Note 5 asks them to quote the invoice number in future.
+
+---
+
+**UPDATE 29-12-2026 to OL-186 — the third instalment is finally invoiced, three months after completion.**
+
+**INV-344/2026** raised for **76,050.00**, the third 30% under L.P.O. DIAR-L05531 MCR. The works
+were completed on **28-09-2026**. This money has been earned and uninvoiced for three months, for
+no reason other than that nobody raised the paper.
+
+| | QAR |
+|---|---|
+| Contract | 253,500.00 |
+| Received: first 30%, July 2026 | 76,050.00 |
+| Received: second 30%, INV-293 / RCT-337 | 76,050.00 |
+| **This invoice, third 30%** | **76,050.00** |
+| Then remaining: 10% retention | 25,350.00 |
+
+**THE ONE REAL RISK ON THIS DOCUMENT IS THAT IT LOOKS LIKE A DUPLICATE, AND IT IS GUARDED
+ACCORDINGLY.** Both the second and the third stages are 30% of the same contract, so **both
+invoices carry the identical figure of 76,050.00**. A clerk in a large contractor's accounts
+department seeing a second invoice for exactly 76,050 from the same supplier will very reasonably
+suspect a re-presentation. So the party block carries a **"NOT a duplicate"** line, and note 1 is
+headed **PLEASE READ THIS NOTE FIRST**: it states that INV-293/2026 was the second 30%, that CCC
+settled it on 21-12-2026 by cheque **00000919**, that this is the third, and that it should be
+posted to the third stage and not against INV-293, which is closed. Same defence used on Gozl
+INV-322 and Q Fish INV-327.
+
+**IT IS PITCHED ON COMPLETION AND THE EVIDENCE IS NAMED ON ITS FACE.** Materials under
+**DN-254/2026** (412.00 sqm, 134 pieces); works under **COMPLETION CERTIFICATE HO/TNDK/007/2026**
+of 27-12-2026, which is with CCC for counter-signature. Note 3 says that if their procedure needs
+the counter-signed certificate before release, returning it will let the invoice be settled at
+once — which turns a possible objection into a simple request.
+
+**THE TWO OLD ASKS ARE REPEATED FOR THE THIRD AND FOURTH TIME.** What certification their procedure
+requires (first asked on RCT-337 of 21-12, unanswered), and a copy of the LPO. Neither has come.
+
+**AND NOTE 5 OPENS THE RETENTION QUESTION DELIBERATELY EARLY.** After this invoice only
+**25,350** remains, and **nothing anywhere records how or when it is released**. The invoice asks
+CCC directly whether it falls due on final account, on expiry of a defects liability period,
+against a guarantee or otherwise, and from what date any such period runs. **Asking now, while the
+works are fresh and they are being invoiced anyway, is far easier than asking in six months.**
+
+**On the precedent, this should be paid.** INV-293 was also pitched on evidence rather than on a
+milestone read from the LPO, and CCC paid it in full, promptly, without query or deduction.

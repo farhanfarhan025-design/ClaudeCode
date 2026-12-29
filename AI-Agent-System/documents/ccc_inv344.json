@@ -1,0 +1,72 @@
+{
+  "type": "invoice",
+  "badge": [
+    "THIRD",
+    "INSTALMENT"
+  ],
+  "number": "INV-344/2026",
+  "date": "29-12-2026",
+  "ref": "Your L.P.O. DIAR-L05531 MCR",
+  "currency": "QAR",
+  "notes_new_page": true,
+  "filename": "Invoice_INV-344-2026_CCC_ThirdInstalment_76050",
+  "payee_name": "The New Doha Kitchen Equipment Services W.L.L.",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "BILL TO",
+    "name": "Consolidated Contractors Group S.A.L. (Offshore) — CCC",
+    "fields": [
+      "Doha, State of Qatar",
+      {
+        "label": "Project",
+        "value": "Supply, installation, testing and commissioning of cold rooms — CCC Labour Camp"
+      },
+      {
+        "label": "Your order",
+        "value": "L.P.O. DIAR-L05531 MCR  |  Contract value QAR 253,500.00  |  Terms 30 / 30 / 30 / 10"
+      },
+      {
+        "label": "Stage",
+        "value": "THIRD INSTALMENT — 30% of the contract value. Works completed 28-09-2026"
+      },
+      {
+        "label": "NOT a duplicate",
+        "value": "THIS IS NOT A RE-PRESENTATION OF INV-293/2026, WHICH WAS THE SECOND 30% AND IS PAID IN FULL — SEE NOTE 1"
+      },
+      {
+        "label": "After this invoice",
+        "value": "QAR 25,350.00 remains, being the final 10% retention"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "THIRD INSTALMENT — 30% OF THE CONTRACT VALUE\nThird of four instalments under your L.P.O. DIAR-L05531 MCR for the supply, installation, testing and commissioning of the cold rooms at the CCC Labour Camp, the works having been completed on 28-09-2026.\nMATERIALS: delivered to site under our delivery note DN-254/2026 — 100 mm insulated sandwich panel, 412.00 sqm in 134 pieces (3.00 m x 111, 2.00 m x 12 and 5.00 m x 11), together with coving, corner angles, silicone, PU foam and fixings.\nWORKS: the cold room sandwich panel works — erection of the wall, ceiling and partition panel, aluminium coving and angles, sealing and vapour sealing, fixings, inspection and site clearance — certified complete under our COMPLETION CERTIFICATE HO/TNDK/007/2026 of 27-12-2026, which is with you for counter-signature.\nContract value QAR 253,500.00 — this invoice covers the third 30%.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 76050.0
+    }
+  ],
+  "grand_total_label": "AMOUNT NOW DUE",
+  "bank": {
+    "Bank": "The Commercial Bank (P.S.Q.C.), Grand Hamad Branch – 4010",
+    "Account Name": "The New Doha Kitchen Equipment Services W.L.L.",
+    "Account Number": "4010-777739-001",
+    "IBAN": "QA06 CBQA 0000 0000 4010 7777 3900 1",
+    "SWIFT / BIC": "CBQAQAQA",
+    "Currency": "Qatari Riyal (QAR)"
+  },
+  "notes": [
+    "PLEASE READ THIS NOTE FIRST — THIS IS THE THIRD INSTALMENT AND NOT A SECOND PRESENTATION OF AN INVOICE YOU HAVE ALREADY PAID. Both the second and the third instalments are 30% of QAR 253,500.00 and both are therefore QAR 76,050.00, so the two invoices carry the same figure. THEY ARE DIFFERENT CLAIMS. Our invoice INV-293/2026 of 29-10-2026 was the SECOND 30%, and you settled it in full on 21-12-2026 by your cheque no. 00000919, for which we thank you. THIS invoice, INV-344/2026, is the THIRD 30%. Kindly post it to the third stage and not against INV-293/2026, which is closed.",
+    "THE ACCOUNT ON THIS CONTRACT, IN FULL. Contract value QAR 253,500.00 under your L.P.O. DIAR-L05531 MCR, payable 30% / 30% / 30% / 10%. RECEIVED TO DATE QAR 152,100.00 — the first 30% of QAR 76,050.00 in July 2026, and the second 30% of QAR 76,050.00 under INV-293/2026, receipted by us under RCT-337/2026. THIS INVOICE, the third 30%, QAR 76,050.00. AFTER PAYMENT OF IT, QAR 25,350.00 WILL REMAIN, being the final 10% retention, and nothing else is or will be outstanding.",
+    "THE EVIDENCE OF THE WORKS, SO THAT YOUR ACCOUNTS NEED ASK US FOR NOTHING FURTHER. Materials: our delivery note DN-254/2026, 412.00 sqm of 100 mm insulated sandwich panel in 134 pieces. Works: our COMPLETION CERTIFICATE HO/TNDK/007/2026 of 27-12-2026, signed and sealed by us and sent to you for inspection and counter-signature, scheduling the erection, coving, sealing, vapour sealing, fixings and clearance item by item. THE WORKS WERE COMPLETED ON 28-09-2026. If your procedure requires the counter-signed certificate before release, kindly return it and this invoice can be settled at once.",
+    "TWO REQUESTS WE HAVE MADE BEFORE AND MAKE AGAIN, BECAUSE THEY WOULD SAVE US BOTH TIME. First, on our receipt RCT-337/2026 of 21-12-2026 we asked what certification, measurement or documentation your procedure requires for the remaining instalments. We have had no answer. IF THIS INVOICE AND THE COMPLETION CERTIFICATE ARE NOT THE FORM YOU NEED, TELL US WHAT IS and we shall produce it by return. Second, we should be grateful for a copy of L.P.O. DIAR-L05531 MCR. It has been requested before and we do not appear to hold one, and we should like our records to match yours.",
+    "THE FINAL 10% RETENTION OF QAR 25,350.00. We should also be grateful to know the basis on which it is released — whether on final account, on expiry of a defects liability period, against a guarantee, or otherwise — and the date from which any such period runs. We raise it now, while the works are fresh, rather than in six months' time when it is harder for everyone to establish.",
+    "Payment due on presentation of this invoice. Payment may be made by cheque or bank transfer to the account shown above; cheques to be drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., with no word between Equipment and Services, as your previous cheques have correctly been drawn. Kindly quote INV-344/2026 as the reference. We thank you for a contract settled promptly at every stage so far."
+  ]
+}
