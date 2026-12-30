@@ -40,6 +40,10 @@ ROWS = [
      "are 50/30/20, not the 75/20/5 on the long-form quotation. Advance is 55,000; 50,000 received 10-12 by "
      "transfer 101226A8057 (processed), so 5,000 of the advance is still due on INV-331. LPO-225 is this job’s "
      "panel and buys 0.30 mm facing against the 0.5 mm PPGI sold — see OL-175."),
+    ("Global Mechanical Engineering (GMEC)", "Ras Laffan \u2014 portable freezer + SS304 shelving", 76000, 0, 38000, 38000,
+     "WON 29-12 on L.P.O. GME/LPO/71652/26 against SQ162 Rev. 8. INV-345 of 30-12 for the 50% advance. "
+     "On THEIR terms: 50/50, balance after testing and commissioning, payable within 30 days of invoice. "
+     "WATCH: 10-day delivery by 10-01-2027 with a 500/day penalty against our quoted 14-18 days. See OL-190."),
     ("Talabat Mart \u2013 Qatar", "Al Gharrafa \u2014 chiller room + freezer room + civil works", 97500, 0, 73125, 24375,
      "WON 24-12 on P.O. DMQA-005871 against our SQ167. INV-342 of 27-12 for the 75% advance of 73,125. "
      "CAUTION: their PO states 50% advance, our quotation 75%. The conflict is declared on the invoice "

@@ -1,0 +1,73 @@
+{
+  "type": "invoice",
+  "badge": [
+    "ADVANCE",
+    "INVOICE"
+  ],
+  "number": "INV-345/2026",
+  "date": "30-12-2026",
+  "ref": "Your L.P.O. GME/LPO/71652/26",
+  "currency": "QAR",
+  "notes_new_page": true,
+  "filename": "Invoice_INV-345-2026_GMEC_RasLaffan_PortableFreezer_50pctAdvance",
+  "payee_name": "The New Doha Kitchen Equipment Services W.L.L.",
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "BILL TO",
+    "name": "Global Mechanical Engineering Co. W.L.L. (GMEC)",
+    "fields": [
+      "P.O. Box 38340, Doha, State of Qatar  |  C.R. 34038",
+      {
+        "label": "Your order",
+        "value": "L.P.O. GME/LPO/71652/26 dated 29-12-2026  |  MSR 5357  |  Order value QAR 76,000.00, received with thanks"
+      },
+      {
+        "label": "Our quotation",
+        "value": "QUT/DCTS/SQ162/2026 Rev. 8 — sub-total 84,000.00 less special discount 8,000.00 = 76,000.00"
+      },
+      {
+        "label": "Project",
+        "value": "RAS LAFFAN PETROCHEMICALS PROJECT, Project No. GP-356 — one (1) portable freezer cold room with SS 304 shelving"
+      },
+      {
+        "label": "Stage",
+        "value": "FIRST INSTALMENT — 50% advance, per YOUR L.P.O. terms. See note 1"
+      },
+      {
+        "label": "Site supervisor",
+        "value": "Mr. Mintu"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "ADVANCE PAYMENT — 50% OF THE ORDER VALUE\nFirst instalment against your L.P.O. GME/LPO/71652/26 of 29-12-2026, placed on our quotation QUT/DCTS/SQ162/2026 Rev. 8, for the supply, fabrication, installation, testing and commissioning of ONE (1) PORTABLE (MOVABLE) FREEZER COLD ROOM on a hot-dip galvanised steel structural base frame, with SS 304 shelving:\n• FREEZER COLD ROOM — external 6,000 x 2,500 x 2,500 mm, internal clear 5,800 x 2,300 x 2,280 mm, net volume approx. 30.4 cbm, operating at –18 °C. 100 mm PIR sandwich panel to walls, ceiling and floor (72.50 sqm), 0.5 mm PPGI both faces RAL 9002, cam-lock jointed, with coving, corner angles, PPGI flashing and silicone sealing.\n• BASE FRAME — hot-dip galvanised steel: RHS 100 x 50 x 3 mm perimeter beams with cross members at 500 mm centres, eight (8) SHS 100 x 100 x 4 mm legs at 2000 mm centres with 200 x 200 x 10 mm base plates and four (4) lifting lugs.\n• INSULATED FLOOR SYSTEM over the frame — 15.00 sqm of 100 mm PIR floor panel, 18 mm marine plywood (WBP) and 1.5 mm aluminium chequered plate.\n• DOOR — one (1) hinged freezer door, 900 x 1900 mm clear opening, 92 mm blade, heated frame and CSI handle with inside release to EN 179, with a clear PVC strip curtain.\n• REFRIGERATION — one (1) DORIN (Italy) AU-H300CS condensing unit, 3 HP, 3.67 kW at –25 °C evaporating / 45 °C ambient, on R404A, on a GI bracket with canopy, with a TECUMSEH (France) TME-L-4.3/15 unit cooler (4.3 kW, ΔT 7K) with electric defrost coil and tray, copper piping, Armaflex insulation, valves, filter drier, sight glass and insulated drain line with heater tape.\n• ELECTRICAL — digital control panel with temperature controller, defrost timer and all safeties, three (3) vapour-proof LED IP65 lights, one (1) heated pressure relief valve, door frame heater and complete electrical works brought to a single isolator at the room.\n• SS 304 SHELVING — 3-tier C-type to drawing TNDK/GM/DWG-002 Rev 00: S1 and S2 along both long walls 5,700 x 500 x 1,400 mm and S3 across the rear wall 1,200 x 500 x 1,400 mm, 27 Nos. 1.2 mm SS 304 shelf panels, 24 Nos. 38 x 38 SS 304 uprights, tiers at 250 / 800 / 1350 mm, approx. 150 kg UDL per shelf.\n• Transportation of the complete unit to site, testing, commissioning, mobilisation, lifting and placing at site, and handover with operation training.\nOrder value QAR 76,000.00 — this invoice covers the 50% advance.",
+      "unit": "Lot",
+      "qty": 1,
+      "rate": 38000.0
+    }
+  ],
+  "grand_total_label": "AMOUNT NOW DUE",
+  "bank": {
+    "Bank": "The Commercial Bank (P.S.Q.C.), Grand Hamad Branch – 4010",
+    "Account Name": "The New Doha Kitchen Equipment Services W.L.L.",
+    "Account Number": "4010-777739-001",
+    "IBAN": "QA06 CBQA 0000 0000 4010 7777 3900 1",
+    "SWIFT / BIC": "CBQAQAQA",
+    "Currency": "Qatari Riyal (QAR)"
+  },
+  "notes": [
+    "WE PROCEED ON YOUR PAYMENT TERMS, NOT OURS, AND WE RECORD THE CHANGE HERE. Our quotation QUT/DCTS/SQ162/2026 Rev. 8 offered 75% advance, 20% on delivery of materials and 5% after testing and commissioning. YOUR L.P.O. STATES 50% ADVANCE AND THE BALANCE 50% AFTER SUCCESSFUL TESTING AND COMMISSIONING, PAYABLE WITHIN 30 DAYS FROM THE DATE OF INVOICE. We accept your terms and this invoice is raised at 50%, QAR 38,000.00. The order value of QAR 76,000.00 is unchanged and agreed on both documents. ONE POINT TO CONFIRM: does the “within 30 days” apply only to the final 50%, or to this advance as well? Please see note 2, because the answer changes the delivery date.",
+    "THE DELIVERY DATE AND THE DELAY PENALTY CANNOT BOTH STAND AS WRITTEN, AND WE RAISE IT BEFORE WE START RATHER THAN AFTER. Your L.P.O. requires delivery and offloading in 10 days, by 10-01-2027, with a penalty of QAR 500.00 per calendar day. OUR QUOTATION, ON WHICH YOUR ORDER WAS PLACED, GIVES A TOTAL PROJECT DURATION OF 14 TO 18 DAYS FROM THE L.P.O. — material delivery 3 to 5 days from the L.P.O. AND THE APPROVED ADVANCE, site mobilisation within 3 working days, build-up 8 to 12 working days at our workshop, and testing and commissioning 1 to 2 working days after placing at site. Performing exactly as quoted would make us 4 to 8 days late against your date and expose us to QAR 2,000.00 to QAR 4,000.00 of penalty for no fault. WE ASK YOU, IN WRITING AND BEFORE WE COMMENCE, EITHER to amend the delivery date to 14 to 18 days from the date the advance is received, OR to confirm that the penalty will not be applied to the difference between your 10 days and our quoted period. FURTHERMORE, our programme runs from the APPROVED ADVANCE. If the 30-day payment term in note 1 applies to this advance, delivery by 10-01-2027 is not achievable by any route and the date must be reset.",
+    "THE DESIGN AMBIENT. Item 7 of your L.P.O. specifies a design ambient of 46 °C dry bulb. Item 11 of the same L.P.O. records the DORIN AU-H300CS as rated at 45 °C ambient, which is our selection and is stated as such in our quotation. KINDLY CONFIRM IN WRITING that the 45 °C selection is accepted. Should you require the unit to be selected at 46 °C, tell us before we order the machine and we shall re-select and advise any difference in price and delivery. One degree at the top of the envelope is where a marginal machine stops holding the room, and we would rather settle it now than at commissioning.",
+    "DESIGN LIFE. We note your requirement that the main equipment have a minimum design life of 25 years. The unit is built to that intent — hot-dip galvanised structural frame, 100 mm PIR panel with PPGI faces, SS 304 shelving and industrial-grade refrigeration. A design life is not a warranty: OUR WARRANTY IS TWELVE (12) MONTHS as set out in note 5, and the design life assumes the routine maintenance, the operating conditions and the power supply quality described in our quotation.",
+    "WARRANTY: twelve (12) months from the date of handover on the panels, door, frame, shelving and our workmanship; and twelve (12) months from the date of commissioning on the compressor under the manufacturer's warranty, the evaporator and condenser coils, and the electrical components and controls. Excluded: damage from misuse, power surge, improper voltage, water ingress, unauthorised modification or absence of routine maintenance.",
+    "BY OTHERS, AS OUR QUOTATION PROVIDES. The power supply of 400V / 3 Ph / 50 Hz + N + E up to our isolator at the room, and a level concrete pad for the unit to stand on, are by you. Re-location of the unit after handover is available at extra cost and is not included.",
+    "Payment due on presentation of this invoice, subject to note 1. Payment may be made by cheque or bank transfer to the account shown above; cheques to be drawn strictly in favour of THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L., with no word between Equipment and Services. Kindly quote INV-345/2026 and your L.P.O. GME/LPO/71652/26 as the references. This invoice is issued against that order and our quotation QUT/DCTS/SQ162/2026 Rev. 8 and is subject to their terms."
+  ]
+}

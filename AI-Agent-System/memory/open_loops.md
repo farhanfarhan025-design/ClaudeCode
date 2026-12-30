@@ -7257,3 +7257,57 @@ clause 6 says 6 to 12 working days from the advance, which lands well into Janua
 
 **JOB NOT IDENTIFIED.** 2.50 m x 23 pieces matches no live requirement in the order book. With
 LPO-222, LPO-224 and LPO-227 that is now **four JMB orders with no job against them**.
+
+### OL-190 — GMEC want delivery in 10 days; our own quotation says 14 to 18, at QAR 500 a day
+**Owner:** Farhan · **Raised:** 2026-12-30 · **Value:** QAR 76,000 order, 2,000–4,000 of penalty exposure · **SETTLE IT IN WRITING BEFORE ANY WORK STARTS**
+
+**L.P.O. GME/LPO/71652/26** of 29-12-2026 from **Global Mechanical Engineering Co. W.L.L.** for
+**76,000.00** — one portable freezer cold room with SS 304 shelving for the **RAS LAFFAN
+PETROCHEMICALS PROJECT**, GP-356. Placed on our **SQ162/2026 Rev. 8**. Price agrees exactly on both
+documents: 84,000 less an 8,000 special discount, words matching figures on each. **INV-345/2026
+raised for the 50% advance of 38,000.**
+
+**1. THE PROGRAMME IS THE PROBLEM, AND IT IS OUR OWN QUOTATION THAT CREATES IT.**
+
+| | |
+|---|---|
+| Their L.P.O. | **Delivery and offloading in 10 days, by 10-01-2027** |
+| Their penalty | **QAR 500.00 per CALENDAR day** for any milestone or delivery delay |
+| Our SQ162 Rev. 8 | **Total project duration 14 to 18 days from the L.P.O.** |
+
+**Performing exactly as we quoted makes us 4 to 8 days late and exposes 2,000 to 4,000 of penalty
+for no fault at all.** This is not a dispute about performance; it is two numbers that were never
+reconciled when the order was accepted.
+
+Note 2 of INV-345 asks them, in writing and before commencement, **either** to amend the delivery
+date to 14–18 days from receipt of the advance, **or** to confirm the penalty will not be applied
+to the gap between their 10 days and our quoted period. **Get one or the other in writing. A
+penalty clause on a petrochemical project will be applied by someone who has never read our
+quotation.**
+
+**2. AND IT GETS WORSE IF THE 30-DAY TERM BITES ON THE ADVANCE.** Their payment clause reads
+*"50% advance and balance 50% after the successful testing and commissioning, payable within 30
+days from the date of invoice."* If that 30 days applies to the **advance** as well as the balance,
+the money arrives around 29-01-2027 — **nineteen days after the delivery date they have set.**
+Our programme runs from the approved advance. **Delivery by 10-01-2027 would then be impossible by
+any route**, and every day of it penalised. Note 1 asks them to say which it is. **Do not start
+fabrication until that answer is in.**
+
+**3. THE DESIGN AMBIENT CONTRADICTS ITSELF INSIDE THEIR OWN L.P.O.** Item 7 specifies **46 °C dry
+bulb**; item 11 records the **DORIN AU-H300CS as rated at 45 °C**, which is our selection and is
+stated as such in SQ162. Note 3 asks them to confirm the 45 °C selection is accepted, or to say
+now if they want it re-selected at 46 °C, with the price and delivery difference advised. **This is
+the fourth order in two months where a machine is selected at 45 °C against a 46 °C design
+ambient** (Airtronics LPO-216, Al Mamoura LPO-228, Chilton LPO-229). On a petrochemical site with a
+25-year design life requirement it is the one to get in writing.
+
+**4. MINIMUM DESIGN LIFE OF 25 YEARS.** An onerous specification against a 12-month warranty. Note
+4 accepts the build intent, states plainly that **a design life is not a warranty**, and ties it to
+the maintenance, operating conditions and power quality in our quotation. That wording matters if
+anything is argued in year three.
+
+**WHAT IS GOOD ABOUT THIS ORDER, AND IT IS WORTH SAYING.** It is the **first petrochemical-sector
+job in these records**, it is properly documented — signed, sealed, prepared by Justin and approved
+by Alex — the price reconciles to the riyal, and the client has named a site supervisor. **It is a
+better-papered order than most of this year's.** The exposures above are commercial terms to
+settle, not warning signs about the client.
