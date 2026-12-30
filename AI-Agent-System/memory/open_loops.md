@@ -7311,3 +7311,47 @@ job in these records**, it is properly documented — signed, sealed, prepared b
 by Alex — the price reconciles to the riyal, and the client has named a site supervisor. **It is a
 better-papered order than most of this year's.** The exposures above are commercial terms to
 settle, not warning signs about the client.
+
+### OL-191 — JMB offer 0.25 mm for a contract that specifies 0.5 mm and has a Quality Controller
+**Owner:** Farhan · **Raised:** 2026-12-30 · **Value:** QAR 97,500 contract, 17,660 order · **THE WORST VERSION OF THIS PROBLEM YET**
+
+**SAL-QTN-2026-02300** of 30-12-2026 offers the 100 mm panel at **0.25 mm facing on both faces** —
+185.00 sqm for 17,660.00. **LPO-231/2026 refuses it and orders 0.50 mm**, relying on JMB's own
+clause 4, with any extra to be advised in writing before production.
+
+**1. THE JOB IS IDENTIFIED, AND THAT IS WHY THIS ONE CANNOT BE LET THROUGH.** The cut list matches
+**QUT/DCTS/SQ167/2026 — TALABAT, AL GHARRAFA** to the metre:
+
+| Quoted cut | Matches |
+|---|---|
+| 3.00 m x 35 pcs = 105.00 sqm | wall run of 35.20 m across both rooms, at 3.00 m high |
+| 4.00 m x 9 pcs = 36.00 sqm | **exactly** the chiller's ceiling + floor (2 x 4.00 x 4.50) |
+| 4.40 m x 10 pcs = 44.00 sqm | the freezer's ceiling + floor of 41.36, with margin |
+| **185.00 sqm** | against SQ167's **182.96 sqm** |
+
+**SQ167 SELLS 0.5 mm PPGI IN WRITING, ON A 97,500 ORDER.** And Talabat's purchase order
+DMQA-005871 states in terms: *"The acceptance of the delivered goods is subjected to approval of
+our Quality Controller."* **A QC will measure it. 0.25 mm is HALF the specified thickness. It would
+not pass, and the panel would be on site, cut, and rejected.**
+
+**2. THE RATE IS THE TELL.** Yesterday, 29-12, JMB quoted **0.40 mm at QAR 112.00** (our LPO-230).
+Today they quote **0.25 mm at QAR 95.50** — **the same rate they charged for 0.30 mm on every order
+from LPO-218 to LPO-227.** The steel is thinner and the price has not moved. Note 3 of LPO-231
+asks them, once and in writing, for their rate at **0.25, 0.30, 0.40 and 0.50 mm**. Without that we
+are pricing client work against a facing and a rate that change between one quotation and the next.
+
+**3. AND THE QUESTION NOW ASKED FOUR TIMES: WHAT DID THEY PRODUCE ON LPO-226?** That order was
+placed at 0.50 mm on 13-12 for the Nexom room, where SQ084 Rev. 5 also sells 0.5 mm PPGI under a
+signed order, and **the panel was delivered to Nexom's site on 27-12 under DN-256.** Note 4 demands
+the answer in writing **today, before it is installed**. If it came at anything under 0.50 mm,
+that is a second contract breached on the same supplier's substitution.
+
+**WHAT TO DO, AND THE FIRST ONE IS TODAY'S JOB:**
+1. **Put a gauge on the Nexom stack before a panel is lifted.** It is at site now. That settles
+   LPO-226 without waiting for JMB to answer.
+2. **Do not release any advance on LPO-231** until JMB confirm 0.50 mm in writing and re-issue the
+   quotation without the DRAFT marking.
+3. **Get the rate schedule.** Four gauges, one page, in writing.
+4. If JMB will not supply 0.50 mm at a workable price, **this is the point to price a second panel
+   supplier**, before 185 sqm is committed on a petrochemical-adjacent corporate contract with a
+   QC inspection clause.
