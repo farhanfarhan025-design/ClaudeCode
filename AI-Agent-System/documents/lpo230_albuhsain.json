@@ -1,0 +1,62 @@
+{
+  "type": "lpo",
+  "number": "LPO-230/2026",
+  "date": "30-12-2026",
+  "ref": "SAL-QTN-2026-02291 dated 29-12-2026",
+  "currency": "QAR",
+  "filename": "LPO-230-2026_AlBuhsain_JMB_100mmPIRPanel_57sqm_040mm",
+  "notes_new_page": true,
+  "company": {
+    "name": "THE NEW DOHA KITCHEN EQUIPMENT SERVICES W.L.L.",
+    "legal": "The New Doha Kitchen Equipment Services W.L.L.",
+    "address": "P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com",
+    "footer": "The New Doha Kitchen Equipment Services W.L.L.  |  P.O. Box 80247, Doha, State of Qatar  |  C.R. 199351  |  Tel: 7706 0676  |  farhan@dctsqatar.com"
+  },
+  "party": {
+    "title": "VENDOR INFORMATION",
+    "name": "Al Buhsain Steel Industries W.L.L. (JMB)",
+    "fields": [
+      "Gate 14, Street No. 13, New Industrial Area, Doha, State of Qatar  |  Tel: 4460 1101 / 4460 1301",
+      {
+        "label": "Attention",
+        "value": "Mr. Mihassar VK — Sales Responsible  |  Mob: 7122 4431"
+      },
+      {
+        "label": "Material",
+        "value": "1000 JMBCS cold store panel with protective film — 100 mm, polyisocyanurate PIR 40–42 kg/m³, RAL 9003 PE both faces"
+      },
+      {
+        "label": "Facing",
+        "value": "0.40 mm BOTH FACES AS NOW QUOTED — an improvement on the 0.30 mm of your last seven quotations. SEE NOTE 2"
+      },
+      {
+        "label": "Total area",
+        "value": "57.50 sqm — 23 pieces at 1.00 m wide; the cut list below is the order"
+      },
+      {
+        "label": "Terms",
+        "value": "50% in advance, 50% before shipment  |  EXW Factory, Doha — WE COLLECT"
+      }
+    ]
+  },
+  "lines": [
+    {
+      "description": "JMBCS COLD STORE PANEL, 100 mm, WITH PROTECTIVE FILM\nCore: polyisocyanurate (PIR), 40–42 kg/m³. Facing: 0.40 mm pre-painted galvanised steel OUTSIDE and 0.40 mm pre-painted galvanised steel INSIDE, RAL 9003, PE — SEE NOTE 2.\nCut length 2.50 m x TWENTY-THREE (23) PIECES, 1.00 m wide — 57.50 sqm",
+      "unit": "Sqm",
+      "qty": 57.5,
+      "rate": 112.0
+    }
+  ],
+  "grand_total_label": "TOTAL ORDER VALUE",
+  "notes": [
+    "Placed against your quotation SAL-QTN-2026-02291 dated 29-12-2026 — 57.50 sqm at QAR 112.00 per sqm, NET QAR 6,440.00, with no discount and no charges. Your arithmetic reconciles exactly and your amount in words agrees with your figures, which we note with thanks; this is the first of your recent quotations with nothing to correct on its face. YOUR VALIDITY IS THREE (3) WORKING DAYS and we are placing this order within it. Please acknowledge in writing by return.",
+    "THE FACING IS NOW 0.40 mm, AND WE RECORD THAT AS PROGRESS — BUT IT IS STILL NOT THE 0.50 mm WE HAVE ORDERED AND SOLD. Your last seven quotations offered 0.30 mm on both faces and this one offers 0.40 mm. We welcome the change. HOWEVER, our order LPO-226/2026 of 13-12-2026 was placed at 0.50 mm on both faces, relying on clause 4 of your own terms — “JMB produces what is confirmed in your PO” — and your quotation SAL-QTN-2026-01788 of 05-11-2026 offered this same panel at 0.50 mm. WE THEREFORE ASK YOU, IN WRITING AND ONCE: (a) is 0.40 mm now your standard facing, and will it be offered on every future quotation; (b) WHAT IS YOUR RATE FOR THE IDENTICAL SCHEDULE IN 0.50 mm; and (c) WHAT FACING DID YOU ACTUALLY PRODUCE ON LPO-226/2026, which was ordered at 0.50 mm. Question (c) has been asked twice and remains unanswered, and we need the answer before that material is installed.",
+    "YOUR RATE HAS RISEN FROM QAR 95.50 TO QAR 112.00 PER SQM, AN INCREASE OF 17.3%. We accept it on this order on the understanding that it reflects the heavier 0.40 mm facing and the extra steel it carries, and not a general increase in the price of the panel. KINDLY CONFIRM IN WRITING: that QAR 112.00 is the 0.40 mm rate; what the 0.30 mm rate is today; and whether QAR 112.00 is held for our further orders of the same specification, and for how long. We would rather plan against a known rate than discover a new one on each quotation.",
+    "YOUR QUOTATION IS HEADED “DRAFT”, AND WE CANNOT RELEASE AN ADVANCE AGAINST A DRAFT. SAL-QTN-2026-02291 carries the word DRAFT above the heading, as SAL-QTN-2026-02175 did before it. We place this order on it in good faith because of your three-day validity, but KINDLY CONFIRM IN WRITING BY RETURN that it is a firm offer at the rate, quantity, facing and cut length stated, and re-issue it without the DRAFT marking. No advance will be released until that confirmation is received, and the time taken is not a delay of our making.",
+    "CUT LIST AND SPECIFICATION CONFIRMED, IN SATISFACTION OF CLAUSE 4 OF YOUR TERMS. We confirm: 100 mm JMBCS cold store panel, PIR core at 40–42 kg/m³, with protective film, pre-painted galvanised steel at 0.40 mm on BOTH faces in RAL 9003 PE, cut 2.50 m x TWENTY-THREE (23) PIECES at 1.00 m wide, totalling 57.50 sqm. PRODUCE EXACTLY THAT. No piece is to be cut short or long, and if anything in production differs in thickness, core density, facing gauge, colour, finish, cut length or piece count, STOP AND TELL US BEFORE CUTTING. A panel cut to the wrong length is scrap and will not be accepted.",
+    "NO SUBSTITUTION, AND WE MEASURE THE FACING AT INSPECTION. Any change to the core type or density, to the facing thickness, coating, substrate or RAL colour, or to the panel profile, requires our prior written approval BEFORE production. WE MEASURE THE FACING WITH A GAUGE AT INSPECTION, and on this order we shall be measuring for 0.40 mm. Goods supplied against a substitution we have not approved are liable to be returned at your cost and the sum paid refunded in full.",
+    "PRE-DELIVERY INSPECTION, AS CLAUSE 7 REQUIRES, AND YOUR TWO DELIVERY DATES. We will attend your factory and inspect before collection; please give us not less than one (1) working day's notice of readiness. We will check the piece count and cut length against the list above, THE FACING GAUGE, the RAL colour, and the core thickness and density, and that the protective film is intact. Panels are to be free of dents, edge damage, delamination, coating defects and foam voids, and we may reject any piece that is not. GOODS NOT INSPECTED ARE NOT ACCEPTED. SEPARATELY, the head of your quotation gives a delivery date of 04-01-2027 while your clause 6 gives 6 to 12 working days from the advance payment date, which from this order would fall well into January. THOSE TWO CANNOT BOTH BE TRUE — confirm in writing which applies.",
+    "COLLECTION, AND YOUR CLAUSE 8. Delivery is EX-WORKS and WE COLLECT; no delivery, transport, loading, handling or mobilisation charge of any kind is ordered and none will be accepted on your invoice. Loading is to be within one (1) week of the goods being ready, failing which your charge of 1% of the value per week applies. KINDLY GIVE US THE READINESS DATE IN WRITING as soon as production is scheduled, so that collection is arranged inside that week. NO SUCH CHARGE WILL BE ACCEPTED WHERE WRITTEN NOTICE OF READINESS HAS NOT BEEN GIVEN TO US.",
+    "PLEASE RAISE YOUR INVOICE IN THE NAME SHOWN ABOVE — The New Doha Kitchen Equipment Services W.L.L., C.R. 199351 — quoting LPO-230/2026. An invoice in any other name, or one carrying any of our earlier order numbers, will be returned for correction. This order is separate from and additional to our orders LPO-222/2026, LPO-224/2026, LPO-225/2026, LPO-226/2026 and LPO-227/2026 and is not a continuation of any of them."
+  ]
+}

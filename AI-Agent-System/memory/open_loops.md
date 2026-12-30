@@ -7218,3 +7218,42 @@ works are fresh and they are being invoiced anyway, is far easier than asking in
 
 **On the precedent, this should be paid.** INV-293 was also pitched on evidence rather than on a
 milestone read from the LPO, and CCC paid it in full, promptly, without query or deduction.
+
+---
+
+**UPDATE 30-12-2026 to OL-175 — JMB have moved on the facing, and the price moved with it.**
+
+**LPO-230/2026** placed against **SAL-QTN-2026-02291** of 29-12-2026: 57.50 sqm, 23 pieces at
+2.50 m, **6,440.00**. Their arithmetic and amount in words reconcile exactly — the first recent JMB
+quotation with nothing at all to correct on its face.
+
+**THE FACING IS NOW 0.40 mm. AFTER SEVEN QUOTATIONS AT 0.30 mm, THAT IS MOVEMENT.**
+
+Whether it is a response to five written requests across LPO-218, 220, 222, 225, 226 and 227, or a
+change JMB made for their own reasons, it is the first time the gauge has shifted. **It is
+recorded as progress and the order says so.**
+
+**BUT IT IS STILL NOT 0.50 mm**, which is what LPO-226 ordered, what SAL-QTN-2026-01788 of
+05-11-2026 offered, and what **SQ084 sells Nexom and SQ160 sells Globalex under signature**. So
+note 2 asks three questions in writing:
+
+1. Is **0.40 mm now standard**, and will it be on every future quotation?
+2. What is the **rate for the identical schedule in 0.50 mm**?
+3. **What facing did they actually produce on LPO-226?** — asked twice already, never answered,
+   **and that panel is for Nexom, where 0.5 mm PPGI is sold under a signed order.** It has been
+   delivered to site under DN-256 on 27-12. **This question needs an answer before it is
+   installed, not after.**
+
+**THE RATE HAS RISEN FROM 95.50 TO 112.00 PER SQM — 17.3%.** On this order that is **948.75**.
+Note 3 accepts it on the footing that it reflects the heavier facing and not a general increase,
+and asks them to confirm in writing: that 112.00 is the 0.40 mm rate; what the 0.30 mm rate is
+today; and whether 112.00 holds for further orders and for how long. **Going from 0.30 to 0.40 mm
+on both faces is a third more steel, so a rise is expected — but a rate that changes on every
+quotation makes every estimate a guess.**
+
+**STILL DRAFT, AND STILL TWO DELIVERY DATES.** The quotation is headed DRAFT, as 02175 was, so no
+advance is released until it is confirmed firm and reissued. The header says 04-01-2027 while
+clause 6 says 6 to 12 working days from the advance, which lands well into January.
+
+**JOB NOT IDENTIFIED.** 2.50 m x 23 pieces matches no live requirement in the order book. With
+LPO-222, LPO-224 and LPO-227 that is now **four JMB orders with no job against them**.
